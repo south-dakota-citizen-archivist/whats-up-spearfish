@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-11-28T02:29:12-07:00",
- "count": 91,
+ "fetched_at": "2026-11-28T13:31:22-07:00",
+ "count": 92,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/10/29/rehabilitation-reduction-in-repeat-offenses-will-require-ongoing-investment-task-force-says/",
@@ -1370,6 +1370,21 @@
    "id": "72751a248f32",
    "date": "2026-11-27",
    "_first_seen": "2026-11-27"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/11/28/some-advice-for-south-dakota-legislators-before-their-next-session/",
+   "title": "Commentary: Some advice for South Dakota legislators before their next session",
+   "slug": "south-dakota-searchlight-commentary-some-advice-for-south-dakota-legislators",
+   "published": "2026-11-28",
+   "byline": "Dana Hess",
+   "description": "The next session of the South Dakota Legislature starts on Jan. 12. Between now and the start of the session, lawmakers will need to think about what they want to accomplish. This state’s Legislature doesn’t typically have much extra money available. That’s too bad, because there is plenty that needs funding. Now that South Dakota [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "4c8b871eea0b",
+   "date": "2026-11-28",
+   "_first_seen": "2026-11-28"
   }
  ]
 }
