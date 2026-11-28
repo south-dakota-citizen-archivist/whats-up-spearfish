@@ -3,7 +3,7 @@
  "name": "Leone's Creamery",
  "kind": "flavor",
  "url": "https://leonescreamery.com/flavors",
- "fetched_at": "2026-11-27T14:38:11-07:00",
+ "fetched_at": "2026-11-28T11:31:11-07:00",
  "count": 8,
  "records": [
   {
@@ -63,23 +63,22 @@
    "_first_seen": "2026-11-22"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/the-shadow",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/D07FD1A1-6C84-43B4-B73B-15338EAF7E38-339-1623524139.jpg",
-   "title": "Shady Vanilla",
-   "slug": "shady-vanilla",
+   "url": "https://leonescreamery.com/flavor-detail/cranberry-orange",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/F7011F41-0164-4EC1-BBC0-131B700C8DEE-224-1671729425.jpg",
+   "title": "Cranberry Orange",
+   "slug": "cranberry-orange",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
-   "gluten_free": false,
+   "gluten_free": true,
    "contains": [
-    "Dairy",
     "Eggs",
-    "Gluten"
+    "Dairy"
    ],
-   "description": "Dyed with activated charcoal, this vanilla ice cream is chock full of Nilla Wafer cookie bits and mini white chocolate chips! Perfect for the spooky season!",
+   "description": "The ultimate seasonal fruity flavor! Bursting with fresh oranges and cranberries, this creamy scoop is the perfect blend of sweet and tart (and sooo pretty, too).",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "cc624d43ebb2",
-   "_first_seen": "2026-11-20"
+   "id": "ee458a506276",
+   "_first_seen": "2026-11-28"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/sweet-potato-w-marshmallow-swirl",
@@ -100,6 +99,25 @@
    "_first_seen": "2026-11-23"
   },
   {
+   "url": "https://leonescreamery.com/flavor-detail/the-shadow",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/D07FD1A1-6C84-43B4-B73B-15338EAF7E38-339-1623524139.jpg",
+   "title": "Shady Vanilla",
+   "slug": "shady-vanilla",
+   "record_type": "flavor",
+   "source_label": "Leone's Creamery",
+   "gluten_free": false,
+   "contains": [
+    "Dairy",
+    "Eggs",
+    "Gluten"
+   ],
+   "description": "Dyed with activated charcoal, this vanilla ice cream is chock full of Nilla Wafer cookie bits and mini white chocolate chips! Perfect for the spooky season!",
+   "kind": "flavor",
+   "source": "leones_creamery",
+   "id": "cc624d43ebb2",
+   "_first_seen": "2026-11-20"
+  },
+  {
    "url": "https://leonescreamery.com/flavor-detail/ginger-beet-with-chocolate-speckle",
    "image_url": "https://leonescreamery.com/images/uploads/cropped/641CC351-F7CD-40A6-82C9-96B39C8DB554-235-1533841375.jpg",
    "title": "Ginger Beet with Chocolate Speckle",
@@ -118,39 +136,21 @@
    "_first_seen": "2026-11-13"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/drunken-banana",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/447452D5-3771-4CF3-8456-4B697A5E9942-178-1526843638.jpg",
-   "title": "Drunken Banana",
-   "slug": "drunken-banana",
-   "record_type": "flavor",
-   "source_label": "Leone's Creamery",
-   "gluten_free": true,
-   "contains": [
-    "Egg",
-    "Dairy"
-   ],
-   "description": "One of our OG flavors, this creamy banana-rum ice cream is delicious on it’s own and pairs beautifully with all of our topping choices.",
-   "kind": "flavor",
-   "source": "leones_creamery",
-   "id": "097bffd5c659",
-   "_first_seen": "2026-11-15"
-  },
-  {
-   "url": "https://leonescreamery.com/flavor-detail/vegan-brown-sugar-cinnamon",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/VeganBSCinnamon-5acc0a5522f18-122-1573149269.jpg",
-   "title": "Vegan Brown Sugar Cinnamon",
-   "slug": "vegan-brown-sugar-cinnamon",
+   "url": "https://leonescreamery.com/flavor-detail/vegan-coconut-tart-cherry",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/47DA1BEF-2C72-4CD4-A528-48CAE2A7E0C3-181-1575856913.jpg",
+   "title": "Vegan Coconut Tart Cherry",
+   "slug": "vegan-coconut-tart-cherry",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
    "gluten_free": true,
    "contains": [
     "Coconut"
    ],
-   "description": "One of our OG vegan flavors! Coconut ice cream full of warm brown sugar and cinnamon notes. Surprisingly addictive!",
+   "description": "Creamy, vegan coconut ice cream, studded with chewy tart cherries!",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "13829aeca704",
-   "_first_seen": "2026-11-08"
+   "id": "a03d2ca578a0",
+   "_first_seen": "2026-11-28"
   }
  ]
 }
