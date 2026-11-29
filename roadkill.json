@@ -3,7 +3,7 @@
  "name": "Wildlife carcass pickups",
  "kind": "stats",
  "url": "https://dot.sd.gov/",
- "fetched_at": "2026-11-28T11:32:31-07:00",
+ "fetched_at": "2026-11-29T11:55:59-07:00",
  "data": {
   "layer": "https://services1.arcgis.com/PwrabBhZHUggYYSp/ArcGIS/rest/services/service_45cc7abd52f846ce8ad10dba811a5535/FeatureServer/0",
   "bbox": {
@@ -13,6 +13,336 @@
    "ymax": 44.8
   },
   "records": [
+   {
+    "objectid": 75004,
+    "globalid": "34420334-5b4d-4a37-b3f6-e1c2c1923fda",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Unknown",
+    "present": "No",
+    "highway": "85",
+    "highway_raw": "85",
+    "comments": "",
+    "contractor": "Chris Moeller",
+    "pcn": "Rapid City Area",
+    "lat": 44.655056,
+    "lon": -103.857817,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:10-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:10-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17741,
+      "name": "Picture1-20261128-222744.jpg",
+      "type": "image/jpeg",
+      "size": 22760,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75003,
+    "globalid": "a82538ac-e889-4e7f-83ac-356071e7cc5f",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "85",
+    "highway_raw": "85",
+    "comments": "",
+    "contractor": "Chris Moeller",
+    "pcn": "Rapid City Area",
+    "lat": 44.602238,
+    "lon": -103.860531,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:10-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:10-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17740,
+      "name": "Picture1-20261128-201715.jpg",
+      "type": "image/jpeg",
+      "size": 41305,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75002,
+    "globalid": "bb6bb1d7-bf00-48ef-bc82-b4df1995c2c1",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Female",
+    "present": "Yes",
+    "highway": "",
+    "highway_raw": "N/A",
+    "comments": "10 Jerry Rd",
+    "contractor": "Chris Moeller",
+    "pcn": "Game Fish and Parks",
+    "lat": 44.519999,
+    "lon": -103.892954,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:09-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:09-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17739,
+      "name": "Picture1-20261128-200136.jpg",
+      "type": "image/jpeg",
+      "size": 61270,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75001,
+    "globalid": "a5a14820-e698-4a2a-a217-26532e5d9246",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "",
+    "highway_raw": "N/A",
+    "comments": "canyon st and W Elgin st",
+    "contractor": "Chris Moeller",
+    "pcn": "City of Spearfish",
+    "lat": 44.485428,
+    "lon": -103.860834,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:08-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:08-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17738,
+      "name": "Picture1-20261128-194400.jpg",
+      "type": "image/jpeg",
+      "size": 38310,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75000,
+    "globalid": "1681b2b3-bda7-4a84-9352-1e9d75efa762",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "",
+    "highway_raw": "N/A",
+    "comments": "E Colorado Blvd/est of hwy 14",
+    "contractor": "Chris Moeller",
+    "pcn": "City of Spearfish",
+    "lat": 44.481001,
+    "lon": -103.840288,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:07-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:07-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17737,
+      "name": "Picture1-20261128-193528.jpg",
+      "type": "image/jpeg",
+      "size": 46532,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 74999,
+    "globalid": "8cc381ce-e9b5-420b-af53-e4e074781d1e",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Female",
+    "present": "Yes",
+    "highway": "",
+    "highway_raw": "N/A",
+    "comments": "2275 E Colorado Blvd",
+    "contractor": "Chris Moeller",
+    "pcn": "City of Spearfish",
+    "lat": 44.477522,
+    "lon": -103.821742,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:06-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:06-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17736,
+      "name": "Picture1-20261128-192956.jpg",
+      "type": "image/jpeg",
+      "size": 24438,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 74998,
+    "globalid": "1648c7dc-f58f-419a-9308-e30b26565861",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "",
+    "highway_raw": "N/A",
+    "comments": "Sandstone Hills Dr/E Colorado Blvd",
+    "contractor": "Chris Moeller",
+    "pcn": "City of Spearfish",
+    "lat": 44.479359,
+    "lon": -103.829361,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:06-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:06-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17735,
+      "name": "Picture1-20261128-191646.jpg",
+      "type": "image/jpeg",
+      "size": 34871,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 74997,
+    "globalid": "f24ed391-9a6d-4519-bf88-6800bdb0572b",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Female",
+    "present": "Yes",
+    "highway": "85",
+    "highway_raw": "85",
+    "comments": "",
+    "contractor": "Chris Moeller",
+    "pcn": "Rapid City Area",
+    "lat": 44.389387,
+    "lon": -103.709931,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:05-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:05-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17734,
+      "name": "Picture1-20261128-185512.jpg",
+      "type": "image/jpeg",
+      "size": 48691,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 74996,
+    "globalid": "fa2ae254-b134-4175-aa2d-8c07b9b0c6a5",
+    "date": "2026-11-28",
+    "species": "Small Animal",
+    "sex": "",
+    "present": "Yes",
+    "highway": "231",
+    "highway_raw": "231",
+    "comments": "",
+    "contractor": "Chris Moeller",
+    "pcn": "Rapid City Area",
+    "lat": 44.135561,
+    "lon": -103.301123,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:04-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:04-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17733,
+      "name": "Picture1-20261128-170215.jpg",
+      "type": "image/jpeg",
+      "size": 38887,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 74995,
+    "globalid": "38d6ca2e-f2c9-44a7-a185-3696d71f4a48",
+    "date": "2026-11-28",
+    "species": "Small Animal",
+    "sex": "",
+    "present": "Yes",
+    "highway": "",
+    "highway_raw": "N/A",
+    "comments": "2501 W Chicago St",
+    "contractor": "Chris Moeller",
+    "pcn": "City of Rapid City",
+    "lat": 44.084832,
+    "lon": -103.26204,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T15:28:03-07:00",
+    "creator": "",
+    "edited": "2026-11-28T15:28:03-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17732,
+      "name": "Picture1-20261128-165347.jpg",
+      "type": "image/jpeg",
+      "size": 42370,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 74940,
+    "globalid": "606512c9-4f95-4f40-9047-acc2a8d5a1ea",
+    "date": "2026-11-28",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.189449,
+    "lon": -103.33675,
+    "date_raw": "2026-11-28T12:00:00-07:00",
+    "created": "2026-11-28T11:36:10-07:00",
+    "creator": "",
+    "edited": "2026-11-28T11:36:10-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 17677,
+      "name": "Picture1-20261128-183600.jpg",
+      "type": "image/jpeg",
+      "size": 204654,
+      "keywords": "Picture1"
+     }
+    ]
+   },
    {
     "objectid": 74939,
     "globalid": "27ea4d50-e212-4c7a-b643-aa77620a5278",

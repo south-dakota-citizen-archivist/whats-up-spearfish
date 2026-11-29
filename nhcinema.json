@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-11-28T11:31:18-07:00",
+ "fetched_at": "2026-11-29T11:54:49-07:00",
  "count": 11,
  "records": [
   {
@@ -15,35 +15,6 @@
    "runtime": 158,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-11-28",
-     "times": [
-      {
-       "time": "12:00",
-       "luxury": true
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "20:30",
-       "luxury": false
-      },
-      {
-       "time": "20:45",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-11-29",
      "times": [
@@ -157,27 +128,6 @@
    "no_passes": false,
    "showtimes": [
     {
-     "date": "2026-11-28",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "20:45",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-11-29",
      "times": [
       {
@@ -269,27 +219,6 @@
    "runtime": 105,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-11-28",
-     "times": [
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": true
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-11-29",
      "times": [
@@ -383,27 +312,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-11-28",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": true
-      }
-     ]
-    },
-    {
      "date": "2026-11-29",
      "times": [
       {
@@ -495,35 +403,6 @@
    "runtime": 109,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-11-28",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "12:30",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-11-29",
      "times": [

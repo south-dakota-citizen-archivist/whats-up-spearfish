@@ -3,8 +3,8 @@
  "name": "Sawyer Brewing Co.",
  "kind": "beer",
  "url": "https://www.sawyerbrewingco.com/menu",
- "fetched_at": "2026-11-28T11:31:34-07:00",
- "count": 17,
+ "fetched_at": "2026-11-29T11:55:03-07:00",
+ "count": 16,
  "records": [
   {
    "url": "https://www.sawyerbrewingco.com/menu",
@@ -161,7 +161,7 @@
    "image_url": "https://images.squarespace-cdn.com/content/v1/5c484d047c9327393b19dc04/20a8b4e5-c855-4731-8f17-fc7c50851665/extrapddayzedarkweb.jpg",
    "title": "Extra Powder Dayze - Session IPA",
    "slug": "extra-powder-dayze-session-ipa",
-   "category": "Light & Easy",
+   "category": "Hop Heads",
    "description": "The Citra & Amarillo hops take you on a citrusy flavor ride leading your taste buds to a nice clean finish. You won’t be sacrificing flavor with this session IPA. Go ahead hit the trails, maybe even shovel. Then grab another it’s only 5%",
    "abv": "5%",
    "notes": "",
@@ -372,7 +372,7 @@
    "title": "Night Owl Coffee Stout",
    "slug": "night-owl-coffee-stout",
    "category": "Dark Side",
-   "description": "Dark roasted malts meld with the Night Owl coffee from Sawyer Coffee Lab to create layers of oittersweet chocolate. Full bodied and smooth with a decadent coffee aroma.",
+   "description": "Dark roasted malts meld with the Night Owl coffee from Sawyer Coffee Lab to create layers of dittersweet chocolate. Full bodied and smooth with a decadent coffee aroma.",
    "abv": "7.0%",
    "notes": "",
    "prices": [
@@ -473,23 +473,6 @@
    "source": "sawyer_brewing",
    "id": "ff36123bd2a8",
    "_first_seen": "2026-11-09"
-  },
-  {
-   "url": "https://www.sawyerbrewingco.com/menu",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/5c484d047c9327393b19dc04/cf97446e-c244-4dde-a797-5bf467785130/santaevent.jpg",
-   "title": "My, Nowaenelee - 28):",
-   "slug": "my-nowaenelee-28",
-   "category": "Dark Side",
-   "description": "eee ll",
-   "abv": "",
-   "notes": "",
-   "prices": [],
-   "record_type": "beer",
-   "source_label": "Sawyer Brewing Co.",
-   "kind": "beer",
-   "source": "sawyer_brewing",
-   "id": "69916f19a708",
-   "_first_seen": "2026-11-21"
   }
  ]
 }
