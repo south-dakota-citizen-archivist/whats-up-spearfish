@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-11-29T02:29:51-07:00",
- "count": 88,
+ "fetched_at": "2026-11-29T13:52:16-07:00",
+ "count": 89,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/10/30/as-platte-winner-bridge-construction-begins-future-missouri-river-projects-loom/",
@@ -1325,6 +1325,21 @@
    "id": "4c8b871eea0b",
    "date": "2026-11-28",
    "_first_seen": "2026-11-28"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/11/29/qa-law-enforcement-must-always-remember-who-it-works-for-says-retiring-sheriff-lauded-as-legend/",
+   "title": "Q&A: Law enforcement must always remember who it works for, says retiring sheriff lauded as ‘legend’",
+   "slug": "south-dakota-searchlight-q-a-law-enforcement-must-always-remember-who-it-works",
+   "published": "2026-11-29",
+   "byline": "John Hult",
+   "description": "In 1986, as a young patrol officer for the Sioux Falls Police Department, Mike Milstead arrested a fire department battalion chief for drunken driving. The fireman was upper management in a department that worked closely with police. He asked Milstead for a “break” as a “professional courtesy,” according to a 1987 article on the incident [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "2d83e8b5d5e7",
+   "date": "2026-11-29",
+   "_first_seen": "2026-11-29"
   }
  ]
 }
