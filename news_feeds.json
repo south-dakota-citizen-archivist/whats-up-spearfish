@@ -3,54 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-11-29T18:39:25-07:00",
- "count": 89,
+ "fetched_at": "2026-11-30T03:39:51-07:00",
+ "count": 87,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/10/30/as-platte-winner-bridge-construction-begins-future-missouri-river-projects-loom/",
-   "title": "As Platte-Winner Bridge construction begins, future Missouri River projects loom",
-   "slug": "south-dakota-searchlight-as-platte-winner-bridge-construction-begins-future-loom",
-   "published": "2026-10-30",
-   "byline": "Meghan O'Brien",
-   "description": "The South Dakota Department of Transportation estimates it will need to replace nearly 900 bridges or culverts over the next several decades, which could cost about $5 billion, according to a presentation Thursday to the state Transportation Commission. That includes the planned replacement of five bridges that cross the Missouri River. The first of those [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "e70770ca26ca",
-   "date": "2026-10-30",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/10/30/listen-again-all-of-searchlight-reports-candidate-and-ballot-question-interviews/",
-   "title": "Listen again: All of Searchlight Report’s candidate and ballot-question interviews",
-   "slug": "south-dakota-searchlight-listen-again-all-of-searchlight-reports-candidate-and",
-   "published": "2026-10-30",
-   "byline": "Meghan O'Brien",
-   "description": "Throughout this campaign season, Searchlight Report podcast episodes have featured interviews with candidates for major statewide offices and people from each side of the four statewide ballot questions. With Election Day approaching on Tuesday, see below for all of those interviews with candidates for governor, U.S. Senate and U.S. House, and pro and con voices [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "43a3d75cb0b1",
-   "date": "2026-10-30",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/south-dakota-poll-fall-2026-showing-our-math/",
-   "title": "South Dakota Poll: Showing our math",
-   "slug": "sd-newswatch-south-dakota-poll-showing-our-math",
-   "published": "2026-10-30",
-   "byline": "Emily DeCock",
-   "description": "Key findings, approach and raw numbers from the fall 2026 South Dakota Poll.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "77ce3bbdc073",
-   "date": "2026-10-30",
-   "_first_seen": "2026-11-01"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/10/31/with-mining-remember-the-people-who-may-need-the-water-in-50-years-wont-be-at-the-hearing/",
    "title": "Commentary: With mining, remember: The people who may need the water in 50 years won’t be at the hearing",
@@ -637,21 +592,6 @@
    "_first_seen": "2026-11-10"
   },
   {
-   "url": "https://www.sdnewswatch.org/mahpiya-lutas-alumni-network-workforce-recruitment/",
-   "title": "How Maȟpíya Lúta's alumni network became a workforce recruitment strategy",
-   "slug": "sd-newswatch-how-mahpiya-luta-s-alumni-network-became-a-workforce-recruitment",
-   "published": "2026-11-11",
-   "byline": "Molly Wetsch",
-   "description": "At this school on the Pine Ridge Reservation, alumni don't just donate to their alma mater – they build its future.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "a047760b4fb0",
-   "date": "2026-11-11",
-   "_first_seen": "2026-11-11"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/11/south-dakota-board-assigns-final-6-1-million-in-biden-era-federal-funds-for-water-projects/",
    "title": "South Dakota board assigns final $6.1 million in Biden-era federal funds for water projects",
    "slug": "south-dakota-searchlight-south-dakota-board-assigns-final-6-1-million-in-biden",
@@ -663,6 +603,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "71e8a5084a86",
+   "date": "2026-11-11",
+   "_first_seen": "2026-11-11"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/mahpiya-lutas-alumni-network-workforce-recruitment/",
+   "title": "How Maȟpíya Lúta's alumni network became a workforce recruitment strategy",
+   "slug": "sd-newswatch-how-mahpiya-luta-s-alumni-network-became-a-workforce-recruitment",
+   "published": "2026-11-11",
+   "byline": "Molly Wetsch",
+   "description": "At this school on the Pine Ridge Reservation, alumni don't just donate to their alma mater – they build its future.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "a047760b4fb0",
    "date": "2026-11-11",
    "_first_seen": "2026-11-11"
   },
@@ -1340,6 +1295,21 @@
    "id": "2d83e8b5d5e7",
    "date": "2026-11-29",
    "_first_seen": "2026-11-29"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-defense-industry-hub-b21-ellsworth/",
+   "title": "Explainer: South Dakota becoming a defense industry hub",
+   "slug": "sd-newswatch-explainer-south-dakota-becoming-a-defense-industry-hub",
+   "published": "2026-11-30",
+   "byline": "Emily DeCock",
+   "description": "Statewide partnerships and millions in investments from the state are meant to strengthen the defense industry. So what?",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "ee6c53058ace",
+   "date": "2026-11-30",
+   "_first_seen": "2026-11-30"
   }
  ]
 }

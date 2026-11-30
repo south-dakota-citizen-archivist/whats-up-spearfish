@@ -3,20 +3,25 @@
  "name": "Fire danger & wildfires",
  "kind": "fire",
  "url": "https://www.weather.gov/unr/",
- "fetched_at": "2026-11-29T18:39:24-07:00",
+ "fetched_at": "2026-11-30T03:39:51-07:00",
  "data": {
   "errors": [],
   "incidents": [],
   "danger": {
-   "issued": "306 AM MST Sun Nov 29 2026",
+   "issued": "309 AM MST Mon Nov 30 2026",
    "zones": [
     {
-     "name": "Butte, Northern Meade Co Plains, Northern Foothills, Rapid City, Custer Co Plains, Pennington Co Plains, Northern Oglala Lakota, Mellette, Todd, Sturgis/Piedmont Foothills, Southern Meade Co Plains, Hermosa Foothills, Southern Oglala Lakota",
+     "name": "Northern Oglala Lakota, Southern Oglala Lakota",
+     "level": "High",
+     "description": "The grassland fire danger index will reach the high category this afternoon. Unfavorable weather conditions and low moisture content of grasses, and other dry organic material on the ground, indicate that there is high potential for a fire to spread. Outdoor burning should be restricted to early morning or evening hours when wind speeds are usually lower and the relative humidity is higher."
+    },
+    {
+     "name": "Southern Foothills, Custer Co Plains, Bennett, Todd, Hermosa Foothills, Eastern Fall River, Southern Jackson",
      "level": "Moderate",
      "description": "The grassland fire danger index will reach the moderate category this afternoon. Marginal weather conditions or a lowering moisture content of grasses, and other dry organic material on the ground, indicate that there is some potential for a fire to spread. Any outdoor burning should be closely monitored."
     },
     {
-     "name": "Harding, Northern Perkins, Ziebach, Southern Foothills, Haakon, Western Fall River, Northern Jackson, Bennett, Tripp, Eastern Fall River, Southern Jackson, Southern Perkins",
+     "name": "Harding, Northern Perkins, Butte, Northern Meade Co Plains, Ziebach, Northern Foothills, Rapid City, Pennington Co Plains, Haakon, Western Fall River, Northern Jackson, Mellette, Tripp, Sturgis/Piedmont Foothills, Southern Meade Co Plains, Southern Perkins",
      "level": "Low",
      "description": "The grassland fire danger index will reach the low category this afternoon. Favorable weather conditions or a high moisture content of grasses, and other dry organic material on the ground, indicate that the probability of a fast moving fire is low. Outdoor burning under these conditions can usually be performed with reasonable safety precautions, but should be monitored."
     }
