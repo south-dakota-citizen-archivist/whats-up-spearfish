@@ -3,8 +3,8 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-11-29T11:54:49-07:00",
- "count": 11,
+ "fetched_at": "2026-11-30T16:45:48-07:00",
+ "count": 12,
  "records": [
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -15,27 +15,6 @@
    "runtime": 158,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-11-29",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-11-30",
      "times": [
@@ -101,6 +80,77 @@
       {
        "time": "18:15",
        "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "20:30",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": true
+      },
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "20:30",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
       }
      ]
     }
@@ -119,47 +169,91 @@
    "_first_seen": "2026-11-16"
   },
   {
-   "title": "Ebenezer",
-   "url": "https://nhcinema.com/view/ebenezer",
+   "title": "The Polar Express",
+   "url": "https://nhcinema.com/view/the-polar-express",
    "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3735/ebenezer_ebenezer_-_one_sheet_2__standard.jpg",
-   "rating": "PG-13",
-   "runtime": 115,
-   "no_passes": false,
+   "image_url": "https://nhcinema.com/images/movies/3747/the_polar_express_polar_express_-_one_sheet__standard.jpg",
+   "rating": "G",
+   "runtime": 100,
+   "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-11-29",
+     "date": "2026-12-05",
+     "times": [
+      {
+       "time": "10:00",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Family",
+   "starring": "Tom Hanks, Christopher Coppola, Michael Jeter, Peter Scolari, Nona Gaye, Josh Hutcherson",
+   "director": "Robert Zemeckis",
+   "synopsis": "The Academy Award-winning team of Tom Hanks and director Robert Zemeckis reunite for The Polar Express, an inspiring adventure based on the beloved children’s book by Chris Van Allsburg. When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe. Sony Pictures Imageworks and visual effects supervisor Ken Ralston, Oscar winners for their innovative work, help bring this enchanting holiday story vividly to life in full CG animation through Imageworks’ next-generation motion capture process, which allows live-action performances to drive the emotions and movements of the digital characters.",
+   "trailer": "TQhRqtt-Fpo",
+   "slug": "the-polar-express",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "1dc37ae979b0",
+   "_first_seen": "2026-11-30"
+  },
+  {
+   "title": "Violent Night 2",
+   "url": "https://nhcinema.com/view/violent-night-2",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3739/violent_night_2_violent_night_2_-_one_sheet_1080x1920__standard.jpg",
+   "rating": "R",
+   "runtime": 110,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-04",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
      "times": [
       {
        "time": "12:15",
        "luxury": false
       },
       {
-       "time": "15:30",
+       "time": "15:15",
+       "luxury": true
+      },
+      {
+       "time": "18:30",
        "luxury": false
       },
       {
-       "time": "18:15",
+       "time": "20:45",
        "luxury": false
       }
      ]
     },
     {
-     "date": "2026-11-30",
+     "date": "2026-12-06",
      "times": [
       {
-       "time": "15:30",
-       "luxury": false
+       "time": "13:00",
+       "luxury": true
       },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-01",
-     "times": [
       {
        "time": "15:45",
        "luxury": false
@@ -171,44 +265,70 @@
      ]
     },
     {
-     "date": "2026-12-02",
+     "date": "2026-12-07",
      "times": [
       {
        "time": "15:30",
-       "luxury": false
+       "luxury": true
       },
       {
-       "time": "18:15",
+       "time": "18:00",
        "luxury": false
       }
      ]
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-08",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-10",
      "times": [
       {
        "time": "15:15",
        "luxury": false
       },
       {
-       "time": "18:15",
+       "time": "18:30",
        "luxury": false
       }
      ]
     }
    ],
-   "genre": "Drama",
-   "starring": "Johnny Depp, Rupert Grint, Ian McKellen",
-   "director": "Ti West",
-   "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The name you know, the story you don’t. From Ti West, EBENEZER also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-   "trailer": "l_Ozo1xUgbU",
-   "slug": "ebenezer",
+   "genre": "Action, Holiday",
+   "starring": "David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano, Daniela Melchior, Andrew Bachelor",
+   "director": "Tommy Wirkola",
+   "synopsis": "Santa's back. And he's not happy. From 87North, the powerhouse producers of Bullet Train, John Wick, The Fall Guy, Atomic Blonde, Nobody and this summer's Nobody 2, comes a new chapter in yuletide mayhem: VIOLENT NIGHT 2. In 2022's bare-knuckle holiday sensation, VIOLENT NIGHT, an embittered Santa (Emmy and Golden Globe nominee David Harbour), armed with lethal combat skills, took out a team of ruthless mercenaries to rescue a girl and her family. Now, it's time for not-so-jolly Saint Nick to suit up again. VIOLENT NIGHT 2 is produced by 87North founders Kelly McCormick and David Leitch and will be released by Universal Pictures.",
+   "trailer": "FmM2giDwLAE",
+   "slug": "violent-night-2",
    "record_type": "movie",
    "source_label": "Northern Hills Cinema",
    "kind": "movie",
    "source": "nhcinema",
-   "id": "4b406f20e274",
-   "_first_seen": "2026-11-09"
+   "id": "dc5bc7f42725",
+   "_first_seen": "2026-11-30"
   },
   {
    "title": "Focker In-Law",
@@ -219,23 +339,6 @@
    "runtime": 105,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-11-29",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": true
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-11-30",
      "times": [
@@ -278,6 +381,61 @@
     {
      "date": "2026-12-03",
      "times": [
+      {
+       "time": "15:30",
+       "luxury": true
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": true
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "times": [
+      {
+       "time": "12:45",
+       "luxury": false
+      },
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
       {
        "time": "15:30",
        "luxury": true
@@ -303,6 +461,136 @@
    "_first_seen": "2026-11-16"
   },
   {
+   "title": "Ebenezer",
+   "url": "https://nhcinema.com/view/ebenezer",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3735/ebenezer_ebenezer_-_one_sheet_2__standard.jpg",
+   "rating": "PG-13",
+   "runtime": 115,
+   "no_passes": false,
+   "showtimes": [
+    {
+     "date": "2026-11-30",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "20:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "times": [
+      {
+       "time": "12:45",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "times": [
+      {
+       "time": "12:45",
+       "luxury": false
+      },
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Drama",
+   "starring": "Johnny Depp, Rupert Grint, Ian McKellen",
+   "director": "Ti West",
+   "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The name you know, the story you don’t. From Ti West, EBENEZER also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
+   "trailer": "l_Ozo1xUgbU",
+   "slug": "ebenezer",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "4b406f20e274",
+   "_first_seen": "2026-11-09"
+  },
+  {
    "title": "Hershey",
    "url": "https://nhcinema.com/view/hershey",
    "status": "now",
@@ -311,23 +599,6 @@
    "runtime": 110,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-11-29",
-     "times": [
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": true
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-11-30",
      "times": [
@@ -376,6 +647,45 @@
       },
       {
        "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "times": [
+      {
+       "time": "13:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "times": [
+      {
+       "time": "13:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
        "luxury": false
       }
      ]
@@ -404,31 +714,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-11-29",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-11-30",
      "times": [
       {
@@ -495,6 +780,61 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-04",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "20:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-06",
+     "times": [
+      {
+       "time": "12:45",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Animated",
@@ -509,24 +849,6 @@
    "source": "nhcinema",
    "id": "8ba0c5948919",
    "_first_seen": "2026-11-16"
-  },
-  {
-   "title": "Violent Night 2",
-   "url": "https://nhcinema.com/coming-soon#Violent%20Night%202",
-   "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3739/violent_night_2_violent_night_2_-_one_sheet_1080x1920__standard.jpg",
-   "rating": "R",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "FmM2giDwLAE",
-   "synopsis": "Santa's back. And he's not happy. From 87North, the powerhouse producers of Bullet Train, John Wick, The Fall Guy, Atomic Blonde, Nobody and this summer's Nobody 2, comes a new chapter in yuletide mayhem: VIOLENT NIGHT 2. In 2022's bare-knuckle holiday sensation, VIOLENT NIGHT, an embittered Santa (Emmy and Golden Globe nominee David Harbour), armed with lethal combat skills, took out a team of ruthless mercenaries to rescue a girl and her family. Now, it's time for not-so-jolly Saint Nick to suit up again. VIOLENT NIGHT 2 is produced by 87North founders Kelly McCormick and David Leitch and will be released by Universal Pictures.",
-   "slug": "violent-night-2",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "64816f583118",
-   "_first_seen": "2026-11-04"
   },
   {
    "title": "Zero A.D.: The Birth of Christ",

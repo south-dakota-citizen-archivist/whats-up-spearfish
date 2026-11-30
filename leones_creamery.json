@@ -3,7 +3,7 @@
  "name": "Leone's Creamery",
  "kind": "flavor",
  "url": "https://leonescreamery.com/flavors",
- "fetched_at": "2026-11-29T11:54:45-07:00",
+ "fetched_at": "2026-11-30T16:45:38-07:00",
  "count": 8,
  "records": [
   {
@@ -43,26 +43,6 @@
    "_first_seen": "2026-11-19"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/pumpkin-swirl-cheesecake",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/IMG_6611-492-1795118240.jpg",
-   "title": "Pumpkin Swirl Cheesecake",
-   "slug": "pumpkin-swirl-cheesecake",
-   "record_type": "flavor",
-   "source_label": "Leone's Creamery",
-   "gluten_free": false,
-   "contains": [
-    "Eggs",
-    "Dairy",
-    "Wheat",
-    "Soy lecithin"
-   ],
-   "description": "Creamy cheesecake ice cream swirled with our housemade pumpkin jam-- SO GOOD!",
-   "kind": "flavor",
-   "source": "leones_creamery",
-   "id": "fae68efa7a18",
-   "_first_seen": "2026-11-22"
-  },
-  {
    "url": "https://leonescreamery.com/flavor-detail/cranberry-orange",
    "image_url": "https://leonescreamery.com/images/uploads/cropped/F7011F41-0164-4EC1-BBC0-131B700C8DEE-224-1671729425.jpg",
    "title": "Cranberry Orange",
@@ -81,41 +61,43 @@
    "_first_seen": "2026-11-28"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/sweet-potato-w-marshmallow-swirl",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/983934A9-8644-489C-8044-CD5FD425A79D-335-1605897682.jpg",
-   "title": "Sweet Potato w/ Marshmallow Swirl",
-   "slug": "sweet-potato-w-marshmallow-swirl",
+   "url": "https://leonescreamery.com/flavor-detail/peppermint-bark",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/797EAFD4-1D8B-473E-B3E0-C2C854F0012F-226-1532539624.jpg",
+   "title": "Peppermint Bark",
+   "slug": "peppermint-bark",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
    "gluten_free": true,
    "contains": [
+    "Dairy",
     "Eggs",
-    "Dairy"
+    "Soy lecithin"
    ],
-   "description": "A spiced sweet potato ice cream with a house-made marshmallow meringue swirl! The best way to enjoy SWEET sweet potatoes!",
+   "description": "A holiday favorite - our cool peppermint ice cream is studded with house-made white chocolate peppermint bark pieces!",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "0b4876abcfda",
-   "_first_seen": "2026-11-23"
+   "id": "c3424fa00ff3",
+   "_first_seen": "2026-11-30"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/the-shadow",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/D07FD1A1-6C84-43B4-B73B-15338EAF7E38-339-1623524139.jpg",
-   "title": "Shady Vanilla",
-   "slug": "shady-vanilla",
+   "url": "https://leonescreamery.com/flavor-detail/cookie-butter-crunch",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/IMG_2322-461-1767214257.jpg",
+   "title": "Cookie Butter Swirl",
+   "slug": "cookie-butter-swirl",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
    "gluten_free": false,
    "contains": [
-    "Dairy",
     "Eggs",
-    "Gluten"
+    "Dairy",
+    "Wheat",
+    "Soy"
    ],
-   "description": "Dyed with activated charcoal, this vanilla ice cream is chock full of Nilla Wafer cookie bits and mini white chocolate chips! Perfect for the spooky season!",
+   "description": "With a thick ribbon of cookie butter and bites of biscoff cookies, this flavor is SO addictive and delicious.",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "cc624d43ebb2",
-   "_first_seen": "2026-11-20"
+   "id": "20702afa4f77",
+   "_first_seen": "2026-11-30"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/ginger-beet-with-chocolate-speckle",
@@ -134,6 +116,24 @@
    "source": "leones_creamery",
    "id": "a7ce12edf051",
    "_first_seen": "2026-11-13"
+  },
+  {
+   "url": "https://leonescreamery.com/flavor-detail/sweet-potato-w-marshmallow-swirl",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/983934A9-8644-489C-8044-CD5FD425A79D-335-1605897682.jpg",
+   "title": "Sweet Potato w/ Marshmallow Swirl",
+   "slug": "sweet-potato-w-marshmallow-swirl",
+   "record_type": "flavor",
+   "source_label": "Leone's Creamery",
+   "gluten_free": true,
+   "contains": [
+    "Eggs",
+    "Dairy"
+   ],
+   "description": "A spiced sweet potato ice cream with a house-made marshmallow meringue swirl! The best way to enjoy SWEET sweet potatoes!",
+   "kind": "flavor",
+   "source": "leones_creamery",
+   "id": "0b4876abcfda",
+   "_first_seen": "2026-11-23"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/vegan-coconut-tart-cherry",

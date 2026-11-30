@@ -3,23 +3,9 @@
  "name": "Spearfish School District",
  "kind": "press_release",
  "url": "https://www.spearfish.k12.sd.us/news",
- "fetched_at": "2026-11-29T11:55:13-07:00",
+ "fetched_at": "2026-11-30T16:46:16-07:00",
  "count": 20,
  "records": [
-  {
-   "title": "Open Houses - Tuesday, August 25",
-   "url": "https://www.spearfish.k12.sd.us/o/ssd/article/3064283",
-   "published": "2026-08-06T15:05:00-06:00",
-   "description": "Spearfish School District Open Houses Tuesday, August 25",
-   "image_url": "https://core-docs.s3.amazonaws.com/spearfish_school_district/article/image/large_cc68ce04-833d-447b-83f0-34ad5b773dff.png",
-   "kind": "press_release",
-   "record_type": "press_release",
-   "source": "spearfish_school_news",
-   "source_label": "Spearfish School District",
-   "id": "8f9ba5731cf1",
-   "date": "2026-08-06",
-   "_first_seen": "2026-11-01"
-  },
   {
    "title": "School Board Meeting - Monday, August 10, 2026",
    "url": "https://www.spearfish.k12.sd.us/o/ssd/article/3065419",
@@ -285,6 +271,20 @@
    "id": "0a56cbbe923c",
    "date": "2026-11-24",
    "_first_seen": "2026-11-24"
+  },
+  {
+   "title": "Vacancy Notices",
+   "url": "https://www.spearfish.k12.sd.us/o/ssd/article/3632832",
+   "published": "2026-11-30T13:36:43-07:00",
+   "description": "Vacancy Notices https://www.spearfish.k12.sd.us/o/ssd/page/employment",
+   "image_url": "https://core-docs.s3.amazonaws.com/spearfish_school_district/article/image/large_5b59a7a9-69bf-4892-9662-cf345f9a907c.png",
+   "kind": "press_release",
+   "record_type": "press_release",
+   "source": "spearfish_school_news",
+   "source_label": "Spearfish School District",
+   "id": "419628e59d1a",
+   "date": "2026-11-30",
+   "_first_seen": "2026-11-30"
   }
  ]
 }
