@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-11-30T03:39:51-07:00",
- "count": 187,
+ "fetched_at": "2026-11-30T20:07:44-07:00",
+ "count": 188,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/government-politics/article_87052af8-b8cb-41a4-9264-4fe9fab80cc3.html",
@@ -2810,6 +2810,21 @@
    "id": "fa10f3381baf",
    "date": "2026-11-27",
    "_first_seen": "2026-11-28"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_1d79a410-2197-4f98-813e-878d3f497748.html",
+   "title": "Schools around the state adapting to changing needs",
+   "slug": "rapid-city-journal-schools-around-the-state-adapting-to-changing-needs",
+   "published": "2026-11-29",
+   "byline": "Emily DeCock South Dakota News Watch",
+   "description": "Schools across the nation are increasingly seeing the need to be creative to adapt to student needs and expectations that are ever-changing.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "4e35647cbe3c",
+   "date": "2026-11-29",
+   "_first_seen": "2026-11-30"
   }
  ]
 }

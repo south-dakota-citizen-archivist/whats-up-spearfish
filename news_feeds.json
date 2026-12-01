@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-11-30T03:39:51-07:00",
- "count": 87,
+ "fetched_at": "2026-11-30T20:07:43-07:00",
+ "count": 89,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/10/31/with-mining-remember-the-people-who-may-need-the-water-in-50-years-wont-be-at-the-hearing/",
@@ -1309,6 +1309,36 @@
    "source": "news_feeds",
    "id": "ee6c53058ace",
    "date": "2026-11-30",
+   "_first_seen": "2026-11-30"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/11/30/most-sd-voters-switched-parties-july-runoff-still-registered-republicans/",
+   "title": "Most South Dakotans who switched parties before the July runoff are still registered as Republicans",
+   "slug": "south-dakota-searchlight-most-south-dakotans-who-switched-parties-before-the-are",
+   "published": "2026-11-30",
+   "byline": "Makenzie Huber",
+   "description": "Mike Black doesn’t consider himself a Republican, but he’s registered as one. Black, of Rutland, was a registered Democrat for more than 20 years. He registered as a Republican in July because he wanted “a voice in who was going to be picked for governor.” The winner of that month’s Republican runoff election went on [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "bb309e172b3c",
+   "date": "2026-11-30",
+   "_first_seen": "2026-11-30"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/11/30/moving-inmates-from-elsewhere-could-soften-budget-impact-of-new-sioux-falls-prison-report-says/",
+   "title": "Moving inmates from elsewhere could soften budget impact of new Sioux Falls prison, report says",
+   "slug": "south-dakota-searchlight-moving-inmates-from-elsewhere-could-soften-budget-of",
+   "published": "2026-12-01",
+   "byline": "John Hult",
+   "description": "The impact to the state budget from a new men’s prison in Sioux Falls will be less than previously thought, according to the final report from a South Dakota prison task force. Moving inmates from other overcrowded facilities in the state will reduce the annual estimate by around $6 million, the report says. That trims [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "83d0f9e7a87b",
+   "date": "2026-12-01",
    "_first_seen": "2026-11-30"
   }
  ]
