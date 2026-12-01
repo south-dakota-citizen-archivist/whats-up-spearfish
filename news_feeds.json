@@ -3,24 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-11-30T20:07:43-07:00",
- "count": 89,
+ "fetched_at": "2026-12-01T11:08:26-07:00",
+ "count": 90,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/10/31/with-mining-remember-the-people-who-may-need-the-water-in-50-years-wont-be-at-the-hearing/",
-   "title": "Commentary: With mining, remember: The people who may need the water in 50 years won’t be at the hearing",
-   "slug": "south-dakota-searchlight-commentary-with-mining-remember-the-people-who-may-need",
-   "published": "2026-10-31",
-   "byline": "Brad Johnson",
-   "description": "Rapid City residents have packed public meetings debating data centers&#8217; enormous electricity demands and potentially significant water consumption. Meanwhile, the proposed Dewey–Burdock uranium mine in the southwestern Black Hills is seeking permission to use groundwater to deliberately change its chemistry, potentially threatening a major underground aquifer extending beyond South Dakota&#8217;s borders. The first controversy has [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "f1d8b150f0ae",
-   "date": "2026-10-31",
-   "_first_seen": "2026-11-01"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/01/pell-grants-will-fill-gap-in-welding-program-for-sioux-falls-prison-inmates/",
    "title": "Pell Grants will fill gap in welding program for Sioux Falls prison inmates",
@@ -637,21 +622,6 @@
    "_first_seen": "2026-11-11"
   },
   {
-   "url": "https://www.sdnewswatch.org/fact-brief-have-warm-fall-temperatures-in-south-dakota-set-records/",
-   "title": "Fact Brief: Have warm fall temperatures in South Dakota set records?",
-   "slug": "sd-newswatch-fact-brief-have-warm-fall-temperatures-in-south-dakota-set-records",
-   "published": "2026-11-12",
-   "byline": "Emily DeCock",
-   "description": "What temperature data from the around the state shows.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "0df9c4a38c28",
-   "date": "2026-11-12",
-   "_first_seen": "2026-11-12"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/12/customers-get-higher-bills-while-black-hills-energy-discovers-data-center-gold/",
    "title": "Commentary: Customers get higher bills while Black Hills Energy discovers data center gold",
    "slug": "south-dakota-searchlight-commentary-customers-get-higher-bills-while-black-hills",
@@ -678,6 +648,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "b4fe6bcda80a",
+   "date": "2026-11-12",
+   "_first_seen": "2026-11-12"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-have-warm-fall-temperatures-in-south-dakota-set-records/",
+   "title": "Fact Brief: Have warm fall temperatures in South Dakota set records?",
+   "slug": "sd-newswatch-fact-brief-have-warm-fall-temperatures-in-south-dakota-set-records",
+   "published": "2026-11-12",
+   "byline": "Emily DeCock",
+   "description": "What temperature data from the around the state shows.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "0df9c4a38c28",
    "date": "2026-11-12",
    "_first_seen": "2026-11-12"
   },
@@ -1325,6 +1310,36 @@
    "id": "bb309e172b3c",
    "date": "2026-11-30",
    "_first_seen": "2026-11-30"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-average-thanksgiving-gas-prices/",
+   "title": "Fact brief: Were average Thanksgiving gas prices the highest in history?",
+   "slug": "sd-newswatch-fact-brief-were-average-thanksgiving-gas-prices-the-highest-in",
+   "published": "2026-12-01",
+   "byline": "Emily DeCock",
+   "description": "Holiday travel keeps prices top-of-mind for drivers.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "127ef97a0fa2",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-01"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/01/two-south-dakota-lawmakers-named-to-national-bipartisan-policy-fellowship/",
+   "title": "Two South Dakota lawmakers named to national bipartisan policy fellowship",
+   "slug": "south-dakota-searchlight-two-south-dakota-lawmakers-named-to-national-bipartisan",
+   "published": "2026-12-01",
+   "byline": "Meghan O'Brien",
+   "description": "South Dakota state Sen. Amber Hulse, R-Hot Springs, and state Rep. Kadyn Wittman, D-Sioux Falls, have been selected to join a bipartisan national group of state lawmakers in the Future Caucus Innovation Fellowship. Thirty-eight lawmakers from 24 states will receive information from experts, policy resources, learning trips to organizations, and opportunities to work with fellow [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "cfb0582e341d",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-01"
   },
   {
    "url": "https://southdakotasearchlight.com/2026/11/30/moving-inmates-from-elsewhere-could-soften-budget-impact-of-new-sioux-falls-prison-report-says/",
