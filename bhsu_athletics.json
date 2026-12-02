@@ -3,7 +3,7 @@
  "name": "BHSU Athletics",
  "kind": "event",
  "url": "https://bhsuathletics.com/calendar",
- "fetched_at": "2026-11-30T16:45:27-07:00",
+ "fetched_at": "2026-12-02T04:17:42-07:00",
  "count": 121,
  "records": [
   {
@@ -295,8 +295,8 @@
    "conference": "Rocky Mountain Athletic Conference",
    "status": "A",
    "video_url": "https://rmacnetwork.com/bhsu/",
-   "stats_url": "https://www.statbroadcast.com/events/statbroadcast.php?gid=blac",
-   "tickets_url": null,
+   "stats_url": "https://gorockers.com/sidearmstats/wbball/summary",
+   "tickets_url": "https://tickets.gorockers.com/event/hardrocker-basketball-dh-vs-black-hills-state-6vb827",
    "result_team": null,
    "result_opp": null,
    "record_type": "event",

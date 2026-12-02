@@ -3,7 +3,7 @@
  "name": "Crow Peak Brewing",
  "kind": "beer",
  "url": "https://crowpeakbrewing.com/",
- "fetched_at": "2026-11-30T16:45:31-07:00",
+ "fetched_at": "2026-12-02T04:17:45-07:00",
  "count": 16,
  "records": [
   {
@@ -143,18 +143,18 @@
   },
   {
    "url": "https://crowpeakbrewing.com/",
-   "title": "Quaff the Magic Dragon",
-   "slug": "quaff-the-magic-dragon",
-   "abv": "4.2%",
-   "ibu": "19",
-   "image_url": "https://crowpeakbrewing.com/wp-content/uploads/2026/08/quaffthumbnail.png",
+   "title": "Trailhead Hazy",
+   "slug": "trailhead-hazy",
+   "abv": "7.0%",
+   "ibu": "50",
+   "image_url": "https://crowpeakbrewing.com/wp-content/uploads/2026/04/Small_Batch_Website_Thumbnail.png",
    "description": "",
    "record_type": "beer",
    "source_label": "Crow Peak Brewing",
    "kind": "beer",
    "source": "crow_peak_brewing",
-   "id": "e1c9547d55ee",
-   "_first_seen": "2026-11-01"
+   "id": "33c0a6d26faf",
+   "_first_seen": "2026-12-02"
   },
   {
    "url": "https://crowpeakbrewing.com/",
@@ -233,18 +233,18 @@
   },
   {
    "url": "https://crowpeakbrewing.com/",
-   "title": "Ian Munsick Pilsner",
-   "slug": "ian-munsick-pilsner",
-   "abv": "6.1%",
-   "ibu": "22",
-   "image_url": "https://crowpeakbrewing.com/wp-content/uploads/2026/04/Small_Batch_Website_Thumbnail.png",
+   "title": "Bugling Bull - Amber Lager",
+   "slug": "bugling-bull-amber-lager",
+   "abv": "5.7%",
+   "ibu": "16",
+   "image_url": "https://crowpeakbrewing.com/wp-content/uploads/2021/09/Bugling-Bull-Lager-tap-handle-sticker.jpg",
    "description": "",
    "record_type": "beer",
    "source_label": "Crow Peak Brewing",
    "kind": "beer",
    "source": "crow_peak_brewing",
-   "id": "62458b8a03bd",
-   "_first_seen": "2026-11-01"
+   "id": "2d2ab808c46d",
+   "_first_seen": "2026-12-02"
   }
  ]
 }

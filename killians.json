@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-11-30T16:45:32-07:00",
+ "fetched_at": "2026-12-02T04:17:47-07:00",
  "count": 17,
  "records": [
   {
@@ -116,7 +116,7 @@
    "abv": "6%",
    "ibu": "3",
    "brewery": "Schell’s Brewery",
-   "rating": "3.86",
+   "rating": "3.87",
    "image_url": "https://labels.untappd.com/7612222",
    "record_type": "beer",
    "source_label": "Killian's",
@@ -126,21 +126,21 @@
    "_first_seen": "2026-11-30"
   },
   {
-   "url": "https://untappd.com/b/look-s-beer-co-warm-gun/3566121",
-   "title": "Warm Gun",
-   "slug": "warm-gun",
+   "url": "https://untappd.com/b/lupulin-brewing-company-trail-jorts/7199307",
+   "title": "Trail Jorts",
+   "slug": "trail-jorts",
    "category": "IPA - American",
-   "abv": "7%",
-   "ibu": "67",
-   "brewery": "Look's Beer Co.",
-   "rating": "3.85",
-   "image_url": "https://labels.untappd.com/3566121",
+   "abv": "6.6%",
+   "ibu": "",
+   "brewery": "Lupulin Brewing Company",
+   "rating": "3.77",
+   "image_url": "https://labels.untappd.com/7199307",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "081b2ad6567e",
-   "_first_seen": "2026-11-21"
+   "id": "d3fc05147aca",
+   "_first_seen": "2026-12-02"
   },
   {
    "url": "https://untappd.com/b/surly-brewing-company-darkness/2100546",
