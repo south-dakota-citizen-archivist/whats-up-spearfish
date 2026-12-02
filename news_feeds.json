@@ -3,24 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-01T11:08:26-07:00",
- "count": 90,
+ "fetched_at": "2026-12-02T08:48:47-07:00",
+ "count": 91,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/01/pell-grants-will-fill-gap-in-welding-program-for-sioux-falls-prison-inmates/",
-   "title": "Pell Grants will fill gap in welding program for Sioux Falls prison inmates",
-   "slug": "south-dakota-searchlight-pell-grants-will-fill-gap-in-welding-program-for-sioux",
-   "published": "2026-11-01",
-   "byline": "John Hult",
-   "description": "Inmates in the Sioux Falls area can now access Pell Grants to pay for slots in welding courses in the community and diesel mechanic courses inside prison walls. Students can apply for federally funded Pell Grants to help them pay for post-secondary education. Since 2023, inmates in the U.S. have been allowed to apply for [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "40b991be5cbb",
-   "date": "2026-11-01",
-   "_first_seen": "2026-11-01"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/02/south-dakotans-set-to-decide-races-for-governor-congress-legislature-and-4-ballot-questions/",
    "title": "South Dakotans set to decide races for governor, Congress, Legislature and 4 ballot questions",
@@ -667,21 +652,6 @@
    "_first_seen": "2026-11-12"
   },
   {
-   "url": "https://www.sdnewswatch.org/black-hills-lakes-walleye-fisheries/",
-   "title": "Efforts to bring walleye fisheries to Black Hills lakes falling short",
-   "slug": "sd-newswatch-efforts-to-bring-walleye-fisheries-to-black-hills-lakes-falling",
-   "published": "2026-11-13",
-   "byline": "Bart Pfankuch",
-   "description": "Despite more than 1.3 million being stocked, two targeted lakes have not generated a sustained population of the state's most coveted game fish.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "fd94c4ac2283",
-   "date": "2026-11-13",
-   "_first_seen": "2026-11-13"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/13/podcast-nominated-speaker-of-the-state-house-says-hell-expect-the-unexpected-in-2027-session/",
    "title": "Podcast: Nominated speaker of the state House says he’ll ‘expect the unexpected’ in 2027 session",
    "slug": "south-dakota-searchlight-podcast-nominated-speaker-of-the-state-house-says-hell",
@@ -708,6 +678,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "81a5a30a0ab3",
+   "date": "2026-11-13",
+   "_first_seen": "2026-11-13"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/black-hills-lakes-walleye-fisheries/",
+   "title": "Efforts to bring walleye fisheries to Black Hills lakes falling short",
+   "slug": "sd-newswatch-efforts-to-bring-walleye-fisheries-to-black-hills-lakes-falling",
+   "published": "2026-11-13",
+   "byline": "Bart Pfankuch",
+   "description": "Despite more than 1.3 million being stocked, two targeted lakes have not generated a sustained population of the state's most coveted game fish.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "fd94c4ac2283",
    "date": "2026-11-13",
    "_first_seen": "2026-11-13"
   },
@@ -1327,6 +1312,21 @@
    "_first_seen": "2026-12-01"
   },
   {
+   "url": "https://southdakotasearchlight.com/2026/12/01/south-dakotas-second-safe-haven-baby-box-installed-in-sioux-falls/",
+   "title": "South Dakota’s second Safe Haven Baby Box installed in Sioux Falls",
+   "slug": "south-dakota-searchlight-south-dakotas-second-safe-haven-baby-box-installed-in",
+   "published": "2026-12-01",
+   "byline": "Makenzie Huber",
+   "description": "Avera Health installed South Dakota’s second Safe Haven Baby Box on Tuesday, the health system announced. The climate-controlled and monitored box is near the entrance to an emergency room at Avera McKennan Hospital &#38; University Health Center in central Sioux Falls. A 2025 state law allows South Dakota communities and organizations to install the baby [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "3c7c24b8ac05",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-02"
+  },
+  {
    "url": "https://southdakotasearchlight.com/2026/12/01/two-south-dakota-lawmakers-named-to-national-bipartisan-policy-fellowship/",
    "title": "Two South Dakota lawmakers named to national bipartisan policy fellowship",
    "slug": "south-dakota-searchlight-two-south-dakota-lawmakers-named-to-national-bipartisan",
@@ -1355,6 +1355,21 @@
    "id": "83d0f9e7a87b",
    "date": "2026-12-01",
    "_first_seen": "2026-11-30"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-missouri-river-pipeline-congress/",
+   "title": "Millions for Missouri River pipeline studies edging forward in Congress",
+   "slug": "sd-newswatch-millions-for-missouri-river-pipeline-studies-edging-forward-in",
+   "published": "2026-12-02",
+   "byline": "Bart Pfankuch",
+   "description": "The money would pay for studies needed to jumpstart proposed pipelines from the Missouri River to bring water to hundreds of thousands of current and future residents of South Dakota.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "386c9a314c92",
+   "date": "2026-12-02",
+   "_first_seen": "2026-12-02"
   }
  ]
 }

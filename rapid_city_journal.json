@@ -3,24 +3,9 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-01T11:08:25-07:00",
- "count": 199,
+ "fetched_at": "2026-12-02T08:48:46-07:00",
+ "count": 201,
  "records": [
-  {
-   "url": "https://rapidcityjournal.com/news/local/government-politics/article_87052af8-b8cb-41a4-9264-4fe9fab80cc3.html",
-   "title": "What's on the Rapid City Council's Monday, Nov. 2, agenda?",
-   "slug": "rapid-city-journal-what-s-on-the-rapid-city-council-s-monday-nov-2-agenda",
-   "published": "2026-11-01",
-   "byline": "FRANK ESPINOZA Journal staff",
-   "description": "A look at some items of interest on the agenda for the 6:30 p.m. Monday, Nov. 2, Rapid City Council meeting.",
-   "record_type": "news",
-   "source_label": "Rapid City Journal",
-   "kind": "news",
-   "source": "rapid_city_journal",
-   "id": "35cb4c78c519",
-   "date": "2026-11-01",
-   "_first_seen": "2026-11-02"
-  },
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_ea0d61e9-ec0b-5668-bb19-d9f17c1fc588.html",
    "title": "Michelle Marie Leach",
@@ -2827,21 +2812,6 @@
    "_first_seen": "2026-11-30"
   },
   {
-   "url": "https://rapidcityjournal.com/news/local/obituaries/article_a3522783-aec2-59a3-a337-94129daefa67.html",
-   "title": "Daniel Schmidt",
-   "slug": "rapid-city-journal-daniel-schmidt",
-   "published": "2026-11-30",
-   "byline": "",
-   "description": "October 15, 1951 - November 25, 2026",
-   "record_type": "news",
-   "source_label": "Rapid City Journal",
-   "kind": "news",
-   "source": "rapid_city_journal",
-   "id": "5419ef16a221",
-   "date": "2026-11-30",
-   "_first_seen": "2026-12-01"
-  },
-  {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_10ab526f-aa95-5f3e-94d3-9b8793bc9a81.html",
    "title": "Noroja Holso",
    "slug": "rapid-city-journal-noroja-holso",
@@ -2898,6 +2868,21 @@
    "kind": "news",
    "source": "rapid_city_journal",
    "id": "962276effcfb",
+   "date": "2026-11-30",
+   "_first_seen": "2026-12-01"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_a3522783-aec2-59a3-a337-94129daefa67.html",
+   "title": "Daniel Schmidt",
+   "slug": "rapid-city-journal-daniel-schmidt",
+   "published": "2026-11-30",
+   "byline": "",
+   "description": "October 15, 1951 - November 25, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "5419ef16a221",
    "date": "2026-11-30",
    "_first_seen": "2026-12-01"
   },
@@ -2990,6 +2975,51 @@
    "id": "7a2733c3a494",
    "date": "2026-11-30",
    "_first_seen": "2026-12-01"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/government-politics/article_c72dc6bb-ab77-4604-a01c-db05e1fccffe.html",
+   "title": "County dissolves Black Hills Marketplace TIF after landowner dies; project 'in limbo'",
+   "slug": "rapid-city-journal-county-dissolves-black-hills-marketplace-tif-after-landowner",
+   "published": "2026-12-01",
+   "byline": "MADISON WILLIS<br>Journal staff",
+   "description": "The future of the $68 million Black Hills Marketplace development in Pennington County — with a small portion in Rapid City limits — is \"in limbo\" following the death of the project’s landowner.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "ec7c14a4e7b5",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-02"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_a6fe9ed3-da11-44ca-a65e-dc2d66a7ece3.html",
+   "title": "City reminds public of free downtown parking on holiday season Saturdays",
+   "slug": "rapid-city-journal-city-reminds-public-of-free-downtown-parking-on-holiday",
+   "published": "2026-12-01",
+   "byline": "City of Rapid City",
+   "description": "The City of Rapid City is again offering free parking at downtown meters on Saturdays during the Christmas holiday period.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "0f2e2263af07",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-02"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_e0148d1d-e8cd-4c1e-be3c-0c53598f2de0.html",
+   "title": "Local law enforcement launches drive sober campaign during holiday season",
+   "slug": "rapid-city-journal-local-law-enforcement-launches-drive-sober-campaign-during",
+   "published": "2026-12-01",
+   "byline": "Journal staff",
+   "description": "State and local law enforcement are partnering together for a high-visibility enforcement campaign aimed to deter impaired driving and protecting every family on the road this winter holiday season.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "bda486e157dc",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-02"
   }
  ]
 }
