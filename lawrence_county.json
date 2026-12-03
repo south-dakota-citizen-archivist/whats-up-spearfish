@@ -3,8 +3,8 @@
  "name": "Lawrence County Agenda Center",
  "kind": "document",
  "url": "https://www.lawrence.sd.us/AgendaCenter",
- "fetched_at": "2026-12-02T04:17:47-07:00",
- "count": 6,
+ "fetched_at": "2026-12-03T08:18:26-07:00",
+ "count": 7,
  "records": [
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1358",
@@ -89,6 +89,23 @@
    "id": "ce39a6df37a4",
    "date": "2026-11-30",
    "_first_seen": "2026-11-24"
+  },
+  {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1367",
+   "title": "December 8, 2026 ~ County Commission and BOA Proposed Meeting Agendas and Information Packet",
+   "meeting_date": "December 8, 2026",
+   "published": "2026-12-08",
+   "updated_note": "",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "start_time": "",
+   "join_url": "",
+   "dial_in": {},
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "40911f7a12b7",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-03"
   }
  ]
 }

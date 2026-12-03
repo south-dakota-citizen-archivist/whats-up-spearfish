@@ -3,8 +3,8 @@
  "name": "Lawrence County Jobs",
  "kind": "job",
  "url": "https://lawrence.sd.us/381/Employment-Opportunities",
- "fetched_at": "2026-12-02T04:17:49-07:00",
- "count": 3,
+ "fetched_at": "2026-12-03T08:18:29-07:00",
+ "count": 4,
  "records": [
   {
    "url": "https://lawrence.sd.us/DocumentCenter/View/2188/Job-Opening---Correctional-Officer-I-Part-Time-PDF",
@@ -56,6 +56,23 @@
    "id": "8382b55925d3",
    "date": "2026-10-13",
    "_first_seen": "2026-11-03"
+  },
+  {
+   "url": "https://lawrence.sd.us/DocumentCenter/View/2327/Job-Opening---Accounting-Clerk-PDF",
+   "title": "Accounting Clerk",
+   "slug": "accounting-clerk",
+   "department": "Lawrence County Auditor’s Office",
+   "description": "Scanning, filing, indexing, data entry, answering phones, general office duties, bookkeeping, voter registration, election processing, typing, minute taking and assisting the public.",
+   "record_type": "job",
+   "source_label": "Lawrence County",
+   "published": "2026-12-01",
+   "closing": "Open until filled",
+   "salary": "$23.00 hour",
+   "kind": "job",
+   "source": "lawrence_county_jobs",
+   "id": "2cc250f83c98",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-03"
   }
  ]
 }

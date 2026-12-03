@@ -3,7 +3,7 @@
  "name": "Native plants of the Black Hills",
  "kind": "plant",
  "url": "https://www.inaturalist.org/places/black-hills-national-forest-us",
- "fetched_at": "2026-12-02T04:18:20-07:00",
+ "fetched_at": "2026-12-03T08:19:00-07:00",
  "count": 395,
  "records": [
   {
@@ -32,7 +32,7 @@
    "photo_credit": "(c) Thayne Tuason, some rights reserved (CC BY-NC)",
    "url": "https://www.inaturalist.org/taxa/47359",
    "wikipedia_url": "https://en.wikipedia.org/wiki/Apocynum androsaemifolium",
-   "sightings": 251,
+   "sightings": 252,
    "kind": "plant",
    "record_type": "plant",
    "source": "native_plants_spotlight",
@@ -6455,7 +6455,7 @@
    "scientific_name": "Sporobolus michauxianus",
    "summary": "Spartina pectinata is a species of cordgrass known by the common names prairie cordgrass, freshwater cordgrass, tall marshgrass, and sloughgrass. It is native to much of North America, including central and eastern Canada and most of the contiguous United States except for the southwestern and southeastern regions.",
    "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22265965/medium.jpg",
-   "photo_credit": "(c) Mike B, some rights reserved (CC BY-SA), uploaded by Mike B",
+   "photo_credit": "(c) Mike B, einige Rechte vorbehalten (CC BY-SA), hochgeladen von Mike B",
    "url": "https://www.inaturalist.org/taxa/772984",
    "wikipedia_url": "https://en.wikipedia.org/wiki/Sporobolus michauxianus",
    "sightings": 10,

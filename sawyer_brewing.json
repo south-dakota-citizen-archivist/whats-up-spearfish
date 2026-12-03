@@ -3,8 +3,8 @@
  "name": "Sawyer Brewing Co.",
  "kind": "beer",
  "url": "https://www.sawyerbrewingco.com/menu",
- "fetched_at": "2026-12-02T04:18:17-07:00",
- "count": 16,
+ "fetched_at": "2026-12-03T08:18:53-07:00",
+ "count": 17,
  "records": [
   {
    "url": "https://www.sawyerbrewingco.com/menu",
@@ -473,6 +473,23 @@
    "source": "sawyer_brewing",
    "id": "ff36123bd2a8",
    "_first_seen": "2026-11-09"
+  },
+  {
+   "url": "https://www.sawyerbrewingco.com/menu",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5c484d047c9327393b19dc04/8aad3f75-9cb4-4fa9-9238-ad157dfceab1/wreathclasssmall.jpg",
+   "title": ".~ igo .",
+   "slug": "igo",
+   "category": "Dark Side",
+   "description": "a3 fy ome Py, ae PNG om Ga: fe By, aS | “@ if Q =f: » be aoa Ifa y Za te ‘ge er O-4 Teh oe. - a” eal Af ON Se as BP Ni AEE: ie ep Fee ee: a Gee % aa be 4g mes CIAL WREATH BAR ea, } ; ; )/ FA ‘FG eat | Fee Nem EO) sas DY) ee ie Cone Re aeae way ae gf eer ch? Cee ate a x = ad oy eee YF 4 @ BN : ve oR ryt aa! Se a Ps, oe 5 iY i ay “¢ Ae ry iS cg sk Cory ” ER Dave ke a \" es wy a e/a’ Saeed fe UNE x Rea st\" 2 ue c nS fc) LNs baad Ve Se iy Nea ; o",
+   "abv": "",
+   "notes": "",
+   "prices": [],
+   "record_type": "beer",
+   "source_label": "Sawyer Brewing Co.",
+   "kind": "beer",
+   "source": "sawyer_brewing",
+   "id": "54ce2c0c9d9c",
+   "_first_seen": "2026-12-03"
   }
  ]
 }
