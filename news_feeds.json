@@ -3,54 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-02T08:48:47-07:00",
- "count": 91,
+ "fetched_at": "2026-12-03T11:31:07-07:00",
+ "count": 90,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/02/south-dakotans-set-to-decide-races-for-governor-congress-legislature-and-4-ballot-questions/",
-   "title": "South Dakotans set to decide races for governor, Congress, Legislature and 4 ballot questions",
-   "slug": "south-dakota-searchlight-south-dakotans-set-to-decide-races-for-governor-and-4",
-   "published": "2026-11-02",
-   "byline": "South Dakota Searchlight staff",
-   "description": "Tuesday is Election Day in South Dakota, with races for state and legislative offices, four statewide ballot questions, and a variety of local races and questions. Nationally, control of both chambers of Congress is up for grabs, with implications for South Dakota Republican John Thune’s status as U.S. Senate majority leader. Polls are open from [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "28c9fd1539e6",
-   "date": "2026-11-02",
-   "_first_seen": "2026-11-03"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/02/rural-south-dakotas-growth-strategy-has-to-start-under-a-roof/",
-   "title": "Commentary: Rural South Dakota’s growth strategy has to start under a roof",
-   "slug": "south-dakota-searchlight-commentary-rural-south-dakotas-growth-strategy-has-to-a",
-   "published": "2026-11-02",
-   "byline": "Marcia Erickson",
-   "description": "On any given day in Sisseton, Milbank or Winner, you will pass an employer with a hiring sign in the window, or you will see an advertisement on social media or in the local newspaper. Some have been advertising for six months. Some for a year. The applicants are out there, and they&#8217;re interested. The [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "5f3bf1ee01e9",
-   "date": "2026-11-02",
-   "_first_seen": "2026-11-02"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/south-dakota-aquifers-water-supplies/",
-   "title": "Major aquifers in South Dakota in decline, threatening fresh water supplies",
-   "slug": "sd-newswatch-major-aquifers-in-south-dakota-in-decline-threatening-fresh-water",
-   "published": "2026-11-02",
-   "byline": "Bart Pfankuch",
-   "description": "\"We’ll reach a point where all the currently available water supply will all be in use, and in that case, the next family or business that comes to South Dakota will have to bring their own water.\"",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "86a2cd3ac200",
-   "date": "2026-11-02",
-   "_first_seen": "2026-11-02"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/03/voter-interviews-reflect-struggle-for-south-dakota-democrats-as-party-hopes-for-gains-nationally/",
    "title": "Voter interviews reflect struggle for South Dakota Democrats as party hopes for gains nationally",
@@ -697,21 +652,6 @@
    "_first_seen": "2026-11-13"
   },
   {
-   "url": "https://www.sdnewswatch.org/midwest-history-conference-lost-region/",
-   "title": "Free Midwest history conference to host nationally acclaimed speakers, academics",
-   "slug": "sd-newswatch-free-midwest-history-conference-to-host-nationally-acclaimed",
-   "published": "2026-11-14",
-   "byline": "Molly Wetsch",
-   "description": "Conference places Sioux Falls at \"the heartland of the heartland\" with theme of America's 250th anniversary.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "7dad4cb6a352",
-   "date": "2026-11-14",
-   "_first_seen": "2026-11-14"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/14/south-dakota-floats-toward-moderation-even-without-a-wave/",
    "title": "Commentary: South Dakota floats toward moderation, even without a wave",
    "slug": "south-dakota-searchlight-commentary-south-dakota-floats-toward-moderation-even-a",
@@ -723,6 +663,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "c507c2ecdd18",
+   "date": "2026-11-14",
+   "_first_seen": "2026-11-14"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/midwest-history-conference-lost-region/",
+   "title": "Free Midwest history conference to host nationally acclaimed speakers, academics",
+   "slug": "sd-newswatch-free-midwest-history-conference-to-host-nationally-acclaimed",
+   "published": "2026-11-14",
+   "byline": "Molly Wetsch",
+   "description": "Conference places Sioux Falls at \"the heartland of the heartland\" with theme of America's 250th anniversary.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "7dad4cb6a352",
    "date": "2026-11-14",
    "_first_seen": "2026-11-14"
   },
@@ -1370,6 +1325,36 @@
    "id": "386c9a314c92",
    "date": "2026-12-02",
    "_first_seen": "2026-12-02"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/02/eastern-south-dakota-water-pipeline-project-takes-step-toward-securing-water-rights/",
+   "title": "Eastern South Dakota water pipeline project takes step toward securing water rights",
+   "slug": "south-dakota-searchlight-eastern-south-dakota-water-pipeline-project-takes-step",
+   "published": "2026-12-02",
+   "byline": "Meghan O'Brien",
+   "description": "A proposed Missouri River pipeline project is starting the process to obtain water rights, following a recommendation of approval from the South Dakota Water Management Board on Wednesday in Pierre. Dakota Mainstem is a collaboration of more than 50 municipal and rural water providers. They hope to build a pipeline system that would serve about [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "af3271b2c3ea",
+   "date": "2026-12-02",
+   "_first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-sales-tax-revenue-budget-address/",
+   "title": "Ahead of budget address, sales tax revenue increasing in SD",
+   "slug": "sd-newswatch-ahead-of-budget-address-sales-tax-revenue-increasing-in-sd",
+   "published": "2026-12-03",
+   "byline": "Molly Wetsch",
+   "description": "Despite higher cost of living, consumer attitudes are generally positive. See the data and learn more about how sales taxes work in the state.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "2c6a66ac4f4c",
+   "date": "2026-12-03",
+   "_first_seen": "2026-12-03"
   }
  ]
 }
