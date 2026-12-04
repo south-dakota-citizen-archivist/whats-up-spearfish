@@ -3,30 +3,12 @@
  "name": "Fire danger & wildfires",
  "kind": "fire",
  "url": "https://www.weather.gov/unr/",
- "fetched_at": "2026-12-03T11:31:07-07:00",
+ "fetched_at": "2026-12-04T03:00:12-07:00",
  "data": {
-  "errors": [],
+  "errors": [
+   "danger: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.cache/sdfetch/hosts.json.partial' -> '/home/runner/.cache/sdfetch/hosts.json'"
+  ],
   "incidents": [],
-  "danger": {
-   "issued": "210 AM MST Thu Dec 3 2026",
-   "zones": [
-    {
-     "name": "Harding, Butte, Sturgis/Piedmont Foothills",
-     "level": "High",
-     "description": "The grassland fire danger index will reach the high category this afternoon. Unfavorable weather conditions and low moisture content of grasses, and other dry organic material on the ground, indicate that there is high potential for a fire to spread. Outdoor burning should be restricted to early morning or evening hours when wind speeds are usually lower and the relative humidity is higher."
-    },
-    {
-     "name": "Northern Perkins, Northern Meade Co Plains, Northern Foothills, Rapid City, Southern Meade Co Plains, Southern Perkins",
-     "level": "Moderate",
-     "description": "The grassland fire danger index will reach the moderate category this afternoon. Marginal weather conditions or a lowering moisture content of grasses, and other dry organic material on the ground, indicate that there is some potential for a fire to spread. Any outdoor burning should be closely monitored."
-    },
-    {
-     "name": "Ziebach, Southern Foothills, Custer Co Plains, Pennington Co Plains, Haakon, Western Fall River, Northern Oglala Lakota, Northern Jackson, Bennett, Mellette, Todd, Tripp, Hermosa Foothills, Eastern Fall River, Southern Oglala Lakota, Southern Jackson",
-     "level": "Low",
-     "description": "The grassland fire danger index will reach the low category this afternoon. Favorable weather conditions or a high moisture content of grasses, and other dry organic material on the ground, indicate that the probability of a fast moving fire is low. Outdoor burning under these conditions can usually be performed with reasonable safety precautions, but should be monitored."
-    }
-   ],
-   "url": "https://forecast.weather.gov/product.php?site=UNR&issuedby=UNR&product=RFD&format=TXT&version=1&glossary=0"
-  }
+  "danger": null
  }
 }
