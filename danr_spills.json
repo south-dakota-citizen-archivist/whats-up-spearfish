@@ -3,7 +3,7 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-03T08:19:15-07:00",
+ "fetched_at": "2026-12-04T12:30:16-07:00",
  "count": 68,
  "records": [
   {
@@ -4323,10 +4323,6 @@
      "size": 7692974
     },
     {
-     "url": "https://danr.sd.gov/spillimages/2025/2025.171_RBCAEvalSiteAssWrkPlan.pdf",
-     "size": 5960761
-    },
-    {
      "url": "https://danr.sd.gov/spillimages/2025/2025.171_2026Apr_Tier 2 Report.pdf",
      "size": 7951644
     },
@@ -4431,9 +4427,6 @@
       }
      ],
      "version": 4
-    },
-    "2025.171_RBCAEvalSiteAssWrkPlan.pdf": {
-     "forms": []
     },
     "2025.171_2026Apr_Tier 2 Report.pdf": {
      "forms": []

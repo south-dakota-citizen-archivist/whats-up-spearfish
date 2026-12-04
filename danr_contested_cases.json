@@ -3,7 +3,7 @@
  "name": "SD DANR contested cases",
  "kind": "case",
  "url": "https://danr.sd.gov/public/ContestedCase.aspx",
- "fetched_at": "2026-12-03T08:18:25-07:00",
+ "fetched_at": "2026-12-04T12:29:34-07:00",
  "count": 8,
  "records": [
   {
@@ -49,22 +49,22 @@
    "url": "https://danr.sd.gov/public/ccdocs.aspx?CCID=CCID124",
    "documents": [
     {
-     "title": "Petitioners' Joint Motion to Modify Site Inspection Order, Compel Inspection, and Supplement the Record Pursuant to SDCL 1-26-21",
-     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Nov 27 2026 Pet Motion w 2 exhibits scanned copy to BOM   Parties.pdf",
-     "added": "2026-11-30"
+     "title": "Affidavit of Jeff Barber in Support of City of Rapid City's Motion for Partial Summary Judgment on Status of Rapid City Landfill as a Type I Facility and City of Rapid City's Motion to Preclude Evidence on Matters Outside Scope of Contested Case",
+     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Affidavit of Jeff Barber.pdf",
+     "added": "2026-12-03"
     },
     {
-     "title": "Petitioners' Joint Objection to City of Rapid City's Motion for Protection Order and Response to Johnsons' Joint Motion to Compel Discovery and Petitioners' Request for Immediate Pre-Hearing Conference",
-     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Nov 2 2026 Pet Obj Rqt Hrg Conference.pdf",
-     "added": "2026-11-02"
+     "title": "City of Rapid City's Response to Petitioners' Statement of Undisputed Material Facts and Separate Statement of Undisputed Material Facts",
+     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/City Response to Petitioners' Statement of Undisputed Material Facts and Separate Statement of Undisputed Material Facts.pdf",
+     "added": "2026-12-03"
     },
     {
-     "title": "City of Rapid City's Motion for Protective Order and Response to Johnsons' Joint Motion to Compel Discovery",
-     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/City of Rapid City Ltr and Motion for Protective Order and Response to Johnsons' Joint Motion to Compel Discovery.pdf",
-     "added": "2026-11-02"
+     "title": "City of Rapid City's Motion for Partial Summary Judgment on Status of Rapid City Landfill as a Type I Facility and Memorandum of Support",
+     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/City Motion for Partial Summary Judgment on Status of Rapid City Landfill as Type I Facility and Memorandum of Support_.pdf",
+     "added": "2026-12-03"
     }
    ],
-   "updated": "2026-11-30",
+   "updated": "2026-12-03",
    "kind": "case",
    "record_type": "case",
    "source": "danr_contested_cases",

@@ -3,7 +3,7 @@
  "name": "City of Spearfish",
  "kind": "document",
  "url": "https://spearfishsd.portal.civicclerk.com/",
- "fetched_at": "2026-12-03T08:18:59-07:00",
+ "fetched_at": "2026-12-04T12:30:09-07:00",
  "count": 92,
  "records": [
   {
@@ -8958,8 +8958,57 @@
    "has_media": true,
    "media_url": "https://cpmedia.azureedge.net/spearfishsd/facffffb8b.mp4",
    "media_page": "https://spearfishsd.portal.civicclerk.com/event/2199/media",
-   "chapters": [],
-   "join_url": "https://us02web.zoom.us/j/87635602244",
+   "chapters": [
+    {
+     "id": 7005,
+     "t": 781,
+     "title": "1. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7006,
+     "t": 1878,
+     "title": "2. Review City Council Agenda.",
+     "sub": false
+    },
+    {
+     "id": 7007,
+     "t": 1878,
+     "title": "2.A. Review the City Council Agenda for 12/7/2026.",
+     "sub": true
+    },
+    {
+     "id": 7008,
+     "t": 835,
+     "title": "3. Items for Discussion",
+     "sub": false
+    },
+    {
+     "id": 7009,
+     "t": 837,
+     "title": "3.A. Lookout Mountain Emergency Watershed Protection Program Presentation.",
+     "sub": true
+    },
+    {
+     "id": 7010,
+     "t": 3856,
+     "title": "4. Public Comment",
+     "sub": false
+    },
+    {
+     "id": 7011,
+     "t": 4049,
+     "title": "5. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7012,
+     "t": 4232,
+     "title": "6. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "",
    "record_type": "document",
    "source_label": "City of Spearfish",
    "url": "https://spearfishsd.portal.civicclerk.com/event/2199/files/agenda/11036",
@@ -8983,8 +9032,57 @@
    "has_media": true,
    "media_url": "https://cpmedia.azureedge.net/spearfishsd/facffffb8b.mp4",
    "media_page": "https://spearfishsd.portal.civicclerk.com/event/2199/media",
-   "chapters": [],
-   "join_url": "https://us02web.zoom.us/j/87635602244",
+   "chapters": [
+    {
+     "id": 7005,
+     "t": 781,
+     "title": "1. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7006,
+     "t": 1878,
+     "title": "2. Review City Council Agenda.",
+     "sub": false
+    },
+    {
+     "id": 7007,
+     "t": 1878,
+     "title": "2.A. Review the City Council Agenda for 12/7/2026.",
+     "sub": true
+    },
+    {
+     "id": 7008,
+     "t": 835,
+     "title": "3. Items for Discussion",
+     "sub": false
+    },
+    {
+     "id": 7009,
+     "t": 837,
+     "title": "3.A. Lookout Mountain Emergency Watershed Protection Program Presentation.",
+     "sub": true
+    },
+    {
+     "id": 7010,
+     "t": 3856,
+     "title": "4. Public Comment",
+     "sub": false
+    },
+    {
+     "id": 7011,
+     "t": 4049,
+     "title": "5. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7012,
+     "t": 4232,
+     "title": "6. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "",
    "record_type": "document",
    "source_label": "City of Spearfish",
    "url": "https://spearfishsd.portal.civicclerk.com/event/2199/files/agenda-packet/11037",

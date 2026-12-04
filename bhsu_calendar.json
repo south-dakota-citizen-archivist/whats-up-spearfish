@@ -3,8 +3,8 @@
  "name": "BHSU Campus Calendar",
  "kind": "event",
  "url": "https://bhsu.edu/campus-calendar.html",
- "fetched_at": "2026-12-03T08:18:15-07:00",
- "count": 6,
+ "fetched_at": "2026-12-04T12:29:26-07:00",
+ "count": 8,
  "records": [
   {
    "event_id": "684ec03a-b880-4576-911c-a151b136110d",
@@ -50,8 +50,8 @@
    "image_alt": "",
    "organizer": "",
    "tags": [
-    "Community Event",
     "Alumni Event",
+    "Community Event",
     "BHSU Event"
    ],
    "featured": false,
@@ -82,8 +82,8 @@
    "image_alt": "",
    "organizer": "",
    "tags": [
-    "Community Event",
     "Alumni Event",
+    "Community Event",
     "BHSU Event",
     "Concert"
    ],
@@ -101,6 +101,38 @@
    "date": "2026-12-06",
    "event_category": "campus",
    "_first_seen": "2026-11-01"
+  },
+  {
+   "event_id": "cbd2a29c-9576-48a1-b0bb-a0c1f811711e",
+   "url": "https://bhsu.edu/campus-calendar.html#event-details/cbd2a29c-9576-48a1-b0bb-a0c1f811711e",
+   "title": "The Hook Young Professionals Holiday Social",
+   "slug": "the-hook-young-professionals-holiday-social",
+   "description": "Holiday Social with The Clubhouse! Golf Simulators Appetizers Provided 1 Free Drink Ticket! December 8th from 4 to 6 p.m. at the Clubhouse: 3540 E Colorado BLVD",
+   "start_dt": "2026-12-08T23:00",
+   "end_dt": "2026-12-09T01:00",
+   "location": "Off Campus The Clubhouse",
+   "image_url": "https://bhsu.edu/_images/images/events/events-images/20261201110853_hook%20holiday%20social%202.jpg",
+   "image_alt": "Green poster with golf clubs and event information.",
+   "organizer": "Amelia Klug",
+   "tags": [
+    "Community Event",
+    "Student Life",
+    "Career Development"
+   ],
+   "featured": false,
+   "ticket_url": "",
+   "category": "Campus Calendar/Events",
+   "record_type": "event",
+   "source_label": "BHSU Campus Calendar",
+   "kind": "event",
+   "source": "bhsu_calendar",
+   "id": "4db3de661c90",
+   "start": "2026-12-08T16:00:00-07:00",
+   "end": "2026-12-08T18:00:00-07:00",
+   "all_day": false,
+   "date": "2026-12-08",
+   "event_category": "campus",
+   "_first_seen": "2026-12-04"
   },
   {
    "event_id": "463ab0a3-f629-49de-868c-81541775ca25",
@@ -193,6 +225,38 @@
    "date": "2027-01-21",
    "event_category": "campus",
    "_first_seen": "2026-11-01"
+  },
+  {
+   "event_id": "757f637e-6e0f-4717-b9bf-273e28a959ed",
+   "url": "https://bhsu.edu/campus-calendar.html#event-details/757f637e-6e0f-4717-b9bf-273e28a959ed",
+   "title": "Those Who Remain Turn the Pages",
+   "slug": "those-who-remain-turn-the-pages",
+   "description": "Those Who Remain Turn the Pages By Del Martin Directed by Aiden Whitley A suspenseful thriller! Play Woodburn Black Box Theatre March 4, 5, 6 and 11, 12, 13 at 7 pm Mild Adult Themes There are zombies outside, but two cousins trapped in an abandoned restaurant find the other humans sharing their hiding place might be even more dangerous. A group of friends meet in secret about whether it’s time to flee their hometown being slowly overtaken by a vampire-like population…unless it’s already too late. A “monster” is accused of wreaking havoc upon a community, but everyone must decide its fate together, including the audience. Those Who Remain Turn the Pages is a terrifying and timely triptych of tales that makes life-or-death decisions inescapable for its characters and its audience alike – because when darkness falls, people start to show you who they really are. Ticket Info: Adult - $20 Seniors (62+) & Military - $12 Youth (K-12) & Non-BHSU Students - $10 All BHSU Faculty, Staff and Students with ID – FREE",
+   "start_dt": "2027-03-05T02:00",
+   "end_dt": "2027-03-05T04:00",
+   "location": "Woodburn Black Box Theater",
+   "image_url": "https://bhsu.edu/_images/images/events/events-images/ThoseWhoRemain.jpg",
+   "image_alt": "Man holding sign that says Those Who Remain Turn the Page",
+   "organizer": "Casey Hibbert",
+   "tags": [
+    "BHSU Event",
+    "Theatre",
+    "Home"
+   ],
+   "featured": false,
+   "ticket_url": "https://black-hills-state-university-theatre-ai1a.vivenushop.com/section/those-who-remain-turn-the-pages-d1ty",
+   "category": "Campus Calendar/Events",
+   "record_type": "event",
+   "source_label": "BHSU Campus Calendar",
+   "kind": "event",
+   "source": "bhsu_calendar",
+   "id": "9059b120769f",
+   "start": "2027-03-04T19:00:00-07:00",
+   "end": "2027-03-04T21:00:00-07:00",
+   "all_day": false,
+   "date": "2027-03-04",
+   "event_category": "campus",
+   "_first_seen": "2026-12-04"
   }
  ]
 }
