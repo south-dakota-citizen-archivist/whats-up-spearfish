@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-04T03:00:12-07:00",
- "count": 90,
+ "fetched_at": "2026-12-04T14:10:13-07:00",
+ "count": 92,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/04/the-blue-tsunami-brings-a-ripple-of-hope-to-south-dakota-democrats/",
@@ -1353,6 +1353,36 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "22a6e3323f8f",
+   "date": "2026-12-04",
+   "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/04/state-board-grants-waivers-to-agar-blunt-onida-hoven-school-districts-over-cash-reserves/",
+   "title": "South Dakota board waives penalties for two school districts with high cash reserves",
+   "slug": "south-dakota-searchlight-south-dakota-board-waives-penalties-for-two-school-with",
+   "published": "2026-12-04",
+   "byline": "Makenzie Huber",
+   "description": "Two school districts in central South Dakota that drew the attention of state officials and lawmakers last year for holding more cash in reserve than state law allows will have more time to correct their issues, a state board decided this week. Both Hoven and Agar-Blunt-Onida school districts have come before the School Finance Accountability [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "799d05afa8e5",
+   "date": "2026-12-04",
+   "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/04/podcast-dont-cry-for-dusty-johnson-or-south-dakota-he-says-while-departing-congress/",
+   "title": "Podcast: ‘Don’t cry’ for Dusty Johnson or South Dakota, he says while departing Congress",
+   "slug": "south-dakota-searchlight-podcast-dont-cry-for-dusty-johnson-or-south-dakota-he",
+   "published": "2026-12-04",
+   "byline": "Meghan O'Brien",
+   "description": "As his time in office dwindles, Republican U.S. Rep. Dusty Johnson joined the podcast to reflect on his service in Congress, what’s really “eating our lunch” in regard to the national debt, what he’ll do with his leftover campaign funds and what he views as his proudest moments, including his support of certifying the 2020 [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "68692d345eb2",
    "date": "2026-12-04",
    "_first_seen": "2026-12-04"
   }

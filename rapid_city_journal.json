@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-04T03:00:13-07:00",
- "count": 179,
+ "fetched_at": "2026-12-04T14:10:13-07:00",
+ "count": 182,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_fa6dd9e5-6c60-5431-acbe-0f14213b9f65.html",
@@ -2690,6 +2690,51 @@
    "id": "46c991f99a06",
    "date": "2026-12-02",
    "_first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_00cbed52-5c71-43b5-b0dd-da75eb16f280.html",
+   "title": "Rapid City vehicle thefts surge; police advise safety practices, including locking doors",
+   "slug": "rapid-city-journal-rapid-city-vehicle-thefts-surge-police-advise-safety-locking",
+   "published": "2026-12-03",
+   "byline": "Journal staff",
+   "description": "The Rapid City Police Department is urging vehicle owners to take extra precautions following a sharp increase in motor vehicle thefts in 2026.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "cc5a3437cef4",
+   "date": "2026-12-03",
+   "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/business/article_d7b07751-5fda-49e8-ad96-77b7db4e0ad4.html",
+   "title": "‘We’re all neighbors’: Coffee, flowers, community at heart of new coffee shop",
+   "slug": "rapid-city-journal-were-all-neighbors-coffee-flowers-community-at-heart-of-new",
+   "published": "2026-12-03",
+   "byline": "TANYA MANUS<br>Journal staff",
+   "description": "When a teacher and a florist decided to make their dream of owning a coffee shop come true, they decided the Black Hills was the perfect place to do it.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "1f1778491ec1",
+   "date": "2026-12-03",
+   "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://rapidcityjournal.com/sports/high-school/basketball/girls/article_ac312802-74f0-4f8a-b8a9-a1821b5fcf59.html",
+   "title": "Tia Young resigns as Rapid City Central girls basketball head coach",
+   "slug": "rapid-city-journal-tia-young-resigns-as-rapid-city-central-girls-basketball-head",
+   "published": "2026-12-03",
+   "byline": "MATTHEW NEUS Journal staff",
+   "description": "Tia Young has stepped down as head coach of Rapid City Central girls basketball, Rapid City Area Schools announced in a release on Wednesday, Dec. 2. Young's resignation stems from \"a complaint of alleged racial discrimination and retaliation\" that was filed in February 2026 regarding a student's participation in the Cobblers' program and a federal lawsuit that was filed last month, according to a RCAS release.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "57951777d548",
+   "date": "2026-12-03",
+   "_first_seen": "2026-12-04"
   }
  ]
 }
