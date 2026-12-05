@@ -3,8 +3,8 @@
  "name": "Lawrence County Agenda Center",
  "kind": "document",
  "url": "https://www.lawrence.sd.us/AgendaCenter",
- "fetched_at": "2026-12-04T12:29:32-07:00",
- "count": 7,
+ "fetched_at": "2026-12-05T13:52:21-07:00",
+ "count": 8,
  "records": [
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1358",
@@ -89,6 +89,20 @@
    "id": "ce39a6df37a4",
    "date": "2026-12-04",
    "_first_seen": "2026-11-24"
+  },
+  {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1370",
+   "title": "Butte/Lawrence County Fair Board Notice of Quorum for Christmas Party",
+   "meeting_date": "",
+   "published": "2026-12-04T14:31:38-07:00",
+   "updated_note": "",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "6cda0658e0b4",
+   "date": "2026-12-04",
+   "_first_seen": "2026-12-05"
   },
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1367",

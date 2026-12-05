@@ -3,7 +3,7 @@
  "name": "Wildlife carcass pickups",
  "kind": "stats",
  "url": "https://dot.sd.gov/",
- "fetched_at": "2026-12-04T12:31:08-07:00",
+ "fetched_at": "2026-12-05T13:53:44-07:00",
  "data": {
   "layer": "https://services1.arcgis.com/PwrabBhZHUggYYSp/ArcGIS/rest/services/service_45cc7abd52f846ce8ad10dba811a5535/FeatureServer/0",
   "bbox": {
@@ -13,6 +13,156 @@
    "ymax": 44.8
   },
   "records": [
+   {
+    "objectid": 75816,
+    "globalid": "fd80a68d-20f5-4c5e-9fbb-21619a362d1a",
+    "date": "2026-12-05",
+    "species": "Mule Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.535318,
+    "lon": -103.952784,
+    "date_raw": "2026-12-05T12:00:00-07:00",
+    "created": "2026-12-05T10:35:55-07:00",
+    "creator": "",
+    "edited": "2026-12-05T10:35:55-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 18553,
+      "name": "Picture1-20261205-173544.jpg",
+      "type": "image/jpeg",
+      "size": 175317,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75815,
+    "globalid": "ced51fe9-d223-42ce-b943-09cdfb9101b9",
+    "date": "2026-12-05",
+    "species": "Mule Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.545947,
+    "lon": -104.015444,
+    "date_raw": "2026-12-05T12:00:00-07:00",
+    "created": "2026-12-05T10:28:25-07:00",
+    "creator": "",
+    "edited": "2026-12-05T10:28:25-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 18552,
+      "name": "Picture1-20261205-172815.jpg",
+      "type": "image/jpeg",
+      "size": 170364,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75814,
+    "globalid": "b0825faf-3b9f-4508-8f8e-7a1ae0476aaf",
+    "date": "2026-12-05",
+    "species": "Mule Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.531758,
+    "lon": -103.948391,
+    "date_raw": "2026-12-05T12:00:00-07:00",
+    "created": "2026-12-05T10:14:05-07:00",
+    "creator": "",
+    "edited": "2026-12-05T10:14:05-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 18551,
+      "name": "Picture1-20261205-171352.jpg",
+      "type": "image/jpeg",
+      "size": 209552,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75813,
+    "globalid": "0481f898-d0b7-4db6-97bf-a72763839533",
+    "date": "2026-12-05",
+    "species": "Mule Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.524327,
+    "lon": -103.937419,
+    "date_raw": "2026-12-05T12:00:00-07:00",
+    "created": "2026-12-05T10:10:04-07:00",
+    "creator": "",
+    "edited": "2026-12-05T10:10:04-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 18550,
+      "name": "Picture1-20261205-170941.jpg",
+      "type": "image/jpeg",
+      "size": 205748,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 75811,
+    "globalid": "54e54b0f-c046-474c-9023-7202175b7b09",
+    "date": "2026-12-05",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.266459,
+    "lon": -103.412807,
+    "date_raw": "2026-12-05T12:00:00-07:00",
+    "created": "2026-12-05T09:25:26-07:00",
+    "creator": "",
+    "edited": "2026-12-05T09:25:26-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 18548,
+      "name": "Picture1-20261205-162515.jpg",
+      "type": "image/jpeg",
+      "size": 166915,
+      "keywords": "Picture1"
+     }
+    ]
+   },
    {
     "objectid": 75786,
     "globalid": "18397bd3-69aa-4f4f-af21-84281494e283",

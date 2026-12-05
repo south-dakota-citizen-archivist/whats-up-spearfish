@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-04T12:29:49-07:00",
+ "fetched_at": "2026-12-05T13:52:37-07:00",
  "count": 12,
  "records": [
   {
@@ -13,29 +13,8 @@
    "image_url": "https://nhcinema.com/images/movies/3734/the_hunger_games_sunrise_on_the_reaping_hunger_games_-_one_sheet__standard.jpg",
    "rating": "PG-13",
    "runtime": 158,
-   "no_passes": true,
+   "no_passes": false,
    "showtimes": [
-    {
-     "date": "2026-12-04",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "20:30",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "times": [
@@ -210,23 +189,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-04",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-05",
      "times": [
       {
@@ -339,23 +301,6 @@
    "runtime": 105,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-04",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": true
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "times": [
@@ -470,23 +415,6 @@
    "no_passes": false,
    "showtimes": [
     {
-     "date": "2026-12-04",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "20:45",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-05",
      "times": [
       {
@@ -600,19 +528,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-04",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-05",
      "times": [
       {
@@ -697,23 +612,6 @@
    "runtime": 109,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-04",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-05",
      "times": [

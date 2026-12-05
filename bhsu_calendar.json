@@ -3,40 +3,9 @@
  "name": "BHSU Campus Calendar",
  "kind": "event",
  "url": "https://bhsu.edu/campus-calendar.html",
- "fetched_at": "2026-12-04T12:29:26-07:00",
- "count": 8,
+ "fetched_at": "2026-12-05T13:52:15-07:00",
+ "count": 7,
  "records": [
-  {
-   "event_id": "684ec03a-b880-4576-911c-a151b136110d",
-   "url": "https://bhsu.edu/campus-calendar.html#event-details/684ec03a-b880-4576-911c-a151b136110d",
-   "title": "Madrigal Dinner",
-   "slug": "madrigal-dinner",
-   "description": "Date: December 3-5, 2026 Time: Social hour at 5:30PM and dinner at 6:30PM Where: Meier Hall The event features a 20-member vocal ensemble performing early Renaissance music in costume as a sixteenth-century royal court. Guests will enjoy a holiday meal and entertainment that includes a recorder ensemble, herald trumpets, silly humor, and a short post-dinner concert. The concert will include music by Johann Hermann Schein, Ralph Vaughan Williams, Cristóbal de Morales, John Dowland, and others. During dinner, the ensemble and court jester will perform traditional carols such as Deck the Halls, A Wassail Song, and Silent Night. Dinner is $65 per person and includes: Starter: Roasted pumpkin soup with maple-glazed pecans and toasted coconut Entrée: Pork chop stuffed with bacon, smoked Gouda, and apple, served with cranberry wild rice stuffing and roasted tri-colored baby carrots Dessert: Red wine-poached pear with Amaretto crème anglaise and candied pecans Please mention any dietary needs, such as vegetarian meals or nut allergies, when making your reservation. For questions, contact Katherine Kemp at 605.642.6420 (Monday–Friday, 8 a.m.–5 p.m.)",
-   "start_dt": "2026-12-04T00:30",
-   "end_dt": "2026-12-04T01:30",
-   "location": "Clare and Josef Meier Hall",
-   "image_url": "https://bhsu.edu/_images/images/events/events-images/Madrigal.png",
-   "image_alt": "Singers in Renaissance costumes perform with music folders and a tambourine behind a table set with an evergreen and candle centerpiece.",
-   "organizer": "Katherine Kemp",
-   "tags": [
-    "Community Event",
-    "BHSU Event"
-   ],
-   "featured": false,
-   "ticket_url": "https://bhsu.edu/university-resources/music-events/madrigal-dinner.html#purchase",
-   "category": "Campus Calendar/Events",
-   "record_type": "event",
-   "source_label": "BHSU Campus Calendar",
-   "kind": "event",
-   "source": "bhsu_calendar",
-   "id": "890f82742b0e",
-   "start": "2026-12-03T17:30:00-07:00",
-   "end": "2026-12-03T18:30:00-07:00",
-   "all_day": false,
-   "date": "2026-12-03",
-   "event_category": "campus",
-   "_first_seen": "2026-11-01"
-  },
   {
    "event_id": "32e90de0-a38a-48b3-8026-b32b84adbf52",
    "url": "https://bhsu.edu/campus-calendar.html#event-details/32e90de0-a38a-48b3-8026-b32b84adbf52",
@@ -50,8 +19,8 @@
    "image_alt": "",
    "organizer": "",
    "tags": [
-    "Alumni Event",
     "Community Event",
+    "Alumni Event",
     "BHSU Event"
    ],
    "featured": false,
@@ -82,8 +51,8 @@
    "image_alt": "",
    "organizer": "",
    "tags": [
-    "Alumni Event",
     "Community Event",
+    "Alumni Event",
     "BHSU Event",
     "Concert"
    ],

@@ -3,24 +3,9 @@
  "name": "City of Spearfish News Flash",
  "kind": "press_release",
  "url": "https://www.spearfish.gov/CivicAlerts.aspx",
- "fetched_at": "2026-12-04T12:30:09-07:00",
- "count": 10,
+ "fetched_at": "2026-12-05T13:53:01-07:00",
+ "count": 9,
  "records": [
-  {
-   "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=581",
-   "title": "Road work to begin on East Federal Street October 6, 2026",
-   "slug": "road-work-to-begin-on-east-federal-street-october-6-2026",
-   "description": "Road work will be occurring on East Federal Street starting October 6, 2026. East Federal will be closed from the east side of the alley to 7th Street. 7th Street and the  alleyway will continue to be open to through traffic.",
-   "published": "2026-10-05T16:54:00-06:00",
-   "start_dt": "Mon, 05 Oct 2026 15:54:00 -0700",
-   "record_type": "press_release",
-   "source_label": "City of Spearfish",
-   "kind": "press_release",
-   "source": "spearfish_news",
-   "id": "54657c9e3001",
-   "date": "2026-10-05",
-   "_first_seen": "2026-11-01"
-  },
   {
    "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=582",
    "title": "Spearfish Police Department seeks quality candidates to join its ranks",

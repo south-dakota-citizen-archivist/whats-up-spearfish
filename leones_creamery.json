@@ -3,14 +3,14 @@
  "name": "Leone's Creamery",
  "kind": "flavor",
  "url": "https://leonescreamery.com/flavors",
- "fetched_at": "2026-12-04T12:29:39-07:00",
+ "fetched_at": "2026-12-05T13:52:27-07:00",
  "count": 8,
  "records": [
   {
-   "url": "https://leonescreamery.com/flavor-detail/sweet-cream",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/SweetCream-123-1528425973.jpg",
-   "title": "Sweet Cream",
-   "slug": "sweet-cream",
+   "url": "https://leonescreamery.com/flavor-detail/vanilla-bean",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/VanillaBean-5ad129052039e-130-1539449209.jpg",
+   "title": "Vanilla Bean",
+   "slug": "vanilla-bean",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
    "gluten_free": true,
@@ -18,11 +18,11 @@
     "Eggs",
     "Dairy"
    ],
-   "description": "An old-style classic that never disappoints! Made from the simplest ingredients-- milk, cream, sugar, eggs. Bonus: perfect with any topping!",
+   "description": "A tried and true classic! Made with whole Madagascar vanilla beans, it's the perfect scoop.",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "07e02941b4b9",
-   "_first_seen": "2026-11-01"
+   "id": "d1806928a265",
+   "_first_seen": "2026-12-05"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/dark-chocolate",
