@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-04T14:10:13-07:00",
- "count": 92,
+ "fetched_at": "2026-12-04T19:06:24-07:00",
+ "count": 93,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/04/the-blue-tsunami-brings-a-ripple-of-hope-to-south-dakota-democrats/",
@@ -1353,6 +1353,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "22a6e3323f8f",
+   "date": "2026-12-04",
+   "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/04/small-but-growing-number-of-south-dakota-families-choose-out-of-hospital-births/",
+   "title": "Small but growing number of South Dakota families choose out-of-hospital births",
+   "slug": "south-dakota-searchlight-small-but-growing-number-of-south-dakota-families-out",
+   "published": "2026-12-04",
+   "byline": "John Hult",
+   "description": "Mandy Froelich had all three of her kids outside of a hospital. Her first was born at a now-shuttered birth center in Rapid City, a home-like facility overseen by a certified nurse midwife. Her second was born with a midwife in a mobile home, a temporary residence the family used while they built their home [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "7c2dbbe5298c",
    "date": "2026-12-04",
    "_first_seen": "2026-12-04"
   },
