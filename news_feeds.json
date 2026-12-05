@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-05T06:49:59-07:00",
- "count": 78,
+ "fetched_at": "2026-12-05T14:34:47-07:00",
+ "count": 80,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/05/regulators-approve-16-monthly-black-hills-energy-rate-hike-as-extra-20-surcharge-looms/",
@@ -1175,6 +1175,36 @@
    "id": "68692d345eb2",
    "date": "2026-12-04",
    "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/05/custer-state-park-bison-auction-brings-in-about-1-6-million-amid-drought-conditions/",
+   "title": "Custer State Park bison auction brings in about $1.6 million amid drought conditions",
+   "slug": "south-dakota-searchlight-custer-state-park-bison-auction-brings-in-about-1-6",
+   "published": "2026-12-05",
+   "byline": "Joshua Haiar",
+   "description": "Custer State Park sold a record number of bison at its 61st annual auction in November, bringing in about $1.6 million from the sale of 579 animals.  That was an increase over last year’s total of about $971,000 from 387 bison. The year before that brought in about $885,000 from 482 bison. The Game, Fish [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "e330d386f51b",
+   "date": "2026-12-05",
+   "_first_seen": "2026-12-05"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/05/south-dakota-lawmakers-should-take-prompt-action-on-affordability/",
+   "title": "Commentary: South Dakota lawmakers should take prompt action on affordability",
+   "slug": "south-dakota-searchlight-commentary-south-dakota-lawmakers-should-take-prompt-on",
+   "published": "2026-12-05",
+   "byline": "Dana Hess",
+   "description": "In South Dakota’s recent election, it’s a safe bet that candidates who went door-to-door got an earful from citizens about affordability. Driven by inflation, tariffs and the war in Iran, everything seems more expensive because it is. The message candidates heard wasn’t that citizens need relief at the cash register someday. They want it now. [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "fda396e2c45a",
+   "date": "2026-12-05",
+   "_first_seen": "2026-12-05"
   }
  ]
 }
