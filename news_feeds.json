@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-06T06:59:09-07:00",
- "count": 78,
+ "fetched_at": "2026-12-06T15:58:06-07:00",
+ "count": 79,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/06/state-expands-hunting-license-buybacks-as-reported-deer-deaths-from-viral-disease-jump-to-791/",
@@ -1173,6 +1173,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "efb8d4e1fbdf",
+   "date": "2026-12-06",
+   "_first_seen": "2026-12-06"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/06/south-dakota-wildlife-officials-say-deer-disease-outbreak-is-over/",
+   "title": "South Dakota wildlife officials say deer disease outbreak is over",
+   "slug": "south-dakota-searchlight-south-dakota-wildlife-officials-say-deer-disease-is",
+   "published": "2026-12-06",
+   "byline": "Joshua Haiar",
+   "description": "South Dakota wildlife officials declared this year’s deadly deer disease outbreak over and advanced a proposal to legalize electronic bow sights, drawing opposition from some who think the tool makes bowhunting too easy. Epizootic hemorrhagic disease is spread by tiny biting midges. In South Dakota, it primarily affects white-tailed deer. Wildlife officials reported 1,064 suspected [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "326905431fa3",
    "date": "2026-12-06",
    "_first_seen": "2026-12-06"
   }
