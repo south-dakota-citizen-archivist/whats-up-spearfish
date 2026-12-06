@@ -3,54 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-05T20:32:14-07:00",
- "count": 80,
+ "fetched_at": "2026-12-06T06:59:09-07:00",
+ "count": 78,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/05/regulators-approve-16-monthly-black-hills-energy-rate-hike-as-extra-20-surcharge-looms/",
-   "title": "Regulators approve $16 monthly Black Hills Energy rate hike as extra $20 surcharge looms",
-   "slug": "south-dakota-searchlight-regulators-approve-16-monthly-black-hills-energy-rate",
-   "published": "2026-11-05",
-   "byline": "Joshua Haiar",
-   "description": "South Dakota utility regulators unanimously approved a rate increase Wednesday that will add about $16 to the typical Black Hills Energy residential customer’s monthly electric bill, while an additional request from the company to add a $20 surcharge is pending. The South Dakota Public Utilities Commission approved a settlement allowing the company to collect an [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "a4f786ce03fe",
-   "date": "2026-11-05",
-   "_first_seen": "2026-11-05"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/05/departing-us-representative-scheduled-to-lead-civic-discourse-series-on-critical-issues/",
-   "title": "Departing US representative scheduled to lead civic discourse series on critical issues",
-   "slug": "south-dakota-searchlight-departing-us-representative-scheduled-to-lead-civic-on",
-   "published": "2026-11-05",
-   "byline": "Joshua Haiar",
-   "description": "South Dakota’s soon-to-be-former U.S. Rep. Dusty Johnson will begin a statewide speaker series this evening aimed at encouraging civil discourse, critical thinking and long-term solutions to some of the country’s greatest challenges. “I think America makes the best decisions when we plan for the long-term and when we use good data to make decisions,” Johnson [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "6eb5364fb402",
-   "date": "2026-11-05",
-   "_first_seen": "2026-11-05"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/south-dakota-general-election-2026-turnout/",
-   "title": "General election: SD voter turnout hits historic low, sales tax increases fail",
-   "slug": "sd-newswatch-general-election-sd-voter-turnout-hits-historic-low-sales-tax-fail",
-   "published": "2026-11-05",
-   "byline": "Molly Wetsch",
-   "description": "What failures to pass amendments, Democratic statewide losses and local elections may mean.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "6e7051e5224b",
-   "date": "2026-11-05",
-   "_first_seen": "2026-11-05"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/06/state-expands-hunting-license-buybacks-as-reported-deer-deaths-from-viral-disease-jump-to-791/",
    "title": "State expands hunting-license buybacks as reported deer deaths from viral disease jump to 791",
@@ -472,21 +427,6 @@
    "_first_seen": "2026-11-17"
   },
   {
-   "url": "https://www.sdnewswatch.org/fact-brief-coercive-control-south-dakota-law/",
-   "title": "Fact brief: Is coercive control legally recognized in SD?",
-   "slug": "sd-newswatch-fact-brief-is-coercive-control-legally-recognized-in-sd",
-   "published": "2026-11-17",
-   "byline": "Emily DeCock",
-   "description": "Coercive control is a pattern of manipulative behavior used to control another person, including financial manipulation, isolation and surveillance.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "e644f790fcf3",
-   "date": "2026-11-17",
-   "_first_seen": "2026-11-17"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/17/south-dakota-lawmakers-receive-award-for-bipartisan-work-on-school-lunch-bill/",
    "title": "South Dakota lawmakers receive award for bipartisan work on school lunch bill",
    "slug": "south-dakota-searchlight-south-dakota-lawmakers-receive-award-for-bipartisan-on",
@@ -530,6 +470,21 @@
    "id": "dbbc7f23fbde",
    "date": "2026-11-17",
    "_first_seen": "2026-11-16"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-coercive-control-south-dakota-law/",
+   "title": "Fact brief: Is coercive control legally recognized in SD?",
+   "slug": "sd-newswatch-fact-brief-is-coercive-control-legally-recognized-in-sd",
+   "published": "2026-11-17",
+   "byline": "Emily DeCock",
+   "description": "Coercive control is a pattern of manipulative behavior used to control another person, including financial manipulation, isolation and surveillance.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "e644f790fcf3",
+   "date": "2026-11-17",
+   "_first_seen": "2026-11-17"
   },
   {
    "url": "https://southdakotasearchlight.com/2026/11/18/voters-sd-charles-mix-clay-counties-reject-local-sales-taxes-for-property-tax-reductions/",
@@ -1205,6 +1160,21 @@
    "id": "fda396e2c45a",
    "date": "2026-12-05",
    "_first_seen": "2026-12-05"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-build-dakota-scholarship-50-million/",
+   "title": "Gov. Rhoden seeks $50 million for Build Dakota: What to know about the program",
+   "slug": "sd-newswatch-gov-rhoden-seeks-50-million-for-build-dakota-what-to-know-about-the",
+   "published": "2026-12-06",
+   "byline": "Molly Wetsch",
+   "description": "12 years on, the scholarship has supported more than 3,000 jobs in state's highest-need industries.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "efb8d4e1fbdf",
+   "date": "2026-12-06",
+   "_first_seen": "2026-12-06"
   }
  ]
 }
