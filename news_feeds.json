@@ -3,54 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-06T15:58:06-07:00",
- "count": 79,
+ "fetched_at": "2026-12-07T03:33:52-07:00",
+ "count": 78,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/06/state-expands-hunting-license-buybacks-as-reported-deer-deaths-from-viral-disease-jump-to-791/",
-   "title": "State expands hunting-license buybacks as reported deer deaths from viral disease jump to 791",
-   "slug": "south-dakota-searchlight-state-expands-hunting-license-buybacks-as-reported-deer",
-   "published": "2026-11-06",
-   "byline": "Joshua Haiar",
-   "description": "Reports of deer deaths from a viral disease have jumped by hundreds in recent weeks, prompting South Dakota wildlife officials to expand a program allowing hunters to return their licenses for a refund. Epizootic hemorrhagic disease is a viral illness spread by tiny biting midges typically found along muddy shorelines. In South Dakota, the disease [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "f7a075adf960",
-   "date": "2026-11-06",
-   "_first_seen": "2026-11-06"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/06/podcast-what-south-dakotas-blue-ripple-means-for-the-state-democratic-party/",
-   "title": "Podcast: What South Dakota’s blue ‘ripple’ means for the state Democratic Party",
-   "slug": "south-dakota-searchlight-podcast-what-south-dakotas-blue-ripple-means-for-the",
-   "published": "2026-11-06",
-   "byline": "Meghan O'Brien",
-   "description": "Though they didn’t win any statewide seats, South Dakota Democrats gained ground in the Legislature after Tuesday’s election for the first time since 2008, bringing their numbers from eight to 12 out of 105 total legislators. Shane Merrill, the state party’s chair, joined the Searchlight Report podcast to talk about what the legislative wins mean [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "b9bddb078b23",
-   "date": "2026-11-06",
-   "_first_seen": "2026-11-06"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/south-dakota-national-guard-citizen-warriors/",
-   "title": "'Citizen warriors' form backbone of South Dakota National Guard",
-   "slug": "sd-newswatch-citizen-warriors-form-backbone-of-south-dakota-national-guard",
-   "published": "2026-11-06",
-   "byline": "Bart Pfankuch",
-   "description": "In advance of the federal Veterans Day holiday on Wednesday, Nov. 11, News Watch spoke with the leader of the South Dakota National Guard about its evolving mission, its personnel and the attempt to bring a new fighter jet to Sioux Falls.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "f5e9cdcfbb2f",
-   "date": "2026-11-06",
-   "_first_seen": "2026-11-06"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/07/pendulum-continues-to-swing-in-south-dakota-senate-with-selection-of-new-republican-leaders/",
    "title": "Pendulum continues to swing in South Dakota Senate with selection of new Republican leaders",
@@ -412,21 +367,6 @@
    "_first_seen": "2026-11-16"
   },
   {
-   "url": "https://www.sdnewswatch.org/day-county-ems-ambulance-mass-resignation/",
-   "title": "Mass resignation of EMS workers in Day County leaves service virtually barren",
-   "slug": "sd-newswatch-mass-resignation-of-ems-workers-in-day-county-leaves-service-barren",
-   "published": "2026-11-17",
-   "byline": "Molly Wetsch",
-   "description": "Over a dozen workers resigned, citing ongoing issues with hygiene and working conditions and disputes with the county commission as the reason for their departure.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "ac012bd97271",
-   "date": "2026-11-17",
-   "_first_seen": "2026-11-17"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/17/south-dakota-lawmakers-receive-award-for-bipartisan-work-on-school-lunch-bill/",
    "title": "South Dakota lawmakers receive award for bipartisan work on school lunch bill",
    "slug": "south-dakota-searchlight-south-dakota-lawmakers-receive-award-for-bipartisan-on",
@@ -470,6 +410,21 @@
    "id": "dbbc7f23fbde",
    "date": "2026-11-17",
    "_first_seen": "2026-11-16"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/day-county-ems-ambulance-mass-resignation/",
+   "title": "Mass resignation of EMS workers in Day County leaves service virtually barren",
+   "slug": "sd-newswatch-mass-resignation-of-ems-workers-in-day-county-leaves-service-barren",
+   "published": "2026-11-17",
+   "byline": "Molly Wetsch",
+   "description": "Over a dozen workers resigned, citing ongoing issues with hygiene and working conditions and disputes with the county commission as the reason for their departure.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "ac012bd97271",
+   "date": "2026-11-17",
+   "_first_seen": "2026-11-17"
   },
   {
    "url": "https://www.sdnewswatch.org/fact-brief-coercive-control-south-dakota-law/",
@@ -532,21 +487,6 @@
    "_first_seen": "2026-11-18"
   },
   {
-   "url": "https://www.sdnewswatch.org/fact-brief-democrats-flip-senate-seats/",
-   "title": "Fact brief: Did Democrats flip the most Senate seats in history?",
-   "slug": "sd-newswatch-fact-brief-did-democrats-flip-the-most-senate-seats-in-history",
-   "published": "2026-11-19",
-   "byline": "Emily DeCock",
-   "description": "Historic midterm election will give Democrats the majority for the 120th Congress. New senators will be sworn in Jan. 3, 2027.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "a5b88c1bac1d",
-   "date": "2026-11-19",
-   "_first_seen": "2026-11-19"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/19/recount-results-remain-the-same-in-sioux-falls-state-senate-race-chris-karr-aaron-matson/",
    "title": "Recount results remain the same in Sioux Falls state Senate race",
    "slug": "south-dakota-searchlight-recount-results-remain-the-same-in-sioux-falls-state",
@@ -588,6 +528,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "92a298736e30",
+   "date": "2026-11-19",
+   "_first_seen": "2026-11-19"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-democrats-flip-senate-seats/",
+   "title": "Fact brief: Did Democrats flip the most Senate seats in history?",
+   "slug": "sd-newswatch-fact-brief-did-democrats-flip-the-most-senate-seats-in-history",
+   "published": "2026-11-19",
+   "byline": "Emily DeCock",
+   "description": "Historic midterm election will give Democrats the majority for the 120th Congress. New senators will be sworn in Jan. 3, 2027.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "a5b88c1bac1d",
    "date": "2026-11-19",
    "_first_seen": "2026-11-19"
   },
@@ -1190,6 +1145,36 @@
    "id": "326905431fa3",
    "date": "2026-12-06",
    "_first_seen": "2026-12-06"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/when-domestic-violence-is-just-disorderly/",
+   "title": "When domestic violence is just disorderly",
+   "slug": "sd-newswatch-when-domestic-violence-is-just-disorderly",
+   "published": "2026-12-07",
+   "byline": "Megan Luther",
+   "description": "Three former adversaries who loved the same man seek justice in a system that might not always offer it.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "fe2ebfa73c50",
+   "date": "2026-12-07",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-resources/",
+   "title": "Domestic violence: What to know",
+   "slug": "sd-newswatch-domestic-violence-what-to-know",
+   "published": "2026-12-07",
+   "byline": "Megan Luther",
+   "description": "Information and resources on how to navigate South Dakota's criminal justice system",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "f5880d2dcc5d",
+   "date": "2026-12-07",
+   "_first_seen": "2026-12-07"
   }
  ]
 }

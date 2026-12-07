@@ -3,25 +3,12 @@
  "name": "Fire danger & wildfires",
  "kind": "fire",
  "url": "https://www.weather.gov/unr/",
- "fetched_at": "2026-12-06T15:58:05-07:00",
+ "fetched_at": "2026-12-07T03:33:52-07:00",
  "data": {
-  "errors": [],
+  "errors": [
+   "danger: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.cache/sdfetch/hosts.json.partial' -> '/home/runner/.cache/sdfetch/hosts.json'"
+  ],
   "incidents": [],
-  "danger": {
-   "issued": "118 AM MST Sun Dec 6 2026",
-   "zones": [
-    {
-     "name": "Butte, Northern Meade Co Plains, Ziebach, Pennington Co Plains, Haakon, Northern Jackson, Bennett, Mellette, Todd, Sturgis/Piedmont Foothills, Southern Meade Co Plains, Southern Jackson, Southern Perkins",
-     "level": "High",
-     "description": "The grassland fire danger index will reach the high category this afternoon. Unfavorable weather conditions and low moisture content of grasses, and other dry organic material on the ground, indicate that there is high potential for a fire to spread. Outdoor burning should be restricted to early morning or evening hours when wind speeds are usually lower and the relative humidity is higher."
-    },
-    {
-     "name": "Harding, Northern Perkins, Northern Foothills, Rapid City, Southern Foothills, Custer Co Plains, Western Fall River, Northern Oglala Lakota, Tripp, Hermosa Foothills, Eastern Fall River, Southern Oglala Lakota",
-     "level": "Moderate",
-     "description": "The grassland fire danger index will reach the moderate category this afternoon. Marginal weather conditions or a lowering moisture content of grasses, and other dry organic material on the ground, indicate that there is some potential for a fire to spread. Any outdoor burning should be closely monitored."
-    }
-   ],
-   "url": "https://forecast.weather.gov/product.php?site=UNR&issuedby=UNR&product=RFD&format=TXT&version=1&glossary=0"
-  }
+  "danger": null
  }
 }
