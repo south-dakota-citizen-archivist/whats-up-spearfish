@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-07T03:33:52-07:00",
- "count": 78,
+ "fetched_at": "2026-12-07T19:33:00-07:00",
+ "count": 80,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/07/pendulum-continues-to-swing-in-south-dakota-senate-with-selection-of-new-republican-leaders/",
@@ -1174,6 +1174,36 @@
    "source": "news_feeds",
    "id": "f5880d2dcc5d",
    "date": "2026-12-07",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/07/the-new-sd-legislature-may-feel-more-kindly-toward-large-data-centers-that-should-concern-us/",
+   "title": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should concern us.",
+   "slug": "south-dakota-searchlight-commentary-the-new-sd-legislature-may-feel-more-kindly",
+   "published": "2026-12-07",
+   "byline": "Rick Snedeker",
+   "description": "Last week — during the fourth anniversary of ChatGPT, a groundbreaking artificial intelligence tool — the influential online media company Axios led its internet landing page with this disquieting headline: “AI leaders beg: Stop us, please!” “The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that, otherwise, [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "09f6cba478f3",
+   "date": "2026-12-07",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/07/meta-settlement-should-go-for-kids-mental-and-physical-health-south-dakota-attorney-general-says/",
+   "title": "Meta settlement should go for kids’ mental and physical health, South Dakota attorney general says",
+   "slug": "south-dakota-searchlight-meta-settlement-should-go-for-kids-mental-and-physical",
+   "published": "2026-12-08",
+   "byline": "John Hult",
+   "description": "South Dakota’s attorney general plans to ask lawmakers to spend three-quarters of the state’s initial social media settlement budget request on “remediation” efforts such as suicide prevention, crisis hotlines, online safety training or after-school programming. The efforts could also include the hiring of digital literacy counselors, mental health professionals for schools, or for training medical [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "f6af7e5e97dd",
+   "date": "2026-12-08",
    "_first_seen": "2026-12-07"
   }
  ]

@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-07T03:33:52-07:00",
- "count": 158,
+ "fetched_at": "2026-12-07T19:33:01-07:00",
+ "count": 159,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_33502d14-0c9a-5c36-bcce-e0841fda28b8.html",
@@ -2375,6 +2375,21 @@
    "id": "1b241f1f32f2",
    "date": "2026-12-05",
    "_first_seen": "2026-12-05"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_a1719955-b50e-4dfb-9a26-5c8c6c4de6d3.html",
+   "title": "Pedestrian struck by vehicle on East North Street, seriously injured",
+   "slug": "rapid-city-journal-pedestrian-struck-by-vehicle-on-east-north-street-seriously",
+   "published": "2026-12-06",
+   "byline": "<p>SHALOM BAER GEE</p><p>Journal staff</p>",
+   "description": "A person was seriously injured Sunday night after being struck by a vehicle on East North Street in Rapid City.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "dea809e14126",
+   "date": "2026-12-06",
+   "_first_seen": "2026-12-07"
   }
  ]
 }
