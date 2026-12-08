@@ -3,7 +3,7 @@
  "name": "SD DANR contested cases",
  "kind": "case",
  "url": "https://danr.sd.gov/public/ContestedCase.aspx",
- "fetched_at": "2026-12-07T17:05:26-07:00",
+ "fetched_at": "2026-12-08T16:46:43-07:00",
  "count": 8,
  "records": [
   {
@@ -49,6 +49,11 @@
    "url": "https://danr.sd.gov/public/ccdocs.aspx?CCID=CCID124",
    "documents": [
     {
+     "title": "Letter and Affidavit of Carla R Cushman for City of Rapid City's Second Set of Supplemental Discovery Responses",
+     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Cushman 12.4 Ltr and Affidavit.pdf",
+     "added": "2026-12-08"
+    },
+    {
      "title": "Affidavit of Jeff Barber in Support of City of Rapid City's Motion for Partial Summary Judgment on Status of Rapid City Landfill as a Type I Facility and City of Rapid City's Motion to Preclude Evidence on Matters Outside Scope of Contested Case",
      "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Affidavit of Jeff Barber.pdf",
      "added": "2026-12-03"
@@ -57,14 +62,9 @@
      "title": "City of Rapid City's Response to Petitioners' Statement of Undisputed Material Facts and Separate Statement of Undisputed Material Facts",
      "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/City Response to Petitioners' Statement of Undisputed Material Facts and Separate Statement of Undisputed Material Facts.pdf",
      "added": "2026-12-03"
-    },
-    {
-     "title": "City of Rapid City's Motion for Partial Summary Judgment on Status of Rapid City Landfill as a Type I Facility and Memorandum of Support",
-     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/City Motion for Partial Summary Judgment on Status of Rapid City Landfill as Type I Facility and Memorandum of Support_.pdf",
-     "added": "2026-12-03"
     }
    ],
-   "updated": "2026-12-03",
+   "updated": "2026-12-08",
    "kind": "case",
    "record_type": "case",
    "source": "danr_contested_cases",

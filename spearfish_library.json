@@ -3,63 +3,63 @@
  "name": "Grace Balloch Memorial Library",
  "kind": "library_book",
  "url": "https://spearfish.blackhills.bywatersolutions.com",
- "fetched_at": "2026-12-07T17:06:57-07:00",
- "count": 89,
+ "fetched_at": "2026-12-08T16:48:10-07:00",
+ "count": 81,
  "records": [
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531438",
-   "title": "13 days of summer",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=495150",
+   "title": "The eye of the Bedlam Bride",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/059395601X.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "efcf2621ca69",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530956",
+   "title": "You Don't Need a Smartphone: A Practical Guide to Downgrading Your Phone and Upgrading Your Life",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "fb01e66c424e",
-   "_first_seen": "2026-12-07"
+   "id": "d73d0257fac1",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=383875",
-   "title": "Making faces",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1419723839.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=349765",
+   "title": "Little kids first big book of science",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1426333188.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "69e109df918a",
-   "_first_seen": "2026-12-07"
+   "id": "1f308a536ea5",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526964",
-   "title": "Peculiar stars",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1662523297.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "d9c95bd41e79",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532029",
-   "title": "The worst-case scenario survival handbook for kids",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1683694562.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "244a01a2cd51",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531394",
-   "title": "Film nerds",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530927",
+   "title": "The last leaf",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "bfb12565de0e",
+   "id": "b6236b341c6d",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=457185",
+   "title": "Pokemon how to draw",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1338283812.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "827ca34176ae",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528751",
@@ -73,15 +73,15 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530566",
-   "title": "Whale harbor",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668224631.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=359807",
+   "title": "The Usborne official spy's guidebook",
+   "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "92df15605d91",
-   "_first_seen": "2026-12-07"
+   "id": "75fd4a1dd1ad",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532070",
@@ -93,6 +93,28 @@
    "source": "spearfish_library",
    "id": "64502715140d",
    "_first_seen": "2026-11-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532073",
+   "title": "A Star Discovered",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1402209983.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "1a3e56a9914d",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532071",
+   "title": "Charlie and the Chocolate Factory",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0142401080.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "a1377ee90bf9",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532195",
@@ -117,48 +139,59 @@
    "_first_seen": "2026-11-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532255",
-   "title": "Fudge-a-Mania",
-   "image_url": "",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=291391",
+   "title": "Curious minds",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0553392689.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "e6a72ff09692",
-   "_first_seen": "2026-12-06"
+   "id": "4f258caf550f",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532073",
-   "title": "A Star Discovered",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1402209983.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=253090",
+   "title": "Custer's Fall",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0452010950.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "1a3e56a9914d",
-   "_first_seen": "2026-12-07"
+   "id": "dd15ad72aed7",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=48085",
-   "title": "The measure of a man",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0061357901.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=162371",
+   "title": "Down the darkest road",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/052595239X.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "605bbfaefef7",
-   "_first_seen": "2026-12-06"
+   "id": "dd411f918170",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=135668",
-   "title": "I love you, mom",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0816744408.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=287659",
+   "title": "Pretty baby",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778317706.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "afeba9f1fc9b",
-   "_first_seen": "2026-12-07"
+   "id": "c63c47c1f6ad",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=73534",
+   "title": "Demons and druids",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316036986.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "58bb674dc5d1",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=99785",
@@ -172,147 +205,147 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=57469",
-   "title": "The dangerous days of Daniel X",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316002925.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=257750",
+   "title": "Kiss her goodbye",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0312358393.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "1498d2b54e33",
-   "_first_seen": "2026-12-02"
+   "id": "3a8ac80a54b6",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=470952",
-   "title": "She's not sorry",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778308065.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=492876",
+   "title": "Haunted heist",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1546129308.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "59d220068257",
+   "id": "1050954b9879",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528853",
+   "title": "The unfinished work",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250356865.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "1de54835d6f0",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531685",
+   "title": "Good night North Pole",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1602190712.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "1b9d3ea7e1b6",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530566",
+   "title": "Whale harbor",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668224631.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "92df15605d91",
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=514514",
-   "title": "It's not her",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778387992.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531640",
+   "title": "Luck of the draw (a graphic novel)",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/031659198X.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "4c54f260c061",
-   "_first_seen": "2026-12-07"
+   "id": "fadda358e60c",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=160580",
-   "title": "A voice in the wind",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0842377506.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531648",
+   "title": "Albus changes the world, vol. 1",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1974769437.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "2ad061d32912",
-   "_first_seen": "2026-12-06"
+   "id": "cb4293d53e63",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526959",
-   "title": "Birth of the witch",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250431360.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=509349",
+   "title": "Dream",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0374392943.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "4b8266a91124",
-   "_first_seen": "2026-12-06"
+   "id": "f45f5ec18b38",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531621",
-   "title": "Everything Happens So Much",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316612057.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532438",
+   "title": "The last daughter of Usher Isle",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532438",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "584a228dddc4",
-   "_first_seen": "2026-12-07"
+   "id": "f17f240ba33c",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=524948",
-   "title": "A married little Christmas",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1538780046.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532257",
+   "title": "Loving Mrs. Bontrager",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532257",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "afc9237399b6",
-   "_first_seen": "2026-12-07"
+   "id": "51e47ba0b922",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528842",
-   "title": "The last king of Faerie",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1529536294.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532611",
+   "title": "My favorite holidate",
+   "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "a2c29d7a1485",
-   "_first_seen": "2026-12-07"
+   "id": "2b270272eff1",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532115",
-   "title": "Wolf Point",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1538777576.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=517508",
+   "title": "Hypergifted",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0063429292.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "e16c926ce862",
-   "_first_seen": "2026-12-07"
+   "id": "43983bb25b7a",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=375752",
-   "title": "The mockingbird's song",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1643522310.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=513623",
+   "title": "I, Medusa",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593733762.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "7a13dbcd06a0",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531188",
-   "title": "Elves are the worst!",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/166592179X.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "0586bf90d0e7",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532061",
-   "title": "The Nightingale",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532061",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "ee1d2be8abb0",
-   "_first_seen": "2026-12-06"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532433",
-   "title": "Don't breathe",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1647101689.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "44c890405c17",
-   "_first_seen": "2026-12-07"
+   "id": "c5eada0ad812",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532058",
@@ -326,136 +359,37 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532616",
-   "title": "The Wren's Courage",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532616",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532258",
+   "title": "A spirited supper at Dundoon Castle",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532258",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "143eb9cfd2f7",
-   "_first_seen": "2026-12-07"
+   "id": "15c14ce1eb91",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532435",
-   "title": "Heart's perilous journey",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532435",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532060",
+   "title": "A marriage by the sea",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532060",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "38f4649f4426",
-   "_first_seen": "2026-12-06"
+   "id": "06e7efe15694",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528626",
-   "title": "One helluva ride",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1538782227.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "5528e8024cf9",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531971",
-   "title": "The Taper Man: A Novel of John Le Carre's Circus",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531959",
+   "title": "To Crown It All",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "22c75842d74a",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530927",
-   "title": "The Last Leaf: Reflections on Late-Life Creativity--And My Longest Love Affair",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "b6236b341c6d",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532259",
-   "title": "A weekend on Allyson island",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532259",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "5806d870ba50",
-   "_first_seen": "2026-12-06"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532057",
-   "title": "Rules for Aging and Larceny",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "fc465f0babaa",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526725",
-   "title": "Totally True Tales from World War II",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1665986808.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "370cbe5cff2d",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531875",
-   "title": "The Golden Huntress: An Enemies-To-Lovers Mummy Romantasy",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1649378807.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "b086e1c51283",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531954",
-   "title": "The four spent the day together",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668098695.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "8fc2dc634080",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530600",
-   "title": "The Fires of December: A Cosmere Novel",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250462657.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "f956399d6f54",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532496",
-   "title": "Cry of the rain crow",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593956540.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "bd27606b6c08",
-   "_first_seen": "2026-12-07"
+   "id": "01a9e941692d",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=521953",
@@ -469,36 +403,146 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526465",
-   "title": "A date with Santa",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532431",
+   "title": "Have Yourself a Merry Little Meltdown",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778332179.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "2ccbc04f6b5b",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532261",
+   "title": "Belle's Christmas carol",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532261",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "3f514482c7f4",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531956",
+   "title": "Parlor games for friends and family",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/196499232X.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "d4c5e813ac3f",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532062",
+   "title": "A Christmas Surprise: An Amish Romance.",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "8e4ac9182767",
-   "_first_seen": "2026-12-07"
+   "id": "339768a9a29f",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531854",
-   "title": "My Unfamiliar",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250359902.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532436",
+   "title": "Amazons",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668260638.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "faf00d8e61ae",
+   "id": "e23fec88a07e",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526725",
+   "title": "Totally true tales from World War II",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1665986808.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "370cbe5cff2d",
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530445",
-   "title": "Take my word for it",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526641",
+   "title": "All in",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1538758067.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "fcef8e0be5ac",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532260",
+   "title": "A plain confession",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532260",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "49b8040a9978",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528878",
+   "title": "Rampage of the Desert Wolf",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "e3d9e122aac2",
+   "id": "f46787511bd7",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530850",
+   "title": "Savage Lake",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593952170.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "62fccd1615f1",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532254",
+   "title": "1000+ little things happy successful people do differently",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0525542744.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "1a417ac8ee24",
+   "_first_seen": "2026-11-26"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=369960",
+   "title": "The only good Indians",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1982136456.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "ba06414dd17c",
+   "_first_seen": "2026-11-26"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528019",
+   "title": "Boo's big achoo!",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "da23b8919736",
    "_first_seen": "2026-12-07"
   },
   {
@@ -513,138 +557,6 @@
    "_first_seen": "2026-11-26"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=502812",
-   "title": "The wrong book",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593621964.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "6fe2b7ddcfc5",
-   "_first_seen": "2026-11-27"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=344668",
-   "title": "It's Pumpkin Day, Mouse!",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/069401429X.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "2986250fc5bd",
-   "_first_seen": "2026-11-29"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526504",
-   "title": "Fight or flight",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=526504",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "3db0500aac34",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=521945",
-   "title": "A court of splintered harmony.",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1639739130.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "a9aa9fe18376",
-   "_first_seen": "2026-11-28"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526457",
-   "title": "Other worlds than these",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668233096.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "21641d40a6c6",
-   "_first_seen": "2026-11-28"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=523608",
-   "title": "Mayhem at misfit mansion",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1665972262.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "85ce09d88dc0",
-   "_first_seen": "2026-11-13"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528019",
-   "title": "Boo's big achoo!",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "da23b8919736",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528549",
-   "title": "A sprinkle in time",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1546199357.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "11d0a6cb037e",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=518448",
-   "title": "Mad Mabel",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250284546.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "b067d3b02113",
-   "_first_seen": "2026-11-29"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=88104",
-   "title": "If you give a dog a donut",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0060266848.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "7f5c68a2728d",
-   "_first_seen": "2026-11-15"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530754",
-   "title": "Castles",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "63e21df75d15",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532254",
-   "title": "1000+ little things happy successful people do differently",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0525542744.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "1a417ac8ee24",
-   "_first_seen": "2026-11-26"
-  },
-  {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=478915",
    "title": "Boo can't poo!",
    "image_url": "",
@@ -656,180 +568,191 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=369960",
-   "title": "The only good Indians",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1982136456.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=73391",
+   "title": "Happy ever after",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0425236757.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "ba06414dd17c",
-   "_first_seen": "2026-11-26"
+   "id": "7139bd310b17",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=4645",
-   "title": "Missing May",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0531059960.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=94411",
+   "title": "13 Treasures",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316041483.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "1c1d4503fb8f",
-   "_first_seen": "2026-12-07"
+   "id": "52257b128644",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=464162",
-   "title": "The Teeny-Weeny Unicorn",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593571886.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=128120",
+   "title": "Max's Christmas",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0803702892.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "d487910d7eed",
-   "_first_seen": "2026-12-07"
+   "id": "8d1cf9dbb5b9",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=179861",
-   "title": "Sang Spell",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0689820070.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=286936",
+   "title": "Here's to us",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316375144.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "6bd7d389f3e4",
-   "_first_seen": "2026-12-07"
+   "id": "0f1dab408152",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=224863",
-   "title": "Threatened",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0545551439.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=254155",
+   "title": "Case of the vampire cat",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1591881218.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "97f1fa6f6163",
-   "_first_seen": "2026-12-07"
+   "id": "76662439ed00",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=332161",
-   "title": "Lord of the fleas",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0545935172.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=231228",
+   "title": "How Do Dinosaurs Eat Cookies?",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/054538253X.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "d39a0c43b73b",
-   "_first_seen": "2026-12-07"
+   "id": "fb45ca86572a",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=102684",
-   "title": "Christmas bliss",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250019729.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=57635",
+   "title": "Anathem",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0061694940.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "6c815b43b6ff",
-   "_first_seen": "2026-12-07"
+   "id": "3784eeb8655d",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=491313",
-   "title": "Devil's Tower",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=42456",
+   "title": "Smiling Charlie",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "c25f2897c813",
-   "_first_seen": "2026-12-07"
+   "id": "323d263af334",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=75276",
-   "title": "No mercy",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0312546564.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=485782",
+   "title": "Prairie school",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1453250115.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "f1f33fd40c3f",
-   "_first_seen": "2026-12-07"
+   "id": "2b84707b66c9",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=102212",
-   "title": "No regrets, Coyote",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0393070530.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=190156",
+   "title": "Where the wild rose blooms",
+   "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "5d0edd87960a",
-   "_first_seen": "2026-12-07"
+   "id": "8a3e41893b20",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=174335",
-   "title": "The tin drum",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/067972575X.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=230400",
+   "title": "The best vet in the world",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1592966284.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "4f44ef5abf2c",
-   "_first_seen": "2026-12-07"
+   "id": "3ec363af8402",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=346312",
-   "title": "Roadwork",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0763698709.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=9422",
+   "title": "The tenth insight",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0446519081.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "b4279d870efb",
-   "_first_seen": "2026-12-07"
+   "id": "ceb40978df31",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=158600",
-   "title": "The Berenstain Bears in the dark",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0394854438.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=66821",
+   "title": "The lost symbol",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0385504225.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "f0e2aa0f8355",
-   "_first_seen": "2026-12-07"
+   "id": "48bcc048c223",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=155685",
-   "title": "The little giant of Aberdeen County",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0446194204.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=75934",
+   "title": "Don't blink",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316036234.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "5a2865ed93fa",
-   "_first_seen": "2026-12-07"
+   "id": "e6c36f2466c3",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=394054",
-   "title": "Eva's Treetop Festival",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1098252233.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=67807",
+   "title": "The giving tree",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0060256664.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "0405bc32e5e1",
-   "_first_seen": "2026-12-07"
+   "id": "3d092427557c",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=313549",
-   "title": "The total package",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0062234854.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=478800",
+   "title": "You are a honey bee!",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593529693.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "cfc6afdd68ad",
-   "_first_seen": "2026-12-07"
+   "id": "0c73b0e23dd2",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532457",
+   "title": "Earth",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1419778110.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "0d3b665f8cfe",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531148",
@@ -843,103 +766,26 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=464998",
-   "title": "No brainer",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1419766945.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "633d202a5834",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530911",
-   "title": "Promise Me, America",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316598488.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "270c2314c195",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=466255",
-   "title": "My first 100 engineering words",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1728211263.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "9cc7f33f8657",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530823",
-   "title": "The gift",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1464249652.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "3e12300cd368",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526984",
-   "title": "Murmuration",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250462428.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "d39ccd8e6cec",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=521177",
-   "title": "The library of flowers",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1728275717.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "7c593a71177d",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532120",
-   "title": "Help! I'm being eaten by a bear!",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593616707.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "bda82e58e004",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532336",
-   "title": "Merry Christmas, friends!",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531864",
+   "title": "Vanishing Beauties",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "46b7c0cc9a95",
-   "_first_seen": "2026-12-07"
+   "id": "9efc4e76513e",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=44475",
-   "title": "Siege of darkness",
-   "image_url": "",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=336251",
+   "title": "God gave us Christmas",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1400071755.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "8c10c2cd35ac",
-   "_first_seen": "2026-12-07"
+   "id": "dafbcdeaeeaa",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=20285",
@@ -953,37 +799,103 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=524420",
-   "title": "He who fights with monsters.",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1638493456.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=518119",
+   "title": "All about allergies",
+   "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "62978253b20a",
-   "_first_seen": "2026-12-07"
+   "id": "48c5a80de05d",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531542",
-   "title": "An illustrated guide to the Apostle Paul",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/080101896X.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532470",
+   "title": "Always enough love",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593624998.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "70bb431185d2",
-   "_first_seen": "2026-12-07"
+   "id": "572d941a070d",
+   "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528860",
-   "title": "The murder trial",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1538758512.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=529953",
+   "title": "Witches of questionable intent",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593819772.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "85e802c718de",
-   "_first_seen": "2026-12-07"
+   "id": "c2d7c68b7449",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532338",
+   "title": "Ooo, baby baby!",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316514934.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "41679301bd73",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530633",
+   "title": "The first flame",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0374393141.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "8af3d0c9f705",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532465",
+   "title": "When the land grew",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "f662badd2805",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532635",
+   "title": "Sweet Valley Twins: Against the Rules: (A Graphic Novel)",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "abd0fbb5d69e",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526991",
+   "title": "Celebration",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/059397333X.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "e393088fec95",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532271",
+   "title": "Garden time",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593428218.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "393d09255938",
+   "_first_seen": "2026-12-08"
   }
  ]
 }

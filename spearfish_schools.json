@@ -3,8 +3,8 @@
  "name": "Spearfish School District",
  "kind": "event",
  "url": "https://www.spearfish.k12.sd.us/events",
- "fetched_at": "2026-12-07T17:06:14-07:00",
- "count": 24,
+ "fetched_at": "2026-12-08T16:47:32-07:00",
+ "count": 25,
  "records": [
   {
    "event_id": 53400116,
@@ -485,6 +485,26 @@
    "date": "2027-03-29",
    "event_category": "schools",
    "_first_seen": "2026-11-29"
+  },
+  {
+   "event_id": 53400551,
+   "title": "Early Release - Staff Professional Development",
+   "url": "https://www.spearfish.k12.sd.us/events",
+   "start_dt": "2027-04-07T13:00:00.000-06:00",
+   "end_dt": "2027-04-07T13:30:00.000-06:00",
+   "all_day": false,
+   "location": "",
+   "description": "",
+   "kind": "event",
+   "record_type": "event",
+   "source": "spearfish_schools",
+   "source_label": "Spearfish School District",
+   "id": "729b703cb37f",
+   "start": "2027-04-07T13:00:00-06:00",
+   "end": "2027-04-07T13:30:00-06:00",
+   "date": "2027-04-07",
+   "event_category": "schools",
+   "_first_seen": "2026-12-08"
   }
  ]
 }

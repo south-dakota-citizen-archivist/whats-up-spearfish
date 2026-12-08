@@ -3,9 +3,26 @@
  "name": "Redwater Kitchen",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-07T17:05:49-07:00",
+ "fetched_at": "2026-12-08T16:47:10-07:00",
  "count": 12,
  "records": [
+  {
+   "url": "https://untappd.com/b/lupulin-brewing-company-nilla-porter/6422695",
+   "title": "'Nilla Porter",
+   "slug": "nilla-porter",
+   "category": "Porter - Other",
+   "abv": "5.2%",
+   "ibu": "",
+   "brewery": "Lupulin Brewing Company",
+   "rating": "3.84",
+   "image_url": "https://labels.untappd.com/6422695",
+   "record_type": "beer",
+   "source_label": "Redwater Kitchen",
+   "kind": "beer",
+   "source": "redwater_kitchen",
+   "id": "20cb9ed27532",
+   "_first_seen": "2026-12-08"
+  },
   {
    "url": "https://untappd.com/b/firehouse-brewing-company-south-dakota-bell-tower-lager/1232051",
    "title": "Bell Tower Lager",
@@ -140,23 +157,6 @@
    "kind": "beer",
    "source": "redwater_kitchen",
    "id": "f53434ed2c48",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://untappd.com/b/sawyer-brewing-co-night-owl-coffee-stout/5678992",
-   "title": "Night Owl Coffee Stout",
-   "slug": "night-owl-coffee-stout",
-   "category": "Stout - Coffee",
-   "abv": "7%",
-   "ibu": "",
-   "brewery": "Sawyer Brewing Co",
-   "rating": "3.9",
-   "image_url": "https://labels.untappd.com/5678992",
-   "record_type": "beer",
-   "source_label": "Redwater Kitchen",
-   "kind": "beer",
-   "source": "redwater_kitchen",
-   "id": "4e37ae5a06f8",
    "_first_seen": "2026-11-01"
   },
   {

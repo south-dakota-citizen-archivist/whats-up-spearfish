@@ -3,8 +3,8 @@
  "name": "Western Hills Humane Society",
  "kind": "adoptable",
  "url": "https://www.westernhillshumanesociety.com/",
- "fetched_at": "2026-12-07T17:06:16-07:00",
- "count": 57,
+ "fetched_at": "2026-12-08T16:47:34-07:00",
+ "count": 55,
  "records": [
   {
    "url": "https://www.westernhillshumanesociety.com/cats",
@@ -158,21 +158,6 @@
   },
   {
    "url": "https://www.westernhillshumanesociety.com/cats",
-   "title": "Magi Lune",
-   "slug": "cat-magi-lune",
-   "species": "cat",
-   "description": "Female | Born 2026\nBARN/SHOP home only. \nApplication still required.\nNever been around dogs.\nMagi Lune came to us in August 2026 as a stray - a few others came in with her and are all named after Fern Gully characters. She’s a bit wiley and is just not warming up to human interaction.",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/aa95f475-cb44-4da5-901a-ca265c499556/Magi+Lune.jpg?format=500w",
-   "image_alt": "Magi Lune",
-   "record_type": "adoptable",
-   "source_label": "Western Hills Humane Society",
-   "kind": "adoptable",
-   "source": "whhs_adoptable",
-   "id": "33c9bc023ad9",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://www.westernhillshumanesociety.com/cats",
    "title": "Crysta",
    "slug": "cat-crysta",
    "species": "cat",
@@ -184,6 +169,21 @@
    "kind": "adoptable",
    "source": "whhs_adoptable",
    "id": "b4cda47df4da",
+   "_first_seen": "2026-11-01"
+  },
+  {
+   "url": "https://www.westernhillshumanesociety.com/cats",
+   "title": "Magi Lune",
+   "slug": "cat-magi-lune",
+   "species": "cat",
+   "description": "Female | Born 2026\nBARN/SHOP home only. \nApplication still required.\nNever been around dogs.\nMagi Lune came to us in August 2026 as a stray - a few others came in with her and are all named after Fern Gully characters. She’s a bit wiley and is just not warming up to human interaction.",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/aa95f475-cb44-4da5-901a-ca265c499556/Magi+Lune.jpg?format=500w",
+   "image_alt": "Magi Lune",
+   "record_type": "adoptable",
+   "source_label": "Western Hills Humane Society",
+   "kind": "adoptable",
+   "source": "whhs_adoptable",
+   "id": "33c9bc023ad9",
    "_first_seen": "2026-11-01"
   },
   {
@@ -259,21 +259,6 @@
    "kind": "adoptable",
    "source": "whhs_adoptable",
    "id": "78e89a339367",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://www.westernhillshumanesociety.com/cats",
-   "title": "Luna",
-   "slug": "cat-luna",
-   "species": "cat",
-   "description": "Female | Born July 2023\nNo children, unsure of dogs.\nNegative for FIV/FeLV\nLuna came to us Oct. 8, 2026 after her owner passed away and her other parent moved into assisted living. She is said to do well with other cats and we look forward to getting to know her better. She’s a beauty, but a little sassy! She has a hard time at the vet so just a head’s up there!",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/4f732425-72f9-4582-97c6-a3710ecc1af3/Luna.jpg?format=500w",
-   "image_alt": "Luna",
-   "record_type": "adoptable",
-   "source_label": "Western Hills Humane Society",
-   "kind": "adoptable",
-   "source": "whhs_adoptable",
-   "id": "c70d258be49b",
    "_first_seen": "2026-11-01"
   },
   {
@@ -443,21 +428,6 @@
   },
   {
    "url": "https://www.westernhillshumanesociety.com/cats",
-   "title": "Kevin Richardson",
-   "slug": "cat-kevin-richardson",
-   "species": "cat",
-   "description": "Male | Kitten\nNever been around dogs. Too small for indoor/outdoor home.\nKevin Richardson is a very shy guy. He loves to cuddle with his brothers and would do best with another kitty in the home to help him gain some confidence. He will need a patient home that gives him time to warm up.",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/0f258b8b-6271-419c-9ba3-515258b79e33/Kevin+Richardson.jpg?format=500w",
-   "image_alt": "Kevin Richardson",
-   "record_type": "adoptable",
-   "source_label": "Western Hills Humane Society",
-   "kind": "adoptable",
-   "source": "whhs_adoptable",
-   "id": "f389227316c3",
-   "_first_seen": "2026-11-18"
-  },
-  {
-   "url": "https://www.westernhillshumanesociety.com/cats",
    "title": "Beanie Baby",
    "slug": "cat-beanie-baby",
    "species": "cat",
@@ -507,7 +477,7 @@
    "slug": "cat-gladys",
    "species": "cat",
    "description": "Female | Born 2025/2026\nNever been around dogs. Indoor only home or you’ll never see her again. \nGladys and her kiddos, Gigi and Gulligan came to us Nov. 2026 after living as strays. They are all quite shy and we will be very picky with their adoptions. Indoor only is a MUST because of their history and skittishness. They would do best being adopted together or going to a quite home without children.",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/26f35594-1d43-49e5-b134-1971ed2e473e/1000062282+%281%29.jpg?format=500w",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/37f7a4a8-3c7a-47d2-8831-bb4606bf714a/pro-Jd7QhjEV.jpeg?format=500w",
    "image_alt": "Gladys",
    "record_type": "adoptable",
    "source_label": "Western Hills Humane Society",
@@ -515,21 +485,6 @@
    "source": "whhs_adoptable",
    "id": "7285ed749eef",
    "_first_seen": "2026-11-19"
-  },
-  {
-   "url": "https://www.westernhillshumanesociety.com/cats",
-   "title": "Ravioli",
-   "slug": "cat-ravioli",
-   "species": "cat",
-   "description": "Female | Born 7/2025\nHas been around other cats, dogs, and children. \nRavioli came to us 11/20/26 after her owner could no longer care for her. She’s sweet and talkative and is said to do well with other cats, dogs, and kids. She can be a bit rambunctious when playing with children so older kids might be a better fit for her. She is still young and would love to have a home to run around in! She seems like quite the cuddle bug and we were told she likes to sleep under the covers at night all night. Came to us with a little scab on her nose but it cleared up just fine!",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/e4149ef1-864a-4004-baae-e035d4d16d21/1000062277.jpg?format=500w",
-   "image_alt": "Ravioli",
-   "record_type": "adoptable",
-   "source_label": "Western Hills Humane Society",
-   "kind": "adoptable",
-   "source": "whhs_adoptable",
-   "id": "66ce73d9ec1a",
-   "_first_seen": "2026-11-21"
   },
   {
    "url": "https://www.westernhillshumanesociety.com/cats",
@@ -551,7 +506,7 @@
    "title": "Gma Luna",
    "slug": "cat-gma-luna",
    "species": "cat",
-   "description": "Female | Born 9/3/2019\nAvailable 12/9 following dental appt\nDeclawed - Indoor only!\nNever been around dogs, would prefer older children, has lived with another cat. \nLuna is a new senior lady that joined us on 11/21/26 after deciding the baby’s stuff was okay to potty on. She’s lived with kids but began not using the litterbox when a new baby joined the family. We look forward to getting to know Luna, help her lose some weight, and give her some love while she is with us! We have another kitty Luna so that’s why we are calling her Gma Luna.",
+   "description": "Female | Born 9/3/2019\nDeclawed - Indoor only!\nNever been around dogs, would prefer older children, has lived with another cat. \nLuna is a new senior lady that joined us on 11/21/26 after deciding the baby’s stuff was okay to potty on. She’s lived with kids but began not using the litterbox when a new baby joined the family. We look forward to getting to know Luna, help her lose some weight, and give her some love while she is with us! We had another kitty named Luna so that’s why we are calling her Gma Luna. Gma Luna got her dental work done on 12/8/26.",
    "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/5eeae56f-6319-4beb-9302-ee72c7ca1231/1000062556.jpg?format=500w",
    "image_alt": "Gma Luna",
    "record_type": "adoptable",
@@ -712,6 +667,21 @@
    "_first_seen": "2026-11-19"
   },
   {
+   "url": "https://www.westernhillshumanesociety.com/cats",
+   "title": "Nug",
+   "slug": "cat-nug",
+   "species": "cat",
+   "description": "Male | Kitten",
+   "image_url": "",
+   "image_alt": "Nug",
+   "record_type": "adoptable",
+   "source_label": "Western Hills Humane Society",
+   "kind": "adoptable",
+   "source": "whhs_adoptable",
+   "id": "e3c885121d80",
+   "_first_seen": "2026-12-08"
+  },
+  {
    "url": "https://www.westernhillshumanesociety.com/dogs",
    "title": "Nova",
    "slug": "dog-nova",
@@ -836,7 +806,7 @@
    "title": "Taz",
    "slug": "dog-taz",
    "species": "dog",
-   "description": "Male | Pit/Retriever Mix | Undetermined Age (~2 years old)\nAvailable 12/5 following neuter appt\nTaz came to us 10/31/26 after his owner went running from the law. He’s a sweetheart and does like to jump but we think he’d be easy to train in a quieter setting. He’s so handsome and soft! Taz is 63 lbs.",
+   "description": "Male | Pit/Retriever Mix | Undetermined Age (~2 years old)\nTaz came to us 10/31/26 after his owner went running from the law. He’s a sweetheart and does like to jump but we think he’d be easy to train in a quieter setting. He started off kennel aggressive but is not aggressive with people at all! His tough guy persona in the kennel is getting better and he’s totally sweet. He’s so handsome and soft! Taz is 63 lbs.",
    "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/d9a73e90-5529-4256-bf62-5fb0e725e72e/Taz.jpg?format=500w",
    "image_alt": "Taz",
    "record_type": "adoptable",
