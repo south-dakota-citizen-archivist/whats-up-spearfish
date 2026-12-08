@@ -3,24 +3,9 @@
  "name": "City of Spearfish News Flash",
  "kind": "press_release",
  "url": "https://www.spearfish.gov/CivicAlerts.aspx",
- "fetched_at": "2026-12-06T13:55:55-07:00",
+ "fetched_at": "2026-12-07T17:06:13-07:00",
  "count": 8,
  "records": [
-  {
-   "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=583",
-   "title": "Planning Commission Vacancy",
-   "slug": "planning-commission-vacancy",
-   "description": "The City of Spearfish is seeking applications to fill a vacancy on the Planning Commission.",
-   "published": "2026-10-07T17:50:45-06:00",
-   "start_dt": "Wed, 07 Oct 2026 16:50:45 -0700",
-   "record_type": "press_release",
-   "source_label": "City of Spearfish",
-   "kind": "press_release",
-   "source": "spearfish_news",
-   "id": "442254209807",
-   "date": "2026-10-07",
-   "_first_seen": "2026-11-01"
-  },
   {
    "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=584",
    "title": "Trenchless Sewer Project to Start October 16, 2026",
@@ -125,6 +110,21 @@
    "id": "481f8d064b6b",
    "date": "2026-11-19",
    "_first_seen": "2026-11-14"
+  },
+  {
+   "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=591",
+   "title": "Reminder: In-person lobby service available at Spearfish PD during business hours",
+   "slug": "reminder-in-person-lobby-service-available-at-spearfish-pd-during-business-hours",
+   "description": "Spearfish Police Department Administrative services are available during business hours in the lobby.",
+   "published": "2026-12-07T09:43:00-07:00",
+   "start_dt": "Mon, 07 Dec 2026 09:43:00 -0700",
+   "record_type": "press_release",
+   "source_label": "City of Spearfish",
+   "kind": "press_release",
+   "source": "spearfish_news",
+   "id": "18dbe05cafe2",
+   "date": "2026-12-07",
+   "_first_seen": "2026-12-07"
   }
  ]
 }

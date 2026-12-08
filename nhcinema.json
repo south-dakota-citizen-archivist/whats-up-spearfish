@@ -3,9 +3,104 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-06T13:55:35-07:00",
- "count": 12,
+ "fetched_at": "2026-12-07T17:05:53-07:00",
+ "count": 15,
  "records": [
+  {
+   "title": "Avengers: Doomsday",
+   "url": "https://nhcinema.com/view/avengers-doomsday",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3742/avengers_doomsday_avengers_doomsday_-_ticket_on_sale_poster_social_media_use_only__standard.jpg",
+   "rating": "PG-13",
+   "runtime": 165,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "18:00",
+       "luxury": true
+      }
+     ]
+    }
+   ],
+   "genre": "Action, Adventure, Fantasy, Sci-Fi",
+   "starring": "Patrick Stewart, Ian McKellen, Paul Rudd, James Marsden, Anthony Mackie, Kelsey Grammer, Ebon Moss-Bachrach, Channing Tatum",
+   "director": "Anthony Russo, Joe Russo",
+   "synopsis": "Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios' Avengers: Doomsday. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything",
+   "trailer": "UfNu7pcR0e8",
+   "slug": "avengers-doomsday",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "eb8a4842555c",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "title": "Dune: Part 3",
+   "url": "https://nhcinema.com/view/dune-part-3",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3744/dune_part_3_dune_part_3_-_one_sheet_3_2764x4096__standard.jpg",
+   "rating": "PG-13",
+   "runtime": 150,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Drama, Sci-Fi",
+   "starring": "Timothee Chalamet, Zendaya , Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankolé, Charlotte Rampling",
+   "director": "Denis Villeneuve",
+   "synopsis": "Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "trailer": "uJqaGLmZpGo",
+   "slug": "dune-part-3",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "f91fd8fc2c43",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "title": "Arthur Christmas",
+   "url": "https://nhcinema.com/view/arthur-christmas",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3749/arthur_christmas_one_sheet__standard.jpg",
+   "rating": "PG",
+   "runtime": 100,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-12",
+     "times": [
+      {
+       "time": "10:00",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Animated, Family, Comedy",
+   "starring": "James McAvoy, Jim Broadbent, Bill Nighy, Hugh Laurie, Imelda Staunton",
+   "director": "Barry Cook, Sarah Smith",
+   "synopsis": "The 3D, CG-animated family comedy Arthur Christmas , an Aardman production for Sony Pictures Animation, at last reveals the incredible, never-before seen answer to every child's question: 'So how does Santa deliver all those presents in one night?' The answer: Santa's exhilarating, ultra-high-tech operation hidden beneath the North Pole. But at the heart of the film is a story with the ingredients of a Christmas classic - a family in a state of comic dysfunction and an unlikely hero, Arthur, with an urgent mission that must be completed before Christmas morning dawns.",
+   "slug": "arthur-christmas",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "a9594cef355e",
+   "_first_seen": "2026-12-07"
+  },
   {
    "title": "The Hunger Games: Sunrise on the Reaping",
    "url": "https://nhcinema.com/view/the-hunger-games-sunrise-on-the-reaping",
@@ -15,27 +110,6 @@
    "runtime": 158,
    "no_passes": false,
    "showtimes": [
-    {
-     "date": "2026-12-06",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-12-07",
      "times": [
@@ -103,6 +177,61 @@
        "luxury": true
       }
      ]
+    },
+    {
+     "date": "2026-12-11",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "20:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": true
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "20:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": true
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama",
@@ -119,28 +248,6 @@
    "_first_seen": "2026-11-16"
   },
   {
-   "title": "The Polar Express",
-   "url": "https://nhcinema.com/view/the-polar-express",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3747/the_polar_express_polar_express_-_one_sheet__standard.jpg",
-   "rating": "G",
-   "runtime": 100,
-   "no_passes": true,
-   "showtimes": [],
-   "genre": "Family",
-   "starring": "Tom Hanks, Christopher Coppola, Michael Jeter, Peter Scolari, Nona Gaye, Josh Hutcherson",
-   "director": "Robert Zemeckis",
-   "synopsis": "The Academy Award-winning team of Tom Hanks and director Robert Zemeckis reunite for The Polar Express, an inspiring adventure based on the beloved children’s book by Chris Van Allsburg. When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe. Sony Pictures Imageworks and visual effects supervisor Ken Ralston, Oscar winners for their innovative work, help bring this enchanting holiday story vividly to life in full CG animation through Imageworks’ next-generation motion capture process, which allows live-action performances to drive the emotions and movements of the digital characters.",
-   "trailer": "TQhRqtt-Fpo",
-   "slug": "the-polar-express",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "1dc37ae979b0",
-   "_first_seen": "2026-11-30"
-  },
-  {
    "title": "Violent Night 2",
    "url": "https://nhcinema.com/view/violent-night-2",
    "status": "now",
@@ -149,23 +256,6 @@
    "runtime": 110,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-06",
-     "times": [
-      {
-       "time": "13:00",
-       "luxury": true
-      },
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-07",
      "times": [
@@ -214,6 +304,61 @@
       },
       {
        "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "times": [
+      {
+       "time": "12:45",
+       "luxury": false
+      },
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
        "luxury": false
       }
      ]
@@ -242,23 +387,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-06",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": true
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-07",
      "times": [
       {
@@ -309,6 +437,61 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-11",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "20:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "times": [
+      {
+       "time": "13:00",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Comedy",
@@ -325,20 +508,188 @@
    "_first_seen": "2026-11-16"
   },
   {
-   "title": "Ebenezer",
-   "url": "https://nhcinema.com/view/ebenezer",
+   "title": "Zero A.D.: The Birth of Christ",
+   "url": "https://nhcinema.com/view/zero-a.d-the-birth-of-christ",
    "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3735/ebenezer_ebenezer_-_one_sheet_2__standard.jpg",
+   "image_url": "https://nhcinema.com/images/movies/3741/zero_a.d._the_birth_of_christ_zero_ad_-_one_sheet__standard.jpg",
    "rating": "PG-13",
    "runtime": 115,
-   "no_passes": false,
+   "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-06",
+     "date": "2026-12-11",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
      "times": [
       {
        "time": "12:45",
        "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "times": [
+      {
+       "time": "12:45",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Action, Drama, Faith",
+   "starring": "Gael García Bernal, Ben Mendelsohn, Sam Worthington, Jim Caviezel",
+   "director": "Alejandro Monteverde",
+   "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod’s terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
+   "trailer": "lRF1Etsd4wo",
+   "slug": "zero-a-d-the-birth-of-christ",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "b18bf3c479ab",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "title": "I Play Rocky",
+   "url": "https://nhcinema.com/view/i-play-rocky",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3748/i_play_rocky_i_play_rocky_-_one_sheet__standard.jpg",
+   "rating": "PG-13",
+   "runtime": 128,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-11",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": true
       },
       {
        "time": "15:45",
@@ -350,6 +701,81 @@
       }
      ]
     },
+    {
+     "date": "2026-12-14",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": true
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Drama",
+   "starring": "Matt Dillon, AnnaSophia Robb, Erik Palladino, Saul Stein, Toby Kebbell, Tracy Letts, Jay Duplass, Robert Morgan, P.J. Byrne",
+   "director": "Peter Farrelly",
+   "synopsis": "I PLAY ROCKY is an electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
+   "trailer": "jq5oCjhQtIc",
+   "slug": "i-play-rocky",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "38b1d0602e19",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "title": "Ebenezer",
+   "url": "https://nhcinema.com/view/ebenezer",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3735/ebenezer_ebenezer_-_one_sheet_2__standard.jpg",
+   "rating": "PG-13",
+   "runtime": 115,
+   "no_passes": false,
+   "showtimes": [
     {
      "date": "2026-12-07",
      "times": [
@@ -392,6 +818,61 @@
     {
      "date": "2026-12-10",
      "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "20:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "times": [
+      {
+       "time": "12:45",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "times": [
+      {
+       "time": "13:00",
+       "luxury": false
+      },
       {
        "time": "15:30",
        "luxury": false
@@ -424,20 +905,9 @@
    "rating": "PG",
    "runtime": 110,
    "no_passes": true,
+   "note": "Ends Thursday 12/10",
+   "ends": "2026-12-10",
    "showtimes": [
-    {
-     "date": "2026-12-06",
-     "times": [
-      {
-       "time": "13:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-07",
      "times": [
@@ -496,24 +966,9 @@
    "rating": "PG",
    "runtime": 109,
    "no_passes": true,
+   "note": "Ends Thursday 12/10",
+   "ends": "2026-12-10",
    "showtimes": [
-    {
-     "date": "2026-12-06",
-     "times": [
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-07",
      "times": [
@@ -581,40 +1036,22 @@
    "_first_seen": "2026-11-16"
   },
   {
-   "title": "Zero A.D.: The Birth of Christ",
-   "url": "https://nhcinema.com/coming-soon#Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
+   "title": "Elf",
+   "url": "https://nhcinema.com/coming-soon#Elf",
    "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3741/zero_a.d._the_birth_of_christ_zero_ad_-_one_sheet__standard.jpg",
-   "rating": "PG-13",
+   "image_url": "https://nhcinema.com/images/movies/3750/elf_elf_-_one_sheet__standard.jpg",
+   "rating": "PG",
    "runtime": null,
    "no_passes": false,
-   "trailer": "lRF1Etsd4wo",
-   "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod’s terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
-   "slug": "zero-a-d-the-birth-of-christ",
+   "trailer": "a54yC1etmVc",
+   "synopsis": "A human baby raised as an elf. A city where no one remembers the true meaning of Christmas. Will Ferrell (Old School) stars as Buddy, a human raised in the North Pole to be an elf. After wreaking havoc in the elf community due to his size, Buddy heads to New York City to find his place in the world, and track down his father. But life in the big city is not all sugarplums and candy canes. His father is a \"Scrooge\" and his eight-year-old stepbrother doesn't believe in Santa. Even the snowmen aren't friendly in New York. In fact, they don't even speak. Worst of all, everyone has forgotten the true meaning of Christmas, and it's up to Buddy and his simple elf ways to win over his family, realize his destiny and, ultimately, save Christmas for New York and the world.",
+   "slug": "elf",
    "record_type": "movie",
    "source_label": "Northern Hills Cinema",
    "kind": "movie",
    "source": "nhcinema",
-   "id": "04172f9ff82f",
-   "_first_seen": "2026-11-09"
-  },
-  {
-   "title": "Avengers: Doomsday",
-   "url": "https://nhcinema.com/coming-soon#Avengers%3A%20Doomsday",
-   "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3742/avengers_doomsday_avengers_doomsday_-_ticket_on_sale_poster_social_media_use_only__standard.jpg",
-   "rating": "PG-13",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "UfNu7pcR0e8",
-   "synopsis": "Universes collide and the Multiverse Saga begins its final chapter in Marvel Studios' Avengers: Doomsday. Beloved heroes from three distinct universes will be set on a deadly collision course and ultimately face an existential threat unlike anything",
-   "slug": "avengers-doomsday",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "eec0fc5f10c9",
-   "_first_seen": "2026-11-17"
+   "id": "c810aa024dd5",
+   "_first_seen": "2026-12-07"
   },
   {
    "title": "The Angry Birds Movie 3",
@@ -635,24 +1072,6 @@
    "_first_seen": "2026-11-17"
   },
   {
-   "title": "Dune: Part 3",
-   "url": "https://nhcinema.com/coming-soon#Dune%3A%20Part%203",
-   "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3744/dune_part_3_dune_part_3_-_one_sheet_3_2764x4096__standard.jpg",
-   "rating": "PG-13",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "uJqaGLmZpGo",
-   "synopsis": "Dune: Part Three is set nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As rebellion brews and enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-   "slug": "dune-part-3",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "cfa67e67777b",
-   "_first_seen": "2026-11-17"
-  },
-  {
    "title": "Jumanji: Open World",
    "url": "https://nhcinema.com/coming-soon#Jumanji%3A%20Open%20World",
    "status": "soon",
@@ -669,6 +1088,24 @@
    "source": "nhcinema",
    "id": "bd9137606cdf",
    "_first_seen": "2026-11-23"
+  },
+  {
+   "title": "A Christmas Story",
+   "url": "https://nhcinema.com/coming-soon#A%20Christmas%20Story",
+   "status": "soon",
+   "image_url": "https://nhcinema.com/images/movies/3751/a_christmas_story_a_christmas_story_-_portrait_one_sheet__standard.jpg",
+   "rating": "PG",
+   "runtime": null,
+   "no_passes": false,
+   "trailer": "cfjEZ88NHBw",
+   "synopsis": "Deliciously warped and winsome boyhood memories of Christmas are told by a typical American man revisiting his native Indiana during the 1940s. Among other childish pursuits, his overriding obsession to finally own a genuine Red Ryder BB gun consumes his feverish imagination. Based on Jean Shepherd's novel, 'In God We Trust, All Others Pay Cash.'",
+   "slug": "a-christmas-story",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "9024a3df386a",
+   "_first_seen": "2026-12-07"
   }
  ]
 }

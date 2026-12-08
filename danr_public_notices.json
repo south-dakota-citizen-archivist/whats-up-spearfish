@@ -3,45 +3,9 @@
  "name": "SD DANR public notices (West River)",
  "kind": "notice",
  "url": "https://danr.sd.gov/public/default.aspx",
- "fetched_at": "2026-12-06T13:55:29-07:00",
- "count": 2,
+ "fetched_at": "2026-12-07T17:05:36-07:00",
+ "count": 5,
  "records": [
-  {
-   "notice_type": "Water Rights",
-   "deadline": "11/30/2026",
-   "comment_url": "",
-   "application_no": "2055-1",
-   "name": "Red Water Well, LLC., c/o Duston Morehead, Belle Fourche SD",
-   "location": "Butte",
-   "water_source": "Madison Aquifer",
-   "use_type": "Water Distribution System and Domestic",
-   "links": [
-    {
-     "label": "Public Notice",
-     "url": "https://danr.sd.gov/wrimage/pub/2055-1_app.pdf"
-    },
-    {
-     "label": "Appl.",
-     "url": "https://danr.sd.gov/wrimage/pub/2055-1_apl.pdf"
-    },
-    {
-     "label": "Recom. Action",
-     "url": "https://danr.sd.gov/wrimage/pub/2055-1_rec.pdf"
-    }
-   ],
-   "title": "Red Water Well, LLC., c/o Duston Morehead, Belle Fourche SD",
-   "url": "https://danr.sd.gov/wrimage/pub/2055-1_app.pdf",
-   "deadline_iso": "2026-11-30",
-   "notice_key": "Water Rights|2055-1|Red Water Well, LLC., c/o Duston Morehead, Belle Fourche SD|Butte",
-   "kind": "notice",
-   "record_type": "notice",
-   "source": "danr_public_notices",
-   "source_label": "SD DANR public notices (West River)",
-   "id": "34da5e51047d",
-   "published": "2026-11-30",
-   "date": "2026-11-30",
-   "_first_seen": "2026-11-26"
-  },
   {
    "notice_type": "Waste Management — Solid Waste",
    "deadline": "12/14/2026",
@@ -71,6 +35,150 @@
    "published": "2026-12-14",
    "date": "2026-12-14",
    "_first_seen": "2026-11-26"
+  },
+  {
+   "notice_type": "Water Rights",
+   "deadline": "12/21/2026",
+   "comment_url": "",
+   "application_no": "2054-1",
+   "name": "Bighorn L & R Ranch LLC, c/o Les Lindskov, Spearfish SD",
+   "location": "Lawrence",
+   "water_source": "Madison Aquifer",
+   "use_type": "Domestic & Water Distribution System",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/wrimage/pub/2054-1_app.pdf"
+    },
+    {
+     "label": "Appl.",
+     "url": "https://danr.sd.gov/wrimage/pub/2054-1_apl.pdf"
+    },
+    {
+     "label": "Recom. Action",
+     "url": "https://danr.sd.gov/wrimage/pub/2054-1_rec.pdf"
+    }
+   ],
+   "title": "Bighorn L & R Ranch LLC, c/o Les Lindskov, Spearfish SD",
+   "url": "https://danr.sd.gov/wrimage/pub/2054-1_app.pdf",
+   "deadline_iso": "2026-12-21",
+   "notice_key": "Water Rights|2054-1|Bighorn L & R Ranch LLC, c/o Les Lindskov, Spearfish SD|Lawrence",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "268e903c7461",
+   "published": "2026-12-21",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "notice_type": "Water Rights",
+   "deadline": "12/21/2026",
+   "comment_url": "",
+   "application_no": "2916-2",
+   "name": "City of Rapid City, Brandon Quiett, Rapid City SD",
+   "location": "Pennington",
+   "water_source": "Madison Aquifer",
+   "use_type": "Municipal",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/wrimage/pub/2916-2_app.pdf"
+    },
+    {
+     "label": "Appl.",
+     "url": "https://danr.sd.gov/wrimage/pub/2916-2_apl.pdf"
+    },
+    {
+     "label": "Recom. Action",
+     "url": "https://danr.sd.gov/wrimage/pub/2916-2_rec.pdf"
+    }
+   ],
+   "title": "City of Rapid City, Brandon Quiett, Rapid City SD",
+   "url": "https://danr.sd.gov/wrimage/pub/2916-2_app.pdf",
+   "deadline_iso": "2026-12-21",
+   "notice_key": "Water Rights|2916-2|City of Rapid City, Brandon Quiett, Rapid City SD|Pennington",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "dbc0a0d61e68",
+   "published": "2026-12-21",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "notice_type": "Water Rights",
+   "deadline": "12/21/2026",
+   "comment_url": "",
+   "application_no": "2917-2",
+   "name": "City of Rapid City, c/o Brandon Quiett, Rapid City SD",
+   "location": "Pennington",
+   "water_source": "Madison Aquifer",
+   "use_type": "Municipal",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/wrimage/pub/2917-2_app.pdf"
+    },
+    {
+     "label": "Appl.",
+     "url": "https://danr.sd.gov/wrimage/pub/2917-2_apl.pdf"
+    },
+    {
+     "label": "Recom. Action",
+     "url": "https://danr.sd.gov/wrimage/pub/2917-2_rec.pdf"
+    }
+   ],
+   "title": "City of Rapid City, c/o Brandon Quiett, Rapid City SD",
+   "url": "https://danr.sd.gov/wrimage/pub/2917-2_app.pdf",
+   "deadline_iso": "2026-12-21",
+   "notice_key": "Water Rights|2917-2|City of Rapid City, c/o Brandon Quiett, Rapid City SD|Pennington",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "53d39b3fcd19",
+   "published": "2026-12-21",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "notice_type": "Water Rights",
+   "deadline": "12/21/2026",
+   "comment_url": "",
+   "application_no": "2058-1",
+   "name": "Wharf Resources, c/o Jasmine McCauley, Lead SD",
+   "location": "Lawrence",
+   "water_source": "Flat Bottom Creek",
+   "use_type": "Industrial",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/wrimage/pub/2058-1_app.pdf"
+    },
+    {
+     "label": "Appl.",
+     "url": "https://danr.sd.gov/wrimage/pub/2058-1_apl.pdf"
+    },
+    {
+     "label": "Recom. Action",
+     "url": "https://danr.sd.gov/wrimage/pub/2058-1_rec.pdf"
+    }
+   ],
+   "title": "Wharf Resources, c/o Jasmine McCauley, Lead SD",
+   "url": "https://danr.sd.gov/wrimage/pub/2058-1_app.pdf",
+   "deadline_iso": "2026-12-21",
+   "notice_key": "Water Rights|2058-1|Wharf Resources, c/o Jasmine McCauley, Lead SD|Lawrence",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "7946cbb60cdd",
+   "published": "2026-12-21",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-07"
   }
  ]
 }

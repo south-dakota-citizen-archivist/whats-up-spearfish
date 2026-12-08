@@ -3,8 +3,8 @@
  "name": "BHSU Campus Calendar",
  "kind": "event",
  "url": "https://bhsu.edu/campus-calendar.html",
- "fetched_at": "2026-12-06T13:55:10-07:00",
- "count": 7,
+ "fetched_at": "2026-12-07T17:05:15-07:00",
+ "count": 10,
  "records": [
   {
    "event_id": "32e90de0-a38a-48b3-8026-b32b84adbf52",
@@ -165,6 +165,37 @@
    "_first_seen": "2026-11-21"
   },
   {
+   "event_id": "8adcdc57-68be-4110-b165-58e3347d9a45",
+   "url": "https://bhsu.edu/campus-calendar.html#event-details/8adcdc57-68be-4110-b165-58e3347d9a45",
+   "title": "Dakota Life: Greetings from Spearfish",
+   "slug": "dakota-life-greetings-from-spearfish",
+   "description": "Join SDPB for the Premiere of Dakota Life: Greetings from Spearfish at The Matthew's Opera House. Doors open at 5:30pm and the premiere starts at 6pm.",
+   "start_dt": "2027-01-08T01:00",
+   "end_dt": "2027-01-08T01:00",
+   "location": "Matthews Opera House",
+   "image_url": "https://bhsu.edu/_images/images/events/events-images/20261207125816_Dakota%20Life%20Greetings%20from%20Spearfish.jpg",
+   "image_alt": "Dakota Life: Greetings from Spearfish premiere poster with event details and sponsors.",
+   "organizer": "Brittany Neiles",
+   "tags": [
+    "Community Event",
+    "Academics"
+   ],
+   "featured": false,
+   "ticket_url": "",
+   "category": "Campus Calendar/Events",
+   "record_type": "event",
+   "source_label": "BHSU Campus Calendar",
+   "kind": "event",
+   "source": "bhsu_calendar",
+   "id": "0f9ee5c06327",
+   "start": "2027-01-07T18:00:00-07:00",
+   "end": "",
+   "all_day": false,
+   "date": "2027-01-07",
+   "event_category": "campus",
+   "_first_seen": "2026-12-07"
+  },
+  {
    "event_id": "7c8a7687-37cc-40f9-80d5-508fc7e83bae",
    "url": "https://bhsu.edu/campus-calendar.html#event-details/7c8a7687-37cc-40f9-80d5-508fc7e83bae",
    "title": "Tuition Due",
@@ -194,6 +225,39 @@
    "date": "2027-01-21",
    "event_category": "campus",
    "_first_seen": "2026-11-01"
+  },
+  {
+   "event_id": "fb8f9968-720d-4638-9b12-2adf1d643f25",
+   "url": "https://bhsu.edu/campus-calendar.html#event-details/fb8f9968-720d-4638-9b12-2adf1d643f25",
+   "title": "\"Bucks County USA\" SDPB Screening & Discussion",
+   "slug": "bucks-county-usa-sdpb-screening-discussion",
+   "description": "Bucks County is a very purple area of Pennsylvania, so things have been a bit tumultuous there lately. The film highlights two girls who are best friends even though their parents are on different sides of the aisle. This 30-minute screener gives a quick look into a five-part, five-hour documentary following how the community navigates COVID-19 policies.",
+   "start_dt": "2027-02-04T23:00",
+   "end_dt": "2027-02-05T00:30",
+   "location": "Club Buzz",
+   "image_url": "https://bhsu.edu/_images/images/events/events-images/Bucks%20County%20USA%20BHSU%20Screener.jpg",
+   "image_alt": "Bucks County USA screening and discussion poster with event details. Movie cover of two young girls looking at the camera.",
+   "organizer": "Ashley Sams",
+   "tags": [
+    "Community Event",
+    "BHSU Event",
+    "Student Life",
+    "Academics"
+   ],
+   "featured": false,
+   "ticket_url": "",
+   "category": "Campus Calendar/Events",
+   "record_type": "event",
+   "source_label": "BHSU Campus Calendar",
+   "kind": "event",
+   "source": "bhsu_calendar",
+   "id": "38ffc90e3aa6",
+   "start": "2027-02-04T16:00:00-07:00",
+   "end": "2027-02-04T17:30:00-07:00",
+   "all_day": false,
+   "date": "2027-02-04",
+   "event_category": "campus",
+   "_first_seen": "2026-12-07"
   },
   {
    "event_id": "757f637e-6e0f-4717-b9bf-273e28a959ed",
@@ -226,6 +290,36 @@
    "date": "2027-03-04",
    "event_category": "campus",
    "_first_seen": "2026-12-04"
+  },
+  {
+   "event_id": "ca159dfa-15d7-404f-871d-259aff59a6ad",
+   "url": "https://bhsu.edu/campus-calendar.html#event-details/ca159dfa-15d7-404f-871d-259aff59a6ad",
+   "title": "Annual Global Summit on Oncology, Radiology and Cancer Treatment",
+   "slug": "annual-global-summit-on-oncology-radiology-and-cancer-treatment",
+   "description": "The Annual Global Summit on Oncology, Radiology and Cancer Treatment (AGSORCT2027) will take place from 8-10 March, 2027, in Barcelona, Spain, bringing together leading oncologists, cancer researchers, clinicians, industry experts, and global health professionals. This premier scientific gathering aims to advance multidisciplinary collaboration, promote breakthrough discoveries, and accelerate innovative strategies for cancer prevention, diagnosis, and treatment. AGSORCT2027 will feature keynote lectures, research presentations, clinical case discussions, and interactive sessions covering cutting-edge areas such as immuno-oncology, precision medicine, targeted therapies, biomarkers, AI-driven cancer diagnostics, survivorship, and global cancer care challenges. The summit provides an international platform for knowledge exchange, networking, and building partnerships that drive translational research and clinical excellence. Set against the inspiring backdrop of Barcelona, AGSORCT2027 invites researchers, practitioners, and emerging scientists to share their work, explore new collaborations, and contribute to shaping the future of oncology care.",
+   "start_dt": "2027-03-08T16:00",
+   "end_dt": "2027-03-11T01:30",
+   "location": "Barcelona, Spain",
+   "image_url": "<https://form.bhsu.edu/CalendarEventImages/20260908070008_AGSORCT2027.png>",
+   "image_alt": "Flyer with date and time of event",
+   "organizer": "",
+   "tags": [
+    "Academics"
+   ],
+   "featured": false,
+   "ticket_url": "https://vividglobalsummits.com/2027/oncology-radiology#registration",
+   "category": "Campus Calendar/Events",
+   "record_type": "event",
+   "source_label": "BHSU Campus Calendar",
+   "kind": "event",
+   "source": "bhsu_calendar",
+   "id": "4e31f8f79888",
+   "start": "2027-03-08T09:00:00-07:00",
+   "end": "2027-03-10T18:30:00-07:00",
+   "all_day": false,
+   "date": "2027-03-08",
+   "event_category": "campus",
+   "_first_seen": "2026-12-07"
   }
  ]
 }

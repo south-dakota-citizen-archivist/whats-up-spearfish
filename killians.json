@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-06T13:55:19-07:00",
+ "fetched_at": "2026-12-07T17:05:30-07:00",
  "count": 17,
  "records": [
   {
@@ -58,21 +58,21 @@
    "_first_seen": "2026-12-05"
   },
   {
-   "url": "https://untappd.com/b/spearfish-brewing-bottom-up-pilsner/7643608",
-   "title": "Bottom-Up Pilsner",
-   "slug": "bottom-up-pilsner",
-   "category": "Pilsner - American",
-   "abv": "5.3%",
+   "url": "https://untappd.com/b/blackstack-brewing-old-dog-new-tricks/7609247",
+   "title": "OLD DOG, NEW TRICKS",
+   "slug": "old-dog-new-tricks",
+   "category": "Lager - Other",
+   "abv": "5%",
    "ibu": "",
-   "brewery": "Spearfish Brewing",
-   "rating": "N/A",
-   "image_url": "https://labels.untappd.com/7643608",
+   "brewery": "BlackStack Brewing",
+   "rating": "3.74",
+   "image_url": "https://labels.untappd.com/7609247",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "ceee66cff101",
-   "_first_seen": "2026-11-30"
+   "id": "60f92b8bac02",
+   "_first_seen": "2026-12-07"
   },
   {
    "url": "https://untappd.com/b/dry-dock-brewing-company-apricot-blonde/304989",
@@ -201,7 +201,7 @@
    "abv": "6%",
    "ibu": "",
    "brewery": "Left Hand Brewing Company",
-   "rating": "3.79",
+   "rating": "3.8",
    "image_url": "https://labels.untappd.com/5623003",
    "record_type": "beer",
    "source_label": "Killian's",
@@ -228,21 +228,21 @@
    "_first_seen": "2026-11-14"
   },
   {
-   "url": "https://untappd.com/b/lost-cabin-beer-co-hefeweizen/2246158",
-   "title": "Hefeweizen",
-   "slug": "hefeweizen",
-   "category": "Wheat Beer - Hefeweizen",
-   "abv": "5%",
-   "ibu": "20",
-   "brewery": "Lost Cabin Beer Co.",
-   "rating": "3.75",
-   "image_url": "https://labels.untappd.com/2246158",
+   "url": "https://untappd.com/b/spearfish-brewing-termes-beer/2493166",
+   "title": "Termes Beer",
+   "slug": "termes-beer",
+   "category": "Wheat Beer - American Pale Wheat",
+   "abv": "5.7%",
+   "ibu": "",
+   "brewery": "Spearfish Brewing",
+   "rating": "3.58",
+   "image_url": "https://labels.untappd.com/2493166",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "5ffd82aee9f6",
-   "_first_seen": "2026-11-30"
+   "id": "0fd0f2dd3221",
+   "_first_seen": "2026-12-07"
   },
   {
    "url": "https://untappd.com/b/fair-state-brewing-oatmeal-porter/7033518",
