@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-08T17:22:01-07:00",
- "count": 165,
+ "fetched_at": "2026-12-09T06:43:01-07:00",
+ "count": 169,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_33502d14-0c9a-5c36-bcce-e0841fda28b8.html",
@@ -2336,7 +2336,7 @@
    "title": "Heated debates continued this week at data center meetings",
    "slug": "rapid-city-journal-heated-debates-continued-this-week-at-data-center-meetings",
    "published": "2026-12-05",
-   "byline": "MADISON WILLIS<br>Journal staff",
+   "byline": "MADISON WILLIS<br>Journal staff SHALOM BAER GEE, Journal staff",
    "description": "Heated debates and sharp gibes took place in City Hall and in The Monument’s Club Level of the Ice Arena this week as Rapid City residents pressed city council members for answers on the city's ongoing data center regulation process.",
    "record_type": "news",
    "source_label": "Rapid City Journal",
@@ -2480,6 +2480,66 @@
    "id": "dea809e14126",
    "date": "2026-12-07",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_ed9d0004-2203-52b3-bb64-63cc9190e981.html",
+   "title": "Don Sandal",
+   "slug": "rapid-city-journal-don-sandal",
+   "published": "2026-12-08",
+   "byline": "",
+   "description": "February 23, 1938 - December 4, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "ab1a486df2f5",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/government-politics/article_e18970a6-fb68-4bf9-a327-48bf24e48051.html",
+   "title": "Rapid City Council approves interim data center regulations, residents pushed for moratorium at meeting",
+   "slug": "rapid-city-journal-rapid-city-council-approves-interim-data-center-regulations",
+   "published": "2026-12-08",
+   "byline": "MADISON WILLIS<br>Journal staff",
+   "description": "After nearly 90 minutes of impassioned public comment from two dozen residents demanding a six-month moratorium, the Rapid City Council opted for guardrails over a closed door Monday night—rejecting the moratorium in favor of interim limits on data center noise, water, and power.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "45c2cc56490f",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/government-politics/elections/article_5eaf8f18-88b2-4f6b-8584-d18a2ee709b0.html",
+   "title": "Pennington County Dems chair to hold press conference over Howard complaint",
+   "slug": "rapid-city-journal-pennington-county-dems-chair-to-hold-press-conference-over",
+   "published": "2026-12-08",
+   "byline": "TANYA MANUS<br>Journal staff",
+   "description": "Ranee Haglund, chair of the Pennington County Democrats, will hold a press conference on Wednesday, Dec. 9, to address continuing questions about a campaign finance complaint filed against Sen. Taffy Howard.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "2f31886dc32f",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/business/article_2a4cbbf3-c93a-492b-8a80-7fd2148814c4.html",
+   "title": "Owner of Aqua and Acre closes market as she and daughter battle health issues",
+   "slug": "rapid-city-journal-owner-of-aqua-and-acre-closes-market-as-she-and-daughter",
+   "published": "2026-12-08",
+   "byline": "TANYA MANUS<br>Journal staff",
+   "description": "Aqua and Acre Market has closed its doors as owner Kelsey Murray and her daughter are each battling multiple health issues.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "ec3060cd5bd0",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-09"
   }
  ]
 }

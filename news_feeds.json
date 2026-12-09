@@ -3,24 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-08T17:22:01-07:00",
- "count": 80,
+ "fetched_at": "2026-12-09T06:43:02-07:00",
+ "count": 81,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/08/medicaid-expansion-supporter-hopes-lawmakers-move-on-after-latest-ballot-fight/",
-   "title": "Medicaid expansion supporter hopes lawmakers ‘move on’ after latest ballot fight",
-   "slug": "south-dakota-searchlight-medicaid-expansion-supporter-hopes-lawmakers-move-on",
-   "published": "2026-11-08",
-   "byline": "Meghan O'Brien",
-   "description": "After South Dakota voters rejected a ballot question Tuesday that could have triggered a repeal of the state’s Medicaid expansion mandate, some people who worked to defeat the measure said lawmakers should listen to voters and stop tinkering with the program. Some lawmakers, meanwhile, remain concerned about the program&#8217;s effects on the state budget. The [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "4da9e5d2a5c2",
-   "date": "2026-11-08",
-   "_first_seen": "2026-11-08"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/09/south-dakota-house-republicans-select-entirely-new-leadership-after-contentious-election-season/",
    "title": "South Dakota House Republicans select entirely new leadership after contentious election season",
@@ -592,21 +577,6 @@
    "_first_seen": "2026-11-22"
   },
   {
-   "url": "https://www.sdnewswatch.org/south-dakota-seatbelt-use-fatalities/",
-   "title": "9 deaths in a single week raise concerns about seat belt use",
-   "slug": "sd-newswatch-9-deaths-in-a-single-week-raise-concerns-about-seat-belt-use",
-   "published": "2026-11-23",
-   "byline": "Bart Pfankuch",
-   "description": "Those killed ranged in age from 12 to 88, revealing an even greater challenge for law enforcement officials and safety advocates who are trying to instill a lifelong habit of consistent seat belt use.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "524f573a3b8d",
-   "date": "2026-11-23",
-   "_first_seen": "2026-11-23"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/23/states-high-court-combines-administration-of-two-judicial-circuits-but-holds-off-on-full-merger/",
    "title": "State’s high court combines administration of two judicial circuits but holds off on full merger",
    "slug": "south-dakota-searchlight-states-high-court-combines-administration-of-two-but-on",
@@ -618,6 +588,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "60ef97fb6770",
+   "date": "2026-11-23",
+   "_first_seen": "2026-11-23"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-seatbelt-use-fatalities/",
+   "title": "9 deaths in a single week raise concerns about seat belt use",
+   "slug": "sd-newswatch-9-deaths-in-a-single-week-raise-concerns-about-seat-belt-use",
+   "published": "2026-11-23",
+   "byline": "Bart Pfankuch",
+   "description": "Those killed ranged in age from 12 to 88, revealing an even greater challenge for law enforcement officials and safety advocates who are trying to instill a lifelong habit of consistent seat belt use.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "524f573a3b8d",
    "date": "2026-11-23",
    "_first_seen": "2026-11-23"
   },
@@ -1205,6 +1190,36 @@
    "id": "f6af7e5e97dd",
    "date": "2026-12-08",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-vioence-1-in-4-conviction/",
+   "title": "About 1 in 4 SD cases ends with a domestic violence conviction",
+   "slug": "sd-newswatch-about-1-in-4-sd-cases-ends-with-a-domestic-violence-conviction",
+   "published": "2026-12-09",
+   "byline": "Megan Luther",
+   "description": "Why cases are routinely dismissed, victims often decline to participate and the 'CSI effect.'",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "cb1695f1e38a",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/08/governors-7-8-billion-budget-plan-includes-3-increase-for-schools-healthcare-state-employees/",
+   "title": "Governor’s $7.8 billion budget plan includes 3% increase for schools, healthcare, state employees",
+   "slug": "south-dakota-searchlight-governors-7-8-billion-budget-plan-includes-3-increase",
+   "published": "2026-12-09",
+   "byline": "Joshua Haiar",
+   "description": "PIERRE — South Dakota Republican Gov. Larry Rhoden proposed a 3% increase in funding for public schools, state employee pay and healthcare providers as part of his annual budget recommendations Tuesday at the state Capitol. “My budget focuses on the core priorities of state government,” Rhoden said. His proposed $7.8 billion balanced budget for the [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "44296e54d411",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
   }
  ]
 }

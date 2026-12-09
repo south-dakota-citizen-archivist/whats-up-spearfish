@@ -3,20 +3,25 @@
  "name": "Fire danger & wildfires",
  "kind": "fire",
  "url": "https://www.weather.gov/unr/",
- "fetched_at": "2026-12-08T17:22:01-07:00",
+ "fetched_at": "2026-12-09T06:43:02-07:00",
  "data": {
   "errors": [],
   "incidents": [],
   "danger": {
-   "issued": "1232 AM MST Tue Dec 8 2026",
+   "issued": "1211 AM MST Wed Dec 9 2026",
    "zones": [
     {
-     "name": "Harding, Northern Perkins, Butte, Northern Meade Co Plains, Ziebach, Northern Foothills, Custer Co Plains, Northern Oglala Lakota, Hermosa Foothills, Southern Perkins",
+     "name": "Harding, Butte, Northern Meade Co Plains, Rapid City, Custer Co Plains, Pennington Co Plains, Western Fall River, Northern Oglala Lakota, Sturgis/Piedmont Foothills, Southern Meade Co Plains, Hermosa Foothills",
+     "level": "Very High",
+     "description": "The grassland fire danger index will reach the very high category this afternoon. Very poor weather conditions and very low moisture content of grasses, and other dry organic material on the ground, indicate that dangerous burning conditions exist. Fires will spread rapidly and show erratic behavior. Outdoor burning is not recommended."
+    },
+    {
+     "name": "Northern Perkins, Ziebach, Northern Foothills, Southern Foothills, Haakon, Northern Jackson, Bennett, Mellette, Todd, Eastern Fall River, Southern Oglala Lakota, Southern Jackson, Southern Perkins",
      "level": "High",
      "description": "The grassland fire danger index will reach the high category this afternoon. Unfavorable weather conditions and low moisture content of grasses, and other dry organic material on the ground, indicate that there is high potential for a fire to spread. Outdoor burning should be restricted to early morning or evening hours when wind speeds are usually lower and the relative humidity is higher."
     },
     {
-     "name": "Rapid City, Southern Foothills, Pennington Co Plains, Haakon, Western Fall River, Northern Jackson, Bennett, Mellette, Todd, Tripp, Sturgis/Piedmont Foothills, Southern Meade Co Plains, Eastern Fall River, Southern Oglala Lakota, Southern Jackson",
+     "name": "Tripp",
      "level": "Moderate",
      "description": "The grassland fire danger index will reach the moderate category this afternoon. Marginal weather conditions or a lowering moisture content of grasses, and other dry organic material on the ground, indicate that there is some potential for a fire to spread. Any outdoor burning should be closely monitored."
     }
