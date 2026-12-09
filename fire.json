@@ -3,12 +3,10 @@
  "name": "Fire danger & wildfires",
  "kind": "fire",
  "url": "https://www.weather.gov/unr/",
- "fetched_at": "2026-12-08T05:24:17-07:00",
+ "fetched_at": "2026-12-08T17:22:01-07:00",
  "data": {
-  "errors": [
-   "incidents: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/.cache/sdfetch/hosts.json.partial' -> '/home/runner/.cache/sdfetch/hosts.json'"
-  ],
-  "incidents": null,
+  "errors": [],
+  "incidents": [],
   "danger": {
    "issued": "1232 AM MST Tue Dec 8 2026",
    "zones": [

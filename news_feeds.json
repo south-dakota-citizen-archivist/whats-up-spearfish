@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-08T05:24:17-07:00",
- "count": 78,
+ "fetched_at": "2026-12-08T17:22:01-07:00",
+ "count": 80,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/08/medicaid-expansion-supporter-hopes-lawmakers-move-on-after-latest-ballot-fight/",
@@ -517,21 +517,6 @@
    "_first_seen": "2026-11-19"
   },
   {
-   "url": "https://www.sdnewswatch.org/mitchell-baseball-player-appeal-defamation-supreme-court/",
-   "title": "Mitchell baseball player appeals defamation case to Supreme Court",
-   "slug": "sd-newswatch-mitchell-baseball-player-appeals-defamation-case-to-supreme-court",
-   "published": "2026-11-20",
-   "byline": "Molly Wetsch",
-   "description": "It is one of three civil lawsuits filed by Peyton Mandel, a former Mitchell baseball player involved in a 2023 hazing incident at a Rapid City hotel.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "d4a77f9994fb",
-   "date": "2026-11-20",
-   "_first_seen": "2026-11-20"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/20/midwest-is-less-red-than-maybe-we-assumed-politico-columnist-tells-south-dakotans/",
    "title": "Midwest is ‘less red than maybe we assumed,’ Politico columnist tells South Dakotans",
    "slug": "south-dakota-searchlight-midwest-is-less-red-than-maybe-we-assumed-politico",
@@ -558,6 +543,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "f78b006e2562",
+   "date": "2026-11-20",
+   "_first_seen": "2026-11-20"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/mitchell-baseball-player-appeal-defamation-supreme-court/",
+   "title": "Mitchell baseball player appeals defamation case to Supreme Court",
+   "slug": "sd-newswatch-mitchell-baseball-player-appeals-defamation-case-to-supreme-court",
+   "published": "2026-11-20",
+   "byline": "Molly Wetsch",
+   "description": "It is one of three civil lawsuits filed by Peyton Mandel, a former Mitchell baseball player involved in a 2023 hazing incident at a Rapid City hotel.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "d4a77f9994fb",
    "date": "2026-11-20",
    "_first_seen": "2026-11-20"
   },
@@ -1160,6 +1160,36 @@
    "id": "09f6cba478f3",
    "date": "2026-12-07",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-governors-budget-address-rhoden/",
+   "title": "Governor gives optimistic budget address",
+   "slug": "sd-newswatch-governor-gives-optimistic-budget-address",
+   "published": "2026-12-08",
+   "byline": "Molly Wetsch",
+   "description": "After \"tougher budget situation\" in past years, 2028 spending plan includes 3% increase for the \"big three\" and higher education boost as revenues increase.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "0925fa6f9ea0",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/08/governor-seeks-millions-to-update-sd-drivers-license-system-and-guard-against-cyberattacks/",
+   "title": "Governor seeks millions to update SD driver’s license system and guard against cyberattacks",
+   "slug": "south-dakota-searchlight-governor-seeks-millions-to-update-sd-drivers-license",
+   "published": "2026-12-08",
+   "byline": "Makenzie Huber",
+   "description": "PIERRE — Investments in cybersecurity and technology systems are necessary to protect South Dakotans and the state, Republican Gov. Larry Rhoden said Tuesday while proposing more than $40 million of state spending on the effort during the next fiscal year. Rhoden told lawmakers during his fiscal year 2028 budget address at the Capitol that he [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "a3a02e5fe31c",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://southdakotasearchlight.com/2026/12/07/meta-settlement-should-go-for-kids-mental-and-physical-health-south-dakota-attorney-general-says/",
