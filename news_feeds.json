@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-09T06:43:02-07:00",
- "count": 81,
+ "fetched_at": "2026-12-09T21:40:15-07:00",
+ "count": 83,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/09/south-dakota-house-republicans-select-entirely-new-leadership-after-contentious-election-season/",
@@ -1203,6 +1203,36 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "cb1695f1e38a",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/09/social-media-settlement-spending-ideas-will-initially-be-heard-in-closed-lawmaker-meetings/",
+   "title": "Social media settlement spending ideas will initially be heard in closed lawmaker meetings",
+   "slug": "south-dakota-searchlight-social-media-settlement-spending-ideas-will-initially",
+   "published": "2026-12-09",
+   "byline": "John Hult",
+   "description": "The South Dakota Legislature’s budget-setting committee plans to use a closed-door work group to discuss uses for the first pool of funds delivered to the state as part of a settlement with the social media company Meta. The work group would meet early in the 2027 legislative session, which begins Jan. 12, to solicit ideas [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "3a901bfb55af",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/09/adjustment-for-south-dakota-state-retirees-set-below-inflation-for-sixth-straight-year/",
+   "title": "Adjustment for South Dakota state retirees set below inflation for sixth straight year",
+   "slug": "south-dakota-searchlight-adjustment-for-south-dakota-state-retirees-set-below",
+   "published": "2026-12-09",
+   "byline": "Makenzie Huber",
+   "description": "The South Dakota Retirement System board set the 2027 cost-of-living adjustment at 1.99% during its virtual and in-person meeting in Pierre on Wednesday. The adjustment falls short of inflation, which was 3.62%. The cost-of-living adjustment is the yearly percentage increase to retirees’ monthly benefits, which takes effect each July. This year’s adjustment was 1.56%. This [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "077c666080e9",
    "date": "2026-12-09",
    "_first_seen": "2026-12-09"
   },
