@@ -3,9 +3,91 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-08T16:47:23-07:00",
+ "fetched_at": "2026-12-10T13:20:21-07:00",
  "count": 68,
  "records": [
+  {
+   "report_no": "2026.181",
+   "year": 2026,
+   "title": "Ben French Powerstation Propylene Glycol Spill",
+   "status": "Open",
+   "category": "Other",
+   "material": "Propylene glycol",
+   "spill_source": "Line",
+   "street": "393 Deadwood Ave",
+   "city": "Rapid City",
+   "county": "Pennington",
+   "responsible_party": "Black Hills Energy",
+   "lat": 44.0874,
+   "lon": -103.26098,
+   "pdfs": [
+    {
+     "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+     "size": 3696181
+    }
+   ],
+   "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+   "_readings": {
+    "2026.181.pdf": {
+     "forms": [
+      {
+       "form": "spill report",
+       "spill_date": "11/11/26",
+       "reported_by": "Krisit Chamley",
+       "location": "393 Deadwood Ave",
+       "source_description": "Line",
+       "cause_description": "Line rupture",
+       "response_action": "Pooled material placed in storage tank, contaminated soil excavated and stored in drums ACTIONS Date of Tank Removal",
+       "comments": "Release remained in soil/gravel containment",
+       "county": "Pennington",
+       "page": 1,
+       "method": "ocr"
+      },
+      {
+       "form": "spill report",
+       "page": 2,
+       "method": "ocr"
+      },
+      {
+       "form": "follow-up",
+       "page": 3,
+       "method": "text"
+      },
+      {
+       "form": "follow-up",
+       "page": 4,
+       "method": "text"
+      }
+     ],
+     "version": 4
+    }
+   },
+   "spill_date": "2026-11-11",
+   "report": {
+    "spill_date": "11/11/26",
+    "source_description": "Line",
+    "cause_description": "Line rupture",
+    "location": "393 Deadwood Ave",
+    "county": "Pennington",
+    "reported_by": "Krisit Chamley",
+    "response_action": "Pooled material placed in storage tank, contaminated soil excavated and stored in drums ACTIONS Date of Tank Removal",
+    "comments": "Release remained in soil/gravel containment",
+    "read_from": "ocr",
+    "pdf": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+    "page": 1
+   },
+   "follow_up": {
+    "read_from": "text",
+    "pdf": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+    "page": 3
+   },
+   "kind": "spill",
+   "record_type": "spill",
+   "source": "danr_spills",
+   "source_label": "SD DANR spill reports",
+   "id": "0b5691315a99",
+   "_first_seen": "2026-11-12"
+  },
   {
    "report_no": "2026.162",
    "year": 2026,
@@ -4307,7 +4389,7 @@
    "report_no": "2025.171",
    "year": 2025,
    "title": "UST Removal Johnson Siding General Store",
-   "status": "Open",
+   "status": "No further action",
    "category": "Petroleum",
    "material": "Petroleum",
    "spill_source": "Underground tank",
@@ -4320,7 +4402,7 @@
    "pdfs": [
     {
      "url": "https://danr.sd.gov/spillimages/2025/2025.171.pdf",
-     "size": 7692974
+     "size": 7969429
     },
     {
      "url": "https://danr.sd.gov/spillimages/2025/2025.171_2026Apr_Tier 2 Report.pdf",
@@ -9081,64 +9163,6 @@
    "source_label": "SD DANR spill reports",
    "id": "ee97688c5b6d",
    "_first_seen": "2026-11-02"
-  },
-  {
-   "report_no": "2026.181",
-   "year": 2026,
-   "title": "Ben French Powerstation Propylene Glycol Spill",
-   "status": "Open",
-   "category": "Other",
-   "material": "Propylene glycol",
-   "spill_source": "Line",
-   "street": "393 Deadwood Ave",
-   "city": "Rapid City",
-   "county": "Pennington",
-   "responsible_party": "Black Hills Energy",
-   "lat": 44.0874,
-   "lon": -103.26098,
-   "pdfs": [
-    {
-     "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
-     "size": 136540
-    }
-   ],
-   "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
-   "_readings": {
-    "2026.181.pdf": {
-     "forms": [
-      {
-       "form": "spill report",
-       "page": 1,
-       "method": "ocr"
-      },
-      {
-       "form": "spill report",
-       "spill_date": "11/11/26",
-       "reported_by": "Krisit Chamley",
-       "location": "393 Deadwood Ave",
-       "source_description": "Line",
-       "cause_description": "Line rupture",
-       "response_action": "Pooled material placed in storage tank, contaminated soil excavated and stored in drums ACTIONS Date of Tank Removal",
-       "comments": "Release remained in soil/gravel containment",
-       "county": "Pennington",
-       "page": 2,
-       "method": "ocr"
-      }
-     ],
-     "version": 4
-    }
-   },
-   "report": {
-    "read_from": "ocr",
-    "pdf": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
-    "page": 1
-   },
-   "kind": "spill",
-   "record_type": "spill",
-   "source": "danr_spills",
-   "source_label": "SD DANR spill reports",
-   "id": "0b5691315a99",
-   "_first_seen": "2026-11-12"
   },
   {
    "report_no": "2026.163",

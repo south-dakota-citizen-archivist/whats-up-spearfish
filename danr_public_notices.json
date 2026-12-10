@@ -3,9 +3,41 @@
  "name": "SD DANR public notices (West River)",
  "kind": "notice",
  "url": "https://danr.sd.gov/public/default.aspx",
- "fetched_at": "2026-12-08T16:46:56-07:00",
- "count": 5,
+ "fetched_at": "2026-12-10T13:19:29-07:00",
+ "count": 6,
  "records": [
+  {
+   "notice_type": "Air Quality Permit",
+   "deadline": "",
+   "comment_url": "",
+   "name": "Pete Lien & Sons, Inc.",
+   "description": "Pete Lien and Sons, Inc. operates a quarry and lime plant in Rapid City, South Dakota. DANR recommends issuance of an air quality construction permit.",
+   "location": "Rapid City",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/Environment/AirQuality/PN/PL22pn.pdf"
+    },
+    {
+     "label": "Draft Permit",
+     "url": "https://danr.sd.gov/Environment/AirQuality/PN/PL22dp.pdf"
+    },
+    {
+     "label": "Application Review",
+     "url": "https://danr.sd.gov/Environment/AirQuality/PN/PLx9sb.pdf"
+    }
+   ],
+   "title": "Pete Lien & Sons, Inc.",
+   "url": "https://danr.sd.gov/Environment/AirQuality/PN/PL22pn.pdf",
+   "deadline_iso": "",
+   "notice_key": "Air Quality Permit||Pete Lien & Sons, Inc.|Rapid City",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "242a05d6b9a6",
+   "_first_seen": "2026-12-10"
+  },
   {
    "notice_type": "Waste Management — Solid Waste",
    "deadline": "12/14/2026",

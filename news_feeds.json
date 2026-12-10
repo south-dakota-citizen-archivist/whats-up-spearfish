@@ -3,54 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-09T21:40:15-07:00",
- "count": 83,
+ "fetched_at": "2026-12-10T13:19:12-07:00",
+ "count": 82,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/09/south-dakota-house-republicans-select-entirely-new-leadership-after-contentious-election-season/",
-   "title": "South Dakota House Republicans select entirely new leadership after contentious election season",
-   "slug": "south-dakota-searchlight-south-dakota-house-republicans-select-entirely-new",
-   "published": "2026-11-09",
-   "byline": "Joshua Haiar",
-   "description": "South Dakota House Republicans selected an entirely new leadership team Monday, completing a shakeup arising from a contentious campaign season. Mike Stevens, of Yankton, is the nominee for speaker of the House, and Amber Arlint, of Sioux Falls, is the nominee for speaker pro tempore. Taylor Rehfeldt, of Sioux Falls, will be majority leader and [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "83a3b39d9a4f",
-   "date": "2026-11-09",
-   "_first_seen": "2026-11-09"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/09/opponents-of-south-dakota-court-consolidation-say-move-would-harm-rural-access-to-justice/",
-   "title": "Opponents of South Dakota court consolidation say move would harm rural access to justice",
-   "slug": "south-dakota-searchlight-opponents-of-south-dakota-court-consolidation-say-move",
-   "published": "2026-11-09",
-   "byline": "Joshua Haiar",
-   "description": "The South Dakota Supreme Court heard concerns Monday at the Capitol in Pierre from people who said the proposed merger of two western judicial circuits could leave rural communities behind.  The proposal would combine the state&#8217;s 4th and 7th Judicial Circuits into a single 12-county 4th Circuit headquartered in Rapid City, reducing the number of [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "6db3113e9c75",
-   "date": "2026-11-09",
-   "_first_seen": "2026-11-09"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/south-dakota-board-of-regents-reduced-credit-degrees/",
-   "title": "Board of Regents to consider reduced-credit degrees",
-   "slug": "sd-newswatch-board-of-regents-to-consider-reduced-credit-degrees",
-   "published": "2026-11-09",
-   "byline": "Emily DeCock",
-   "description": "90-credit bachelor of applied science degrees mark a change in attitudes toward higher education nationwide.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "404f4e348459",
-   "date": "2026-11-09",
-   "_first_seen": "2026-11-09"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/10/lawmakers-argue-about-legislative-memo-on-data-centers-that-one-calls-a-very-opinionated-piece/",
    "title": "Lawmakers argue about legislative data center memo that one calls ‘a very opinionated piece’",
@@ -607,21 +562,6 @@
    "_first_seen": "2026-11-23"
   },
   {
-   "url": "https://www.sdnewswatch.org/fact-brief-president-south-dakota-turkey-pardon/",
-   "title": "Fact brief: Has the president ever pardoned a turkey from SD?",
-   "slug": "sd-newswatch-fact-brief-has-the-president-ever-pardoned-a-turkey-from-sd",
-   "published": "2026-11-24",
-   "byline": "Emily DeCock",
-   "description": "The presidential turkey pardon is a long-standing U.S. tradition.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "a9e325658404",
-   "date": "2026-11-24",
-   "_first_seen": "2026-11-24"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/11/24/south-dakotas-investments-hit-milestone-of-underperformance-but-managers-see-silver-lining/",
    "title": "South Dakota’s investments hit milestone of underperformance, but managers see silver lining",
    "slug": "south-dakota-searchlight-south-dakotas-investments-hit-milestone-of-but-managers",
@@ -667,6 +607,21 @@
    "_first_seen": "2026-11-23"
   },
   {
+   "url": "https://www.sdnewswatch.org/fact-brief-president-south-dakota-turkey-pardon/",
+   "title": "Fact brief: Has the president ever pardoned a turkey from SD?",
+   "slug": "sd-newswatch-fact-brief-has-the-president-ever-pardoned-a-turkey-from-sd",
+   "published": "2026-11-24",
+   "byline": "Emily DeCock",
+   "description": "The presidential turkey pardon is a long-standing U.S. tradition.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "a9e325658404",
+   "date": "2026-11-24",
+   "_first_seen": "2026-11-24"
+  },
+  {
    "url": "https://www.sdnewswatch.org/non-regents-south-dakota-colleges-adapting/",
    "title": "Schools around the state adapting to changing needs",
    "slug": "sd-newswatch-schools-around-the-state-adapting-to-changing-needs",
@@ -678,21 +633,6 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "8d3cd5467d4f",
-   "date": "2026-11-25",
-   "_first_seen": "2026-11-25"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/guide-south-dakota-higher-education/",
-   "title": "Guide: South Dakota higher education",
-   "slug": "sd-newswatch-guide-south-dakota-higher-education",
-   "published": "2026-11-25",
-   "byline": "Emily DeCock",
-   "description": "A guide to South Dakota's colleges, resources to pay for college, governing bodies and locations.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "9bdd228be4ac",
    "date": "2026-11-25",
    "_first_seen": "2026-11-25"
   },
@@ -723,6 +663,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "52ca08899e70",
+   "date": "2026-11-25",
+   "_first_seen": "2026-11-25"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/guide-south-dakota-higher-education/",
+   "title": "Guide: South Dakota higher education",
+   "slug": "sd-newswatch-guide-south-dakota-higher-education",
+   "published": "2026-11-25",
+   "byline": "Emily DeCock",
+   "description": "A guide to South Dakota's colleges, resources to pay for college, governing bodies and locations.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "9bdd228be4ac",
    "date": "2026-11-25",
    "_first_seen": "2026-11-25"
   },
@@ -1250,6 +1205,36 @@
    "id": "44296e54d411",
    "date": "2026-12-09",
    "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-regents-reduced-credit-degrees/",
+   "title": "First reduced-credit degrees approved at SD's public universities",
+   "slug": "sd-newswatch-first-reduced-credit-degrees-approved-at-sd-s-public-universities",
+   "published": "2026-12-10",
+   "byline": "Emily DeCock",
+   "description": "Board of Regents also \"full speed ahead\" on search for USD and SDSU presidents.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "3c59fb28f68d",
+   "date": "2026-12-10",
+   "_first_seen": "2026-12-10"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-south-dakota-homeschool-enrollment-pandemic/",
+   "title": "Fact brief: Did homeschool enrollment double since the pandemic?",
+   "slug": "sd-newswatch-fact-brief-did-homeschool-enrollment-double-since-the-pandemic",
+   "published": "2026-12-10",
+   "byline": "Emily DeCock",
+   "description": "Alternative instruction trends in the state contribute to decreasing public school enrollment.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "eb99dd9abde1",
+   "date": "2026-12-10",
+   "_first_seen": "2026-12-10"
   }
  ]
 }
