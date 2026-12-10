@@ -3,8 +3,8 @@
  "name": "Native plants of the Black Hills",
  "kind": "plant",
  "url": "https://www.inaturalist.org/places/black-hills-national-forest-us",
- "fetched_at": "2026-12-08T16:47:16-07:00",
- "count": 398,
+ "fetched_at": "2026-12-09T20:37:04-07:00",
+ "count": 400,
  "records": [
   {
    "taxon_id": 47192,
@@ -691,8 +691,8 @@
    "title": "Hookedspur violet",
    "scientific_name": "Viola adunca",
    "summary": "Viola adunca is a species of violet known by the common names hookedspur violet, early blue violet, sand violet, and western dog violet. It is native to meadows and forests of western North America, Canada, and the northern contiguous United States.",
-   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128291402/medium.jpg",
-   "photo_credit": "(c) Ryan Sawby, some rights reserved (CC BY-NC), uploaded by Ryan Sawby",
+   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764726686/medium.jpg",
+   "photo_credit": "(c) odenwaelder, some rights reserved (CC BY-NC), uploaded by odenwaelder",
    "url": "https://www.inaturalist.org/taxa/53328",
    "wikipedia_url": "https://en.wikipedia.org/wiki/Viola adunca",
    "sightings": 109,
@@ -1146,6 +1146,23 @@
    "_first_seen": "2026-11-02"
   },
   {
+   "taxon_id": 57356,
+   "title": "False indigo bush",
+   "scientific_name": "Amorpha fruticosa",
+   "summary": "Amorpha fruticosa is a species of flowering plant in the legume family (Fabaceae) known by several common names, including desert false indigo, false indigo-bush, and bastard indigobush. It is found wild in most of the contiguous United States, southeastern Canada, and northern Mexico, but it is probably naturalized in the northeastern and northwestern portion of its current range.",
+   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3976234/medium.jpg",
+   "photo_credit": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
+   "url": "https://www.inaturalist.org/taxa/57356",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Amorpha fruticosa",
+   "sightings": 5,
+   "kind": "plant",
+   "record_type": "plant",
+   "source": "native_plants_spotlight",
+   "source_label": "Native plants of the Black Hills",
+   "id": "e40b4e2187c4",
+   "_first_seen": "2026-12-09"
+  },
+  {
    "taxon_id": 57460,
    "title": "Prairie smoke",
    "scientific_name": "Geum triflorum",
@@ -1331,6 +1348,23 @@
    "source_label": "Native plants of the Black Hills",
    "id": "7dc56d9b36b8",
    "_first_seen": "2026-11-02"
+  },
+  {
+   "taxon_id": 58742,
+   "title": "Sand cherry",
+   "scientific_name": "Prunus pumila",
+   "summary": "Prunus pumila, commonly called sand cherry, is a North American species of cherry in the rose family. It is widespread in eastern and central Canada from New Brunswick west to Saskatchewan and the northern United States from Maine to Montana, south as far as Colorado, Kansas, Indiana, and Virginia, with a few isolated populations in Tennessee and Utah.",
+   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/514828780/medium.jpg",
+   "photo_credit": "(c) pmorbia, some rights reserved (CC BY-NC), uploaded by pmorbia",
+   "url": "https://www.inaturalist.org/taxa/58742",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Prunus pumila",
+   "sightings": 10,
+   "kind": "plant",
+   "record_type": "plant",
+   "source": "native_plants_spotlight",
+   "source_label": "Native plants of the Black Hills",
+   "id": "c346cb9e5b18",
+   "_first_seen": "2026-12-09"
   },
   {
    "taxon_id": 58755,

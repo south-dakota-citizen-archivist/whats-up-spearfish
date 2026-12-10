@@ -3,8 +3,8 @@
  "name": "Western Hills Humane Society",
  "kind": "adoptable",
  "url": "https://www.westernhillshumanesociety.com/",
- "fetched_at": "2026-12-08T16:47:34-07:00",
- "count": 55,
+ "fetched_at": "2026-12-09T20:37:33-07:00",
+ "count": 56,
  "records": [
   {
    "url": "https://www.westernhillshumanesociety.com/cats",
@@ -830,6 +830,21 @@
    "source": "whhs_adoptable",
    "id": "06b2fdf48eb1",
    "_first_seen": "2026-11-27"
+  },
+  {
+   "url": "https://www.westernhillshumanesociety.com/dogs",
+   "title": "Zoey",
+   "slug": "dog-zoey",
+   "species": "dog",
+   "description": "Female | Boxer Mix | Born 6/2020\nUnsure of cats\nZoey came to us Dec 2026 after needing to move in with a different family member and being a bit too big for an apartment with another dog. She is said to get along with other dogs and children. We do know she was bigger than the other dog she was living with the last year and would bully a little bit and eat the other dogs food… she was not aggressive though! She’s a bit shy and skittish for the first couple days in a new environment, but she warms up and is quite sweet. She enjoys resting her head on her humans. Zoey weighs just under 94 lbs.",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/8decec48-c94c-4abe-b456-690d37ea090a/Zoey.jpg?format=500w",
+   "image_alt": "Zoey",
+   "record_type": "adoptable",
+   "source_label": "Western Hills Humane Society",
+   "kind": "adoptable",
+   "source": "whhs_adoptable",
+   "id": "9c1abee4279d",
+   "_first_seen": "2026-12-09"
   }
  ]
 }

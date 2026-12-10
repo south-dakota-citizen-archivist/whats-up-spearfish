@@ -3,7 +3,7 @@
  "name": "Lawrence County Agenda Center",
  "kind": "document",
  "url": "https://www.lawrence.sd.us/AgendaCenter",
- "fetched_at": "2026-12-08T16:46:44-07:00",
+ "fetched_at": "2026-12-09T20:36:32-07:00",
  "count": 8,
  "records": [
   {
@@ -77,20 +77,6 @@
    "_first_seen": "2026-11-05"
   },
   {
-   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1366",
-   "title": "Lawrence County Planning & Zoning Regular Meeting Info - December3, 2026",
-   "meeting_date": "",
-   "published": "2026-12-04T11:29:49-07:00",
-   "updated_note": "",
-   "record_type": "document",
-   "source_label": "Lawrence County",
-   "kind": "document",
-   "source": "lawrence_county",
-   "id": "ce39a6df37a4",
-   "date": "2026-12-04",
-   "_first_seen": "2026-11-24"
-  },
-  {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1370",
    "title": "Butte/Lawrence County Fair Board Notice of Quorum for Christmas Party",
    "meeting_date": "",
@@ -120,6 +106,20 @@
    "id": "40911f7a12b7",
    "date": "2026-12-08",
    "_first_seen": "2026-12-03"
+  },
+  {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1366",
+   "title": "Lawrence County Planning & Zoning Regular Meeting Info - December3, 2026",
+   "meeting_date": "",
+   "published": "2026-12-09T08:42:07-07:00",
+   "updated_note": "minutes",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "ce39a6df37a4",
+   "date": "2026-12-09",
+   "_first_seen": "2026-11-24"
   }
  ]
 }

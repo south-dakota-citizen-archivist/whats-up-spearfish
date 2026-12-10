@@ -3,8 +3,8 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-08T16:47:24-07:00",
- "count": 80,
+ "fetched_at": "2026-12-09T20:37:04-07:00",
+ "count": 82,
  "records": [
   {
    "url": "https://www.sdpb.org/politics/2026-11-09/legislative-leadership-announced-shows-changing-tides-a-few-firsts",
@@ -1223,22 +1223,6 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://www.sdpb.org/politics/2026-12-08/governors-fy28-budget-seeks-infrastructure-improvements-3-big-three-increase-funds-for-higher-ed-projects",
-   "title": "Governor's FY28 budget seeks infrastructure improvements, 3% Big Three increase",
-   "slug": "sdpb-governor-s-fy28-budget-seeks-infrastructure-improvements-3-big-three",
-   "published": "2026-12-08",
-   "byline": "By Jackson Dircks, C.J. Keene",
-   "description": "Gov.  Larry Rhoden’s budget address emphasizes stabilizing the state by improving infrastructure, education and increases to the Big Three.",
-   "image_url": "https://static.npr.production.npr.brightspot.cloud/7c/96/fa13b2b2445baf13fc97b142eee1/screenshot-2026-12-08-142800-1.png",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "35476c9bd9a8",
-   "date": "2026-12-08",
-   "_first_seen": "2026-12-08"
-  },
-  {
    "url": "https://www.sdpb.org/politics/2026-12-08/gov-larry-rhodens-fy28-south-dakota-budget-address",
    "title": "Gov. Larry Rhoden's FY28 South Dakota Budget Address",
    "slug": "sdpb-gov-larry-rhoden-s-fy28-south-dakota-budget-address",
@@ -1251,6 +1235,22 @@
    "kind": "news",
    "source": "sdpb_news",
    "id": "845b8eb8be31",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://www.sdpb.org/politics/2026-12-08/governors-fy28-budget-seeks-infrastructure-improvements-3-big-three-increase-funds-for-higher-ed-projects",
+   "title": "Governor's FY28 budget seeks infrastructure improvements, 3% Big Three increase",
+   "slug": "sdpb-governor-s-fy28-budget-seeks-infrastructure-improvements-3-big-three",
+   "published": "2026-12-08",
+   "byline": "By Jackson Dircks, C.J. Keene",
+   "description": "Gov.  Larry Rhoden’s budget address emphasizes stabilizing the state by improving infrastructure, education and increases to the Big Three.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/7c/96/fa13b2b2445baf13fc97b142eee1/screenshot-2026-12-08-142800-1.png",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "35476c9bd9a8",
    "date": "2026-12-08",
    "_first_seen": "2026-12-08"
   },
@@ -1285,6 +1285,38 @@
    "id": "f0f96fd396cf",
    "date": "2026-12-08",
    "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://www.sdpb.org/crime-courts/2026-12-09/codington-county-commissioner-charged-with-solicitation-of-a-minor",
+   "title": "Codington County commissioner charged with solicitation of a minor",
+   "slug": "sdpb-codington-county-commissioner-charged-with-solicitation-of-a-minor",
+   "published": "2026-12-09",
+   "byline": "By SDPB Staff",
+   "description": "Randall Schweer, 65, is charged with three counts of solicitation of a minor, according to Attorney General Marty Jackley",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/15/fe/86c4c608443998565a227d27499c/handcuffs-arrest-crime-generic.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "89944c08c812",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://www.sdpb.org/politics/2026-12-09/pennington-county-dems-say-howard-probe-could-lead-to-campaign-finance-reform-bill",
+   "title": "Pennington County Dems say Howard probe could lead to campaign finance reform bill",
+   "slug": "sdpb-pennington-county-dems-say-howard-probe-could-lead-to-campaign-finance-bill",
+   "published": "2026-12-09",
+   "byline": "By C.J. Keene",
+   "description": "Pennington County Democrats say the probe into Rapid City Republican Senator Taffy Howard will continue despite a state investigation finding no wrongdoing.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/9e/31/9e13209a4deba35caca4dc8bd8ac/image-2026-12-09t115322-911.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "91227ebafbe6",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
   }
  ]
 }

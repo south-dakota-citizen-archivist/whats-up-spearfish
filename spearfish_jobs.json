@@ -3,8 +3,8 @@
  "name": "City of Spearfish Jobs",
  "kind": "job",
  "url": "https://www.spearfish.gov/161/Career-Opportunities",
- "fetched_at": "2026-12-08T16:47:26-07:00",
- "count": 4,
+ "fetched_at": "2026-12-09T20:37:12-07:00",
+ "count": 3,
  "records": [
   {
    "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#330",
@@ -59,24 +59,6 @@
    "id": "f06e5f661ca5",
    "date": "2026-11-18",
    "_first_seen": "2026-11-19"
-  },
-  {
-   "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#381",
-   "title": "Police Department Customer Service Assistant",
-   "slug": "police-department-customer-service-assistant",
-   "department": "Police",
-   "position_type": "FT Employee",
-   "salary": "",
-   "published": "2026-12-01",
-   "closing": "2026-12-08",
-   "description": "Police • FT Employee",
-   "record_type": "job",
-   "source_label": "City of Spearfish",
-   "kind": "job",
-   "source": "spearfish_jobs",
-   "id": "2a5d9bde570e",
-   "date": "2026-12-01",
-   "_first_seen": "2026-12-02"
   }
  ]
 }

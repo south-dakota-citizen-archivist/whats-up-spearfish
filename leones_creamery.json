@@ -3,7 +3,7 @@
  "name": "Leone's Creamery",
  "kind": "flavor",
  "url": "https://leonescreamery.com/flavors",
- "fetched_at": "2026-12-08T16:46:51-07:00",
+ "fetched_at": "2026-12-09T20:36:39-07:00",
  "count": 8,
  "records": [
   {
@@ -25,22 +25,24 @@
    "_first_seen": "2026-12-05"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/dark-chocolate",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/D2BA2E8C-D8A7-49CF-9722-2027EAAD34CF-167-1539449153.jpg",
-   "title": "Dark Chocolate",
-   "slug": "dark-chocolate",
+   "url": "https://leonescreamery.com/flavor-detail/chocolate-peanut-butter-cup",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/268ACE90-B380-48D1-82BD-68FB6FE39350-195-1577658609.jpg",
+   "title": "Chocolate Peanut Butter Cup",
+   "slug": "chocolate-peanut-butter-cup",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
-   "gluten_free": true,
+   "gluten_free": false,
    "contains": [
+    "Dairy",
     "Eggs",
-    "Dairy"
+    "Peanut",
+    "*may* contain gluten"
    ],
-   "description": "Rich, velvety, dark chocolate ice cream. The perfect middle-ground between our Milk Chocolate and Double Dark Chocolate ice creams.",
+   "description": "Creamy chocolate ice cream studded with chopped peanut butter cups.",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "75d2819bdd33",
-   "_first_seen": "2026-11-19"
+   "id": "6d919ed2d28b",
+   "_first_seen": "2026-12-09"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/cranberry-orange",
@@ -80,26 +82,6 @@
    "_first_seen": "2026-11-30"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/cookie-butter-crunch",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/IMG_2322-461-1767214257.jpg",
-   "title": "Cookie Butter Swirl",
-   "slug": "cookie-butter-swirl",
-   "record_type": "flavor",
-   "source_label": "Leone's Creamery",
-   "gluten_free": false,
-   "contains": [
-    "Eggs",
-    "Dairy",
-    "Wheat",
-    "Soy"
-   ],
-   "description": "With a thick ribbon of cookie butter and bites of biscoff cookies, this flavor is SO addictive and delicious.",
-   "kind": "flavor",
-   "source": "leones_creamery",
-   "id": "20702afa4f77",
-   "_first_seen": "2026-11-30"
-  },
-  {
    "url": "https://leonescreamery.com/flavor-detail/ginger-beet-with-chocolate-speckle",
    "image_url": "https://leonescreamery.com/images/uploads/cropped/641CC351-F7CD-40A6-82C9-96B39C8DB554-235-1533841375.jpg",
    "title": "Ginger Beet with Chocolate Speckle",
@@ -116,6 +98,28 @@
    "source": "leones_creamery",
    "id": "a7ce12edf051",
    "_first_seen": "2026-11-13"
+  },
+  {
+   "url": "https://leonescreamery.com/flavor-detail/nutcracker",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/C615995E-3CCF-41EF-AF20-DEB87BA87030-225-1532465045.jpg",
+   "title": "Nutcracker",
+   "slug": "nutcracker",
+   "record_type": "flavor",
+   "source_label": "Leone's Creamery",
+   "gluten_free": true,
+   "contains": [
+    "Eggs",
+    "Dairy",
+    "Walnut",
+    "Almond",
+    "Pistachio",
+    "Pecan"
+   ],
+   "description": "This holiday favorite is only available around Christmas (or Christmas in July!). Sweet almond ice cream riddled with candied walnuts, pistachios, almonds, and pecans.",
+   "kind": "flavor",
+   "source": "leones_creamery",
+   "id": "a34300563ac4",
+   "_first_seen": "2026-12-09"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/sweet-potato-w-marshmallow-swirl",

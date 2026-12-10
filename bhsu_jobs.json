@@ -3,8 +3,8 @@
  "name": "BHSU",
  "kind": "job",
  "url": "https://yourfuture.sdbor.edu/",
- "fetched_at": "2026-12-08T16:46:37-07:00",
- "count": 3,
+ "fetched_at": "2026-12-09T20:36:31-07:00",
+ "count": 5,
  "records": [
   {
    "url": "https://yourfuture.sdbor.edu/postings/49951",
@@ -50,6 +50,36 @@
    "id": "dfa4de74a90d",
    "date": "2026-11-25",
    "_first_seen": "2026-11-25"
+  },
+  {
+   "url": "https://yourfuture.sdbor.edu/postings/50815",
+   "title": "Adjunct Instructor - Physics",
+   "slug": "adjunct-instructor-physics",
+   "department": "BHSU-School of Natural Sciences",
+   "description": "Black Hills State University invites applicants for an adjunct instructor in Physics for the Spearfish main campus to teach Introduction to Physics I and II, beginning Fall 2027. Successful candidates must possess at least an MS in Physics or related discipline, and teaching experience in higher education is preferred. COMMENT: Sponsorship is not allowed for this position. Applications may be made online at https://yourfuture.sdbor.edu . Interested individuals should complete an online application and also attach a cover letter, c.v., copies of transcripts from graduate institutions, and the names and contact information of three references. For application assistance, contact Human Resources at 605.642.6549. Inquiries specific to the position and c.v.’s may be sent to Dan.Asunskis@bhsu.edu . Arrangements for accommodations required by disabilities can be made by contacting Cassie Maser at 605-642-6545 or Cassie.Maser@bhsu.edu . Employment is dependent upon a satisfactory background check.",
+   "published": "2026-12-09T13:45:34-07:00",
+   "record_type": "job",
+   "source_label": "BHSU",
+   "kind": "job",
+   "source": "bhsu_jobs",
+   "id": "b2133fe06562",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://yourfuture.sdbor.edu/postings/50816",
+   "title": "Adjunct Instructor - Biology",
+   "slug": "adjunct-instructor-biology",
+   "department": "BHSU-School of Natural Sciences",
+   "description": "Black Hills State University invites applicants for an adjunct instructor in Biology for the BHSU-Rapid City Campus to teach Basic Anatomy Lab. Successful candidates must possess at least an MS in Biology or related discipline, and teaching experience in higher education is preferred. COMMENT: Sponsorship is not allowed for the position. Applications may be made online at https://yourfuture.sdbor.edu . Interested individuals should complete an online application and also attach a cover letter, c.v., copies of transcripts from graduate institutions, and the names and contact information of three references. For application assistance, contact Human Resources at 605.642.6549. Inquiries specific to the position and c.v.’s may be sent to Dan.Asunskis@bhsu.edu . Arrangements for accommodations required by disabilities can be made by contacting Cassie Maser at 605-642-6545 or Cassie.Maser@bhsu.edu . Employment is dependent upon a satisfactory background check.",
+   "published": "2026-12-09T13:46:41-07:00",
+   "record_type": "job",
+   "source_label": "BHSU",
+   "kind": "job",
+   "source": "bhsu_jobs",
+   "id": "135390897216",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
   }
  ]
 }
