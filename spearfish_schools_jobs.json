@@ -3,8 +3,8 @@
  "name": "Spearfish School District",
  "kind": "job",
  "url": "https://www.applitrack.com/bhssc/onlineapp/default.aspx",
- "fetched_at": "2026-12-09T20:37:31-07:00",
- "count": 8,
+ "fetched_at": "2026-12-10T23:10:27-07:00",
+ "count": 9,
  "records": [
   {
    "url": "https://www.applitrack.com/bhssc/onlineapp/_application.aspx?posJobCodes=4340&posFirstChoice=Student%20Support%20Services/",
@@ -149,6 +149,24 @@
    "id": "6ecb61c2fa74",
    "date": "2026-11-17",
    "_first_seen": "2026-11-18"
+  },
+  {
+   "url": "https://www.applitrack.com/bhssc/onlineapp/_application.aspx?posJobCodes=4664&posFirstChoice=Support%20Staff/",
+   "title": "General Education ESP (paraprofessional) Creekside Elem.",
+   "slug": "4664-general-education-esp-paraprofessional-creekside-elem",
+   "location": "Creekside Elementary   Spearfish",
+   "district": "Spearfish School District",
+   "position_type": "Support Staff/",
+   "published": "2026-12-10",
+   "closing": "Open Until Filled",
+   "description": "Position type: Support Staff/ • Location: Creekside Elementary   Spearfish • Closes: Open Until Filled",
+   "record_type": "job",
+   "source_label": "Spearfish School District",
+   "kind": "job",
+   "source": "spearfish_schools_jobs",
+   "id": "55e0acd83ed6",
+   "date": "2026-12-10",
+   "_first_seen": "2026-12-10"
   }
  ]
 }

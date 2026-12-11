@@ -3,8 +3,8 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-09T20:36:54-07:00",
- "count": 15,
+ "fetched_at": "2026-12-10T23:10:01-07:00",
+ "count": 13,
  "records": [
   {
    "title": "Avengers: Doomsday",
@@ -111,40 +111,6 @@
    "no_passes": false,
    "showtimes": [
     {
-     "date": "2026-12-09",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": true
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-11",
      "times": [
       {
@@ -224,6 +190,32 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama",
@@ -248,32 +240,6 @@
    "runtime": 110,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-09",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": true
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-11",
      "times": [
@@ -354,6 +320,32 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Holiday",
@@ -376,34 +368,8 @@
    "image_url": "https://nhcinema.com/images/movies/3738/focker_in-law_focker-in-law_-_one_sheet__standard.jpg",
    "rating": "PG-13",
    "runtime": 105,
-   "no_passes": true,
+   "no_passes": false,
    "showtimes": [
-    {
-     "date": "2026-12-09",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": true
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-11",
      "times": [
@@ -482,6 +448,28 @@
       {
        "time": "18:30",
        "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "times": [
+      {
+       "time": "15:45",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
       }
      ]
     }
@@ -769,32 +757,6 @@
    "no_passes": false,
    "showtimes": [
     {
-     "date": "2026-12-09",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-11",
      "times": [
       {
@@ -874,6 +836,28 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-16",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Drama",
@@ -888,100 +872,6 @@
    "source": "nhcinema",
    "id": "4b406f20e274",
    "_first_seen": "2026-11-09"
-  },
-  {
-   "title": "Hershey",
-   "url": "https://nhcinema.com/view/hershey",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3737/hershey_hershey_-_one_sheet__standard.jpg",
-   "rating": "PG",
-   "runtime": 110,
-   "no_passes": true,
-   "note": "Ends Thursday 12/10",
-   "ends": "2026-12-10",
-   "showtimes": [
-    {
-     "date": "2026-12-09",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "times": [
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    }
-   ],
-   "genre": "Drama",
-   "starring": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile",
-   "director": "Mark Waters",
-   "synopsis": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
-   "trailer": "Dihu6iM__rI",
-   "slug": "hershey",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "cb6c1204f10b",
-   "_first_seen": "2026-11-16"
-  },
-  {
-   "title": "Hexed",
-   "url": "https://nhcinema.com/view/hexed",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3736/disneys_hexed_hexed_-_one_sheet__standard.jpg",
-   "rating": "PG",
-   "runtime": 109,
-   "no_passes": true,
-   "note": "Ends Thursday 12/10",
-   "ends": "2026-12-10",
-   "showtimes": [
-    {
-     "date": "2026-12-09",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    }
-   ],
-   "genre": "Animated",
-   "starring": "Hailee Steinfeld, Rashida Jones, Tracey Ullman, Stephen Fry",
-   "director": "Fawn Veerasunthorn, Josie Trinidad",
-   "synopsis": "In Walt Disney Animation Studios' all-new magical coming-of-age saga, “Hexed,” an impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever. Directed by Fawn Veerasunthorn and Jason Hand, co-directed by Josie Trinidad and produced by Roy Conli, Disney’s “Hexed” opens exclusively in theaters November 25, 2026.",
-   "trailer": "KXO21xZdUaM",
-   "slug": "hexed",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "8ba0c5948919",
-   "_first_seen": "2026-11-16"
   },
   {
    "title": "Elf",

@@ -3,133 +3,9 @@
  "name": "City of Spearfish",
  "kind": "document",
  "url": "https://spearfishsd.portal.civicclerk.com/",
- "fetched_at": "2026-12-09T21:40:36-07:00",
- "count": 86,
+ "fetched_at": "2026-12-10T23:10:11-07:00",
+ "count": 85,
  "records": [
-  {
-   "event_id": 3358,
-   "event_name": "City Council Special Session 9/10/2026",
-   "category": "General",
-   "start_dt": "2026-09-10T16:00:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3358",
-   "has_media": true,
-   "media_url": "SPEARFISHSD/6d794a62-fa84-4129-a9ee-5806b7939502.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/3358/media",
-   "chapters": [
-    {
-     "id": 5694,
-     "t": 2,
-     "title": "1. Call to Order",
-     "sub": false
-    },
-    {
-     "id": 5695,
-     "t": 13,
-     "title": "2. Roll Call",
-     "sub": false
-    },
-    {
-     "id": 5696,
-     "t": 29,
-     "title": "3. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5697,
-     "t": 45,
-     "title": "4. Executive Session",
-     "sub": false
-    },
-    {
-     "id": 5698,
-     "t": 48,
-     "title": "4.A. Hold an Executive Session pursuant to SDCL 1-25-2(1) for the purpose of discussing the qualifications, competence, performance, character of fitness of any public officer or employee or perspective public officer or employee.",
-     "sub": true
-    },
-    {
-     "id": 5699,
-     "t": 0,
-     "title": "5. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/3358/files/agenda/8834",
-   "title": "City Council Special Session Agenda 9/10/2026 4 pm",
-   "doc_type": "Agenda",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3358/files/agenda/8834",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "59f6ab9d3ea1",
-   "published": "2026-09-10T16:00:00-06:00",
-   "date": "2026-09-10",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 3358,
-   "event_name": "City Council Special Session 9/10/2026",
-   "category": "General",
-   "start_dt": "2026-09-10T16:00:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3358",
-   "has_media": true,
-   "media_url": "SPEARFISHSD/6d794a62-fa84-4129-a9ee-5806b7939502.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/3358/media",
-   "chapters": [
-    {
-     "id": 5694,
-     "t": 2,
-     "title": "1. Call to Order",
-     "sub": false
-    },
-    {
-     "id": 5695,
-     "t": 13,
-     "title": "2. Roll Call",
-     "sub": false
-    },
-    {
-     "id": 5696,
-     "t": 29,
-     "title": "3. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5697,
-     "t": 45,
-     "title": "4. Executive Session",
-     "sub": false
-    },
-    {
-     "id": 5698,
-     "t": 48,
-     "title": "4.A. Hold an Executive Session pursuant to SDCL 1-25-2(1) for the purpose of discussing the qualifications, competence, performance, character of fitness of any public officer or employee or perspective public officer or employee.",
-     "sub": true
-    },
-    {
-     "id": 5699,
-     "t": 0,
-     "title": "5. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/3358/files/minutes/8856",
-   "title": "City Council Special Session 9/10/2026 Minutes",
-   "doc_type": "Minutes",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3358/files/minutes/8856",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "746367d106d0",
-   "published": "2026-09-10T16:00:00-06:00",
-   "date": "2026-09-10",
-   "_first_seen": "2026-11-01"
-  },
   {
    "event_id": 2026,
    "event_name": "Planning Commission Meeting",
@@ -8406,6 +8282,284 @@
    "published": "2026-12-07T17:30:00-07:00",
    "date": "2026-12-07",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "event_id": 2152,
+   "event_name": "City Council Meeting",
+   "category": "City Council",
+   "start_dt": "2026-12-07T17:30:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2152",
+   "has_media": true,
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/e645727318.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2152/media",
+   "chapters": [
+    {
+     "id": 7013,
+     "t": 895,
+     "title": "1. Call to Order",
+     "sub": false
+    },
+    {
+     "id": 7014,
+     "t": 947,
+     "title": "2. Roll Call",
+     "sub": false
+    },
+    {
+     "id": 7015,
+     "t": 964,
+     "title": "3. Invocation",
+     "sub": false
+    },
+    {
+     "id": 7016,
+     "t": 965,
+     "title": "3.A. Countryside Church",
+     "sub": true
+    },
+    {
+     "id": 7017,
+     "t": 1061,
+     "title": "4. Pledge of Allegiance",
+     "sub": false
+    },
+    {
+     "id": 7018,
+     "t": 1087,
+     "title": "5. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7019,
+     "t": 1107,
+     "title": "6. Public Comment -",
+     "sub": false
+    },
+    {
+     "id": 7020,
+     "t": 1435,
+     "title": "7. Declaration of Any Potential Conflicts of Interest",
+     "sub": false
+    },
+    {
+     "id": 7021,
+     "t": 1443,
+     "title": "8. Consent Agenda",
+     "sub": false
+    },
+    {
+     "id": 7022,
+     "t": 1447,
+     "title": "8.A. Approve the minutes of the November 12, 2026, City Council study session.",
+     "sub": true
+    },
+    {
+     "id": 7023,
+     "t": 1447,
+     "title": "8.B. Approve the minutes of the November 16, 2026, City Council regular session.",
+     "sub": true
+    },
+    {
+     "id": 7024,
+     "t": 1451,
+     "title": "8.C. Approve the Treasurer's Report dated October 31, 2026.",
+     "sub": true
+    },
+    {
+     "id": 7025,
+     "t": 1475,
+     "title": "9. Community Development",
+     "sub": false
+    },
+    {
+     "id": 7026,
+     "t": 1479,
+     "title": "9.A. Hold a public hearing to hear and consider Resolution 2026-23, a resolution vacating a portion of the Ash and Hillcrest Street right of way.",
+     "sub": true
+    },
+    {
+     "id": 7027,
+     "t": 1957,
+     "title": "9.A.1. Approve Resolution 2026-23, a resolution vacating a portion of the Ash and Hillcrest Street right of way.",
+     "sub": true
+    },
+    {
+     "id": 7028,
+     "t": 1990,
+     "title": "9.B. Grant an exception to City code section 154.023 Infrastructure Completion Prior to Recording Final Plat.",
+     "sub": true
+    },
+    {
+     "id": 7029,
+     "t": 2157,
+     "title": "9.C. Approve the Dedication Agreement for Eastside Acres Public Infrastructure (Phase 1).",
+     "sub": true
+    },
+    {
+     "id": 7030,
+     "t": 2441,
+     "title": "9.C.1. Approve an Easement Agreement associated with Eastside Acres Public Infrastructure (Phase 1).",
+     "sub": true
+    },
+    {
+     "id": 7031,
+     "t": 2537,
+     "title": "9.D. Approve the second reading of Ordinance 1434 An Ordinance Amending The Revised Ordinances of the City of Spearfish, Title V Public Works, Chapter 53: Sanitary Sewer Service.",
+     "sub": true
+    },
+    {
+     "id": 7032,
+     "t": 2630,
+     "title": "10. Finance",
+     "sub": false
+    },
+    {
+     "id": 7033,
+     "t": 2632,
+     "title": "10.A. Approve the final reading of Ordinance 1433 - An Ordinance Supplementing the 2026 Appropriations Ordinance No. 1408 of the Code of Ordinances, City of Spearfish, South Dakota.",
+     "sub": true
+    },
+    {
+     "id": 7034,
+     "t": 2732,
+     "title": "11. Parks and Recreation",
+     "sub": false
+    },
+    {
+     "id": 7035,
+     "t": 2737,
+     "title": "11.A. Approve the Memorandum of Understanding with Spearfish Baseball Association (SBA).",
+     "sub": true
+    },
+    {
+     "id": 7037,
+     "t": 2961,
+     "title": "11.B. Approve the agreement with West Plains Engineering for engineering services on the Campground Electric Service Upgrade project for a total lump sum amount of $43,100.",
+     "sub": true
+    },
+    {
+     "id": 7036,
+     "t": 3166,
+     "title": "11.C. Approve Change Order #2 for the Campground Water Line with an increase of $9,300.00, and no change to the completion date of May 14, 2027.",
+     "sub": true
+    },
+    {
+     "id": 7038,
+     "t": 3367,
+     "title": "12. Police",
+     "sub": false
+    },
+    {
+     "id": 7039,
+     "t": 3367,
+     "title": "12.A. Public Safety Answering Point (PSAP) and Dispatch agreements between Spearfish Police Department (SPD) and Lawrence County Sheriff's Office (LCSO):",
+     "sub": true
+    },
+    {
+     "id": 7040,
+     "t": 3801,
+     "title": "12.A.1. Approve the Agreement to Share Public Safety Resources.",
+     "sub": true
+    },
+    {
+     "id": 7041,
+     "t": 3822,
+     "title": "12.A.2. Approve the Joint Powers Agreement for E-911 and Despatching Services.",
+     "sub": true
+    },
+    {
+     "id": 7042,
+     "t": 4010,
+     "title": "13. Public Works",
+     "sub": false
+    },
+    {
+     "id": 7043,
+     "t": 4011,
+     "title": "13.A. Approve Resolution 2026-25 for the surplus of a 2002 AquaTech Sewer Jet Truck to be auctioned.",
+     "sub": true
+    },
+    {
+     "id": 7044,
+     "t": 4063,
+     "title": "13.B. Approve the \"Electric Easement-Underground\" to be granted by the City of Spearfish to Black Hills Power Inc. for the electrical power system in the vicinity of the Airport Apron Project.",
+     "sub": true
+    },
+    {
+     "id": 7045,
+     "t": 4241,
+     "title": "14. Approve the Bills",
+     "sub": false
+    },
+    {
+     "id": 7046,
+     "t": 4247,
+     "title": "14.A. Approve the Bill List dated",
+     "sub": true
+    },
+    {
+     "id": 7047,
+     "t": 4328,
+     "title": "14.B. Approve the salary expense, bank fees and credit card fees for the month of November 2026.",
+     "sub": true
+    },
+    {
+     "id": 7048,
+     "t": 4375,
+     "title": "15. Publication of wages per SDCL 6-1-10",
+     "sub": false
+    },
+    {
+     "id": 7049,
+     "t": 4375,
+     "title": "15.A. In accordance with South Dakota state law, Human Resources will publish a complete list of all added and adjusted wages in the official minutes. The changes are as follows: Regular EmployeePosition Wage Effective Date Reason Britton Elkin Parks Maintenance & Forestry Technician $26.2911/30/2026New Hire Hayden GroszPark Maintenance & Forestry Technician $25.6511/13/2026New Hire Shon ClauserWastewater Treatment Operator I$27.6211/17/2026New Hire Jaymia Ecker Community Development Director $62.4011/22/2026PromotionJeffery DuFrenePolice Officer $33.6612/7/2026New Hire",
+     "sub": true
+    },
+    {
+     "id": 7050,
+     "t": 4393,
+     "title": "16. Mayor and Council Discussion",
+     "sub": false
+    },
+    {
+     "id": 7051,
+     "t": 4401,
+     "title": "16.A. Re-appoint Kelley Dardis, Mark Tracy, and Janci Herr to the Parks, Recreation and Forestry Advisory Board for 3-year terms to begin January 1, 2027, and end December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7052,
+     "t": 4462,
+     "title": "16.B. Appoint Tobias Steeves to the Visit Spearfish Board with a 3-year term to begin January 1, 2027, and end December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7053,
+     "t": 4517,
+     "title": "17. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7054,
+     "t": 4870,
+     "title": "18. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/2152/files/minutes/11044",
+   "title": "City Council Regular Session Minutes 12/7/2026",
+   "doc_type": "Minutes",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2152/files/minutes/11044",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "33ce900df672",
+   "published": "2026-12-07T17:30:00-07:00",
+   "date": "2026-12-07",
+   "_first_seen": "2026-12-10"
   },
   {
    "event_id": 2152,
