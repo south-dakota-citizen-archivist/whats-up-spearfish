@@ -3,8 +3,8 @@
  "name": "BHNF Alerts",
  "kind": "alert",
  "url": "https://www.fs.usda.gov/r02/blackhills/alerts",
- "fetched_at": "2026-12-11T04:49:18-07:00",
- "count": 21,
+ "fetched_at": "2026-12-11T23:47:53-07:00",
+ "count": 22,
  "records": [
   {
    "record_type": "alert",
@@ -315,6 +315,20 @@
    "id": "447784e212ac",
    "date": "2026-10-05",
    "_first_seen": "2026-11-01"
+  },
+  {
+   "record_type": "alert",
+   "title": "Over Snow Travel 2026/2027",
+   "url": "https://www.fs.usda.gov/r02/blackhills/alerts/over-snow-travel-2026-2027",
+   "description": "Black Hills National Forest has identified snowmobile routes for the 2026/2027 winter season. Trails with the associated maps should only be used by over snow travel vehicles like snowmobiles. Maintenance of these trails is in partnership with South Dakota Game Fish and Parks and allows safe…",
+   "published": "2026-12-11",
+   "source_label": "BHNF",
+   "alert_type": "information",
+   "kind": "alert",
+   "source": "bhnf_alerts",
+   "id": "ba5ce275ff8e",
+   "date": "2026-12-11",
+   "_first_seen": "2026-12-11"
   }
  ]
 }

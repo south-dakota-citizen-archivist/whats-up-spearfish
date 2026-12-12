@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-11T04:49:17-07:00",
- "count": 81,
+ "fetched_at": "2026-12-11T23:47:53-07:00",
+ "count": 83,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/11/south-dakota-board-assigns-final-6-1-million-in-biden-era-federal-funds-for-water-projects/",
@@ -1203,6 +1203,36 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "dcaaf66faea5",
+   "date": "2026-12-11",
+   "_first_seen": "2026-12-11"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/11/38-states-take-sides-in-south-dakota-lawsuit-over-medication-abortion-advertising/",
+   "title": "38 states take sides in South Dakota lawsuit over medication abortion advertising",
+   "slug": "south-dakota-searchlight-38-states-take-sides-in-south-dakota-lawsuit-over",
+   "published": "2026-12-11",
+   "byline": "Meghan O'Brien",
+   "description": "Eighteen states signed on to support South Dakota’s appeal in a federal lawsuit over its restrictions on advertising for medication abortions this week, while 20 other states filed arguments to defend the organization and South Dakota citizen that sued over those restrictions. In August, Gov. Larry Rhoden and Attorney General Marty Jackley, both Republicans, filed [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "7708c1363307",
+   "date": "2026-12-11",
+   "_first_seen": "2026-12-11"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/11/podcast-south-dakotas-7-8-billion-spending-plan/",
+   "title": "Podcast: South Dakota’s $7.8 billion spending plan",
+   "slug": "south-dakota-searchlight-podcast-south-dakotas-7-8-billion-spending-plan",
+   "published": "2026-12-11",
+   "byline": "Meghan O'Brien",
+   "description": "In his budget address earlier this week, South Dakota’s Republican Gov. Larry Rhoden proposed a $7.8 billion balanced budget — that’s about 4% higher and $300 million more than the current year’s budget. He’s proposing a 3% increase for public schools, healthcare providers that receive reimbursements from programs like Medicaid, and state employee salaries. He [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "32cadff910c5",
    "date": "2026-12-11",
    "_first_seen": "2026-12-11"
   },

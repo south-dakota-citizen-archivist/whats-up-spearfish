@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-11T04:49:18-07:00",
- "count": 177,
+ "fetched_at": "2026-12-11T23:47:53-07:00",
+ "count": 179,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_ab87251e-a528-5b73-9edd-42790822fd5f.html",
@@ -2482,36 +2482,6 @@
    "_first_seen": "2026-12-10"
   },
   {
-   "url": "https://rapidcityjournal.com/news/local/obituaries/article_9d5cee2e-d063-58bd-aac4-8991b3df556a.html",
-   "title": "Larry J. Nygren",
-   "slug": "rapid-city-journal-larry-j-nygren",
-   "published": "2026-12-09",
-   "byline": "",
-   "description": "January 25, 1943 - November 20, 2026",
-   "record_type": "news",
-   "source_label": "Rapid City Journal",
-   "kind": "news",
-   "source": "rapid_city_journal",
-   "id": "b696e62e7b5b",
-   "date": "2026-12-09",
-   "_first_seen": "2026-12-10"
-  },
-  {
-   "url": "https://rapidcityjournal.com/news/local/obituaries/article_8bc9f2c0-35fe-5aae-a40a-9549f645f592.html",
-   "title": "Dale Joebgen",
-   "slug": "rapid-city-journal-dale-joebgen",
-   "published": "2026-12-09",
-   "byline": "",
-   "description": "March 6, 1928 - December 6, 2026",
-   "record_type": "news",
-   "source_label": "Rapid City Journal",
-   "kind": "news",
-   "source": "rapid_city_journal",
-   "id": "14517c4d73d9",
-   "date": "2026-12-09",
-   "_first_seen": "2026-12-10"
-  },
-  {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_d3e8be94-0546-5b84-95f6-247f9f8953db.html",
    "title": "Donna Thompson",
    "slug": "rapid-city-journal-donna-thompson",
@@ -2568,6 +2538,36 @@
    "kind": "news",
    "source": "rapid_city_journal",
    "id": "0c64753dfbac",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-10"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_9d5cee2e-d063-58bd-aac4-8991b3df556a.html",
+   "title": "Larry J. Nygren",
+   "slug": "rapid-city-journal-larry-j-nygren",
+   "published": "2026-12-09",
+   "byline": "",
+   "description": "January 25, 1943 - November 20, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "b696e62e7b5b",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-10"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_8bc9f2c0-35fe-5aae-a40a-9549f645f592.html",
+   "title": "Dale Joebgen",
+   "slug": "rapid-city-journal-dale-joebgen",
+   "published": "2026-12-09",
+   "byline": "",
+   "description": "March 6, 1928 - December 6, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "14517c4d73d9",
    "date": "2026-12-09",
    "_first_seen": "2026-12-10"
   },
@@ -2660,6 +2660,36 @@
    "id": "29dde95dd5cc",
    "date": "2026-12-09",
    "_first_seen": "2026-12-10"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_2c1d0708-5dcd-422e-8bc8-22ddbf5e7589.html",
+   "title": "'Increase in light': Menorah lighting takes place at Mount Rushmore",
+   "slug": "rapid-city-journal-increase-in-light-menorah-lighting-takes-place-at-mount",
+   "published": "2026-12-10",
+   "byline": "SHALOM BAER GEE<br>Journal staff",
+   "description": "Amid the chilly weather in the Black Hills, the Chabad Jewish Center of South Dakota celebrated the fifth day of Hanukkah at Mount Rushmore National Memorial on Wednesday, Dec. 9, with the lighting of the fifth candle on a menorah. A group of about 20 people, along with local media, gathered for the menorah lighting.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "61ae8f34c442",
+   "date": "2026-12-10",
+   "_first_seen": "2026-12-11"
+  },
+  {
+   "url": "https://rapidcityjournal.com/fire/article_92bbe3c5-a100-49ce-9aca-a5dfda075ff4.html",
+   "title": "Crews put out Rapid City mobile home fire; home a total loss, but no injuries",
+   "slug": "rapid-city-journal-crews-put-out-rapid-city-mobile-home-fire-home-a-total-loss",
+   "published": "2026-12-10",
+   "byline": "Journal staff",
+   "description": "The Rapid City Fire Department responded to a structure fire that resulted in a total loss Wednesday night.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "8595d02312a9",
+   "date": "2026-12-10",
+   "_first_seen": "2026-12-11"
   }
  ]
 }
