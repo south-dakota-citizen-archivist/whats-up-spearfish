@@ -3,54 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-11T23:47:53-07:00",
- "count": 83,
+ "fetched_at": "2026-12-12T16:24:07-07:00",
+ "count": 81,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/11/south-dakota-board-assigns-final-6-1-million-in-biden-era-federal-funds-for-water-projects/",
-   "title": "South Dakota board assigns final $6.1 million in Biden-era federal funds for water projects",
-   "slug": "south-dakota-searchlight-south-dakota-board-assigns-final-6-1-million-in-biden",
-   "published": "2026-11-11",
-   "byline": "Meghan O'Brien",
-   "description": "The South Dakota Board of Water and Natural Resources assigned the final dollars of Biden-era federal funding for drinking water and wastewater projects during its November meeting. The dollars come from the American Rescue Plan Act. Congress passed the ARPA legislation in 2021. Then-President Joe Biden signed it into law that March. It included a [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "71e8a5084a86",
-   "date": "2026-11-11",
-   "_first_seen": "2026-11-11"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/mahpiya-lutas-alumni-network-workforce-recruitment/",
-   "title": "How Maȟpíya Lúta's alumni network became a workforce recruitment strategy",
-   "slug": "sd-newswatch-how-mahpiya-luta-s-alumni-network-became-a-workforce-recruitment",
-   "published": "2026-11-11",
-   "byline": "Molly Wetsch",
-   "description": "At this school on the Pine Ridge Reservation, alumni don't just donate to their alma mater – they build its future.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "a047760b4fb0",
-   "date": "2026-11-11",
-   "_first_seen": "2026-11-11"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/11/without-prairie-dogs-endangered-black-footed-ferrets-disappear/",
-   "title": "Commentary: Without prairie dogs, endangered black-footed ferrets disappear",
-   "slug": "south-dakota-searchlight-commentary-without-prairie-dogs-endangered-black-footed",
-   "published": "2026-11-11",
-   "byline": "Ted Williams",
-   "description": "The black-footed ferret is among the planet’s most endangered species. A native of central North America, it was considered extinct until Sept. 26, 1981, when a Meeteetse, Wyoming, investigator named Shep rediscovered it. Shep was a ranch dog who delivered a carcass to his owners’ front steps. Black-footed ferrets need prairie dog towns as habitat. [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "7efa65bde3a4",
-   "date": "2026-11-11",
-   "_first_seen": "2026-11-11"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/12/customers-get-higher-bills-while-black-hills-energy-discovers-data-center-gold/",
    "title": "Commentary: Customers get higher bills while Black Hills Energy discovers data center gold",
@@ -1250,6 +1205,21 @@
    "id": "6c441b4a8499",
    "date": "2026-12-11",
    "_first_seen": "2026-12-11"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/12/new-south-dakota-attorney-general-should-work-to-strengthen-open-meetings-laws/",
+   "title": "Commentary: New South Dakota attorney general should work to strengthen open-meetings laws",
+   "slug": "south-dakota-searchlight-commentary-new-south-dakota-attorney-general-should-to",
+   "published": "2026-12-12",
+   "byline": "Dana Hess",
+   "description": "Come January there’s going to be a new sheriff in town when Lance Russell takes over for Attorney General Marty Jackley, South Dakota&#8217;s next U.S. representative. During his tenure as attorney general, Jackley has been a champion for open records and open meetings. It was under Jackley that the Open Meetings Commission was revived after [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "1fb5207253db",
+   "date": "2026-12-12",
+   "_first_seen": "2026-12-12"
   }
  ]
 }
