@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-10T23:10:01-07:00",
+ "fetched_at": "2026-12-11T23:08:18-07:00",
  "count": 13,
  "records": [
   {
@@ -21,6 +21,172 @@
       {
        "time": "18:00",
        "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      },
+      {
+       "time": "21:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "times": [
+      {
+       "time": "11:30",
+       "luxury": false
+      },
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "times": [
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      },
+      {
+       "time": "21:30",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "times": [
+      {
+       "time": "11:45",
+       "luxury": true
+      },
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": true
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
       }
      ]
     }
@@ -52,6 +218,136 @@
      "times": [
       {
        "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": true
+      },
+      {
+       "time": "21:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-19",
+     "times": [
+      {
+       "time": "11:45",
+       "luxury": false
+      },
+      {
+       "time": "12:00",
+       "luxury": true
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": true
+      },
+      {
+       "time": "21:30",
+       "luxury": false
+      },
+      {
+       "time": "21:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "times": [
+      {
+       "time": "11:30",
+       "luxury": false
+      },
+      {
+       "time": "11:45",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": true
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-22",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": true
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
        "luxury": false
       }
      ]
@@ -109,24 +405,9 @@
    "rating": "PG-13",
    "runtime": 158,
    "no_passes": false,
+   "note": "Ends Tuesday 12/22",
+   "ends": "2026-12-22",
    "showtimes": [
-    {
-     "date": "2026-12-11",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "20:45",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-12",
      "times": [
@@ -216,6 +497,23 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-18",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama",
@@ -239,24 +537,9 @@
    "rating": "R",
    "runtime": 110,
    "no_passes": true,
+   "note": "Ends Thursday 12/17",
+   "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-11",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-12",
      "times": [
@@ -369,24 +652,9 @@
    "rating": "PG-13",
    "runtime": 105,
    "no_passes": false,
+   "note": "Ends Thursday 12/17",
+   "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-11",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-12",
      "times": [
@@ -497,23 +765,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-11",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": true
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-12",
      "times": [
       {
@@ -602,6 +853,23 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-18",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:45",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama, Faith",
@@ -625,24 +893,9 @@
    "rating": "PG-13",
    "runtime": 128,
    "no_passes": true,
+   "note": "Ends Thursday 12/17",
+   "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-11",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-12-12",
      "times": [
@@ -755,24 +1008,9 @@
    "rating": "PG-13",
    "runtime": 115,
    "no_passes": false,
+   "note": "Ends Thursday 12/17",
+   "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-11",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "20:45",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-12",
      "times": [
@@ -874,6 +1112,55 @@
    "_first_seen": "2026-11-09"
   },
   {
+   "title": "The Angry Birds Movie 3",
+   "url": "https://nhcinema.com/view/the-angry-birds-movie-3",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3743/the_angry_birds_movie_3_the_angry_bird_movie_3_-_one_sheet__standard.jpg",
+   "rating": "PG",
+   "runtime": 98,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-23",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Family",
+   "starring": "Jason Sudeikis, Josh Gad, Emma Myers, Rachel Bloom, Walker Scobell, Danny McBride, Marcello Hernández, Tim Robinson",
+   "director": "John Rice",
+   "synopsis": "This holiday season, one angry bird will face his greatest challenge yet, surviving fatherhood… while saving the world!",
+   "trailer": "FjYzudbOzlY",
+   "slug": "the-angry-birds-movie-3",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "79a0e891be10",
+   "_first_seen": "2026-12-11"
+  },
+  {
    "title": "Elf",
    "url": "https://nhcinema.com/coming-soon#Elf",
    "status": "soon",
@@ -890,24 +1177,6 @@
    "source": "nhcinema",
    "id": "c810aa024dd5",
    "_first_seen": "2026-12-07"
-  },
-  {
-   "title": "The Angry Birds Movie 3",
-   "url": "https://nhcinema.com/coming-soon#The%20Angry%20Birds%20Movie%203",
-   "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3743/the_angry_birds_movie_3_the_angry_bird_movie_3_-_one_sheet__standard.jpg",
-   "rating": "PG",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "FjYzudbOzlY",
-   "synopsis": "This holiday season, one angry bird will face his greatest challenge yet, surviving fatherhood… while saving the world!",
-   "slug": "the-angry-birds-movie-3",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "c2b5529f0466",
-   "_first_seen": "2026-11-17"
   },
   {
    "title": "Jumanji: Open World",

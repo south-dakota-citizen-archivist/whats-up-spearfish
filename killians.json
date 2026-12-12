@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-10T23:09:41-07:00",
+ "fetched_at": "2026-12-11T23:07:59-07:00",
  "count": 17,
  "records": [
   {
@@ -92,21 +92,21 @@
    "_first_seen": "2026-12-09"
   },
   {
-   "url": "https://untappd.com/b/cohort-craft-brewery-chai-me-a-river/4517117",
-   "title": "Chai Me A River",
-   "slug": "chai-me-a-river",
-   "category": "Mead - Cyser",
-   "abv": "6.5%",
-   "ibu": "",
-   "brewery": "Cohort Craft Brewery",
-   "rating": "3.93",
-   "image_url": "https://labels.untappd.com/4517117",
+   "url": "https://untappd.com/b/golden-road-brewing-mango-cart/1919131",
+   "title": "Mango Cart",
+   "slug": "mango-cart",
+   "category": "Wheat Beer - Fruited",
+   "abv": "4%",
+   "ibu": "10",
+   "brewery": "Golden Road Brewing",
+   "rating": "3.81",
+   "image_url": "https://labels.untappd.com/1919131",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "d6ec2ca1707e",
-   "_first_seen": "2026-11-12"
+   "id": "766a58925b85",
+   "_first_seen": "2026-12-11"
   },
   {
    "url": "https://untappd.com/b/boulevard-brewing-co-nutcracker-ale/10376",
@@ -177,21 +177,21 @@
    "_first_seen": "2026-12-09"
   },
   {
-   "url": "https://untappd.com/b/2-towns-ciderhouse-huckleberry-cosmic-crisp/6386385",
-   "title": "Huckleberry Cosmic Crisp®",
-   "slug": "huckleberry-cosmic-crisp-r",
+   "url": "https://untappd.com/b/2-towns-ciderhouse-pacific-pineapple/2474142",
+   "title": "Pacific Pineapple",
+   "slug": "pacific-pineapple",
    "category": "Cider - Other Fruit",
-   "abv": "8%",
+   "abv": "5%",
    "ibu": "",
    "brewery": "2 Towns Ciderhouse",
-   "rating": "3.94",
-   "image_url": "https://labels.untappd.com/6386385",
+   "rating": "4.01",
+   "image_url": "https://labels.untappd.com/2474142",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "abf58aaa3033",
-   "_first_seen": "2026-11-30"
+   "id": "c008cce711de",
+   "_first_seen": "2026-12-11"
   },
   {
    "url": "https://untappd.com/b/left-hand-brewing-company-mexican-hot-chocolate-milk-stout/5623003",

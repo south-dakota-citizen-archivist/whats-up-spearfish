@@ -3,7 +3,7 @@
  "name": "Leone's Creamery",
  "kind": "flavor",
  "url": "https://leonescreamery.com/flavors",
- "fetched_at": "2026-12-10T23:09:49-07:00",
+ "fetched_at": "2026-12-11T23:08:04-07:00",
  "count": 8,
  "records": [
   {
@@ -82,24 +82,6 @@
    "_first_seen": "2026-11-30"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/ginger-beet-with-chocolate-speckle",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/641CC351-F7CD-40A6-82C9-96B39C8DB554-235-1533841375.jpg",
-   "title": "Ginger Beet with Chocolate Speckle",
-   "slug": "ginger-beet-with-chocolate-speckle",
-   "record_type": "flavor",
-   "source_label": "Leone's Creamery",
-   "gluten_free": true,
-   "contains": [
-    "Eggs",
-    "Dairy"
-   ],
-   "description": "Made with HEAPS of ginger and fresh Cycle Beets (we juice the heck out of them) plus flakes of rich Belgian chocolate-- this one's sweet and earthy and gorgeous.",
-   "kind": "flavor",
-   "source": "leones_creamery",
-   "id": "a7ce12edf051",
-   "_first_seen": "2026-11-13"
-  },
-  {
    "url": "https://leonescreamery.com/flavor-detail/nutcracker",
    "image_url": "https://leonescreamery.com/images/uploads/cropped/C615995E-3CCF-41EF-AF20-DEB87BA87030-225-1532465045.jpg",
    "title": "Nutcracker",
@@ -122,10 +104,10 @@
    "_first_seen": "2026-12-09"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/sweet-potato-w-marshmallow-swirl",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/983934A9-8644-489C-8044-CD5FD425A79D-335-1605897682.jpg",
-   "title": "Sweet Potato w/ Marshmallow Swirl",
-   "slug": "sweet-potato-w-marshmallow-swirl",
+   "url": "https://leonescreamery.com/flavor-detail/ginger-beet-with-chocolate-speckle",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/641CC351-F7CD-40A6-82C9-96B39C8DB554-235-1533841375.jpg",
+   "title": "Ginger Beet with Chocolate Speckle",
+   "slug": "ginger-beet-with-chocolate-speckle",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
    "gluten_free": true,
@@ -133,11 +115,30 @@
     "Eggs",
     "Dairy"
    ],
-   "description": "A spiced sweet potato ice cream with a house-made marshmallow meringue swirl! The best way to enjoy SWEET sweet potatoes!",
+   "description": "Made with HEAPS of ginger and fresh Cycle Beets (we juice the heck out of them) plus flakes of rich Belgian chocolate-- this one's sweet and earthy and gorgeous.",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "0b4876abcfda",
-   "_first_seen": "2026-11-23"
+   "id": "a7ce12edf051",
+   "_first_seen": "2026-11-13"
+  },
+  {
+   "url": "https://leonescreamery.com/flavor-detail/frosted-sugar-cookie",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/A277A651-57F2-47C6-B375-44C5A41D9C73-227-1532539687.jpg",
+   "title": "Frosted Sugar Cookie",
+   "slug": "frosted-sugar-cookie",
+   "record_type": "flavor",
+   "source_label": "Leone's Creamery",
+   "gluten_free": false,
+   "contains": [
+    "Eggs",
+    "Dairy",
+    "Gluten"
+   ],
+   "description": "This holiday favorite is only available near Christmas (or Christmas in July!). A vanilla-almond ice cream full of buttercream frosted sugar cookies.",
+   "kind": "flavor",
+   "source": "leones_creamery",
+   "id": "b730e6672840",
+   "_first_seen": "2026-12-11"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/vegan-coconut-tart-cherry",

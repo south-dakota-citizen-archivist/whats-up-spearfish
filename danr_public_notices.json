@@ -3,8 +3,8 @@
  "name": "SD DANR public notices (West River)",
  "kind": "notice",
  "url": "https://danr.sd.gov/public/default.aspx",
- "fetched_at": "2026-12-10T23:09:58-07:00",
- "count": 6,
+ "fetched_at": "2026-12-11T23:08:14-07:00",
+ "count": 7,
  "records": [
   {
    "notice_type": "Air Quality Permit",
@@ -211,6 +211,36 @@
    "published": "2026-12-21",
    "date": "2026-12-21",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "notice_type": "Waste Management — Solid Waste",
+   "deadline": "1/11/2027",
+   "comment_url": "",
+   "name": "Pete Lien and Sons, Inc.",
+   "description": "Permit renewal application to continue operation of a Type IIA Construction and Demolition Debris Disposal Solid Waste Facility",
+   "location": "Rapid City, SD",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/Press/docs/publicnotices/wastemanagementnotices/Pete Lien PN.pdf"
+    },
+    {
+     "label": "Draft Permit",
+     "url": "https://danr.sd.gov/Press/docs/publicnotices/wastemanagementnotices/DRAFT_Pete_Lien_27_IP.pdf"
+    }
+   ],
+   "title": "Pete Lien and Sons, Inc.",
+   "url": "https://danr.sd.gov/Press/docs/publicnotices/wastemanagementnotices/Pete Lien PN.pdf",
+   "deadline_iso": "2027-01-11",
+   "notice_key": "Waste Management — Solid Waste||Pete Lien and Sons, Inc.|Rapid City, SD",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "58cfc358c174",
+   "published": "2027-01-11",
+   "date": "2027-01-11",
+   "_first_seen": "2026-12-11"
   }
  ]
 }

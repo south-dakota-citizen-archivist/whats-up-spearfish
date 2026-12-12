@@ -3,14 +3,14 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-10T23:10:36-07:00",
+ "fetched_at": "2026-12-11T23:08:54-07:00",
  "count": 68,
  "records": [
   {
    "report_no": "2026.181",
    "year": 2026,
    "title": "Ben French Powerstation Propylene Glycol Spill",
-   "status": "Open",
+   "status": "Closed",
    "category": "Other",
    "material": "Propylene glycol",
    "spill_source": "Line",
@@ -23,7 +23,7 @@
    "pdfs": [
     {
      "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
-     "size": 3753334
+     "size": 3807945
     }
    ],
    "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",

@@ -3,8 +3,8 @@
  "name": "Western Hills Humane Society",
  "kind": "adoptable",
  "url": "https://www.westernhillshumanesociety.com/",
- "fetched_at": "2026-12-10T23:10:23-07:00",
- "count": 54,
+ "fetched_at": "2026-12-11T23:08:40-07:00",
+ "count": 55,
  "records": [
   {
    "url": "https://www.westernhillshumanesociety.com/cats",
@@ -56,7 +56,7 @@
    "title": "Finn",
    "slug": "cat-finn",
    "species": "cat",
-   "description": "Male | Undetermined age (DOB ~2024)\nNever been around dogs\nNegative for FIV/FeLV\nFinn came in as a stray in October 2025. Since his first day here, he has been extremely sweet. He is in our cattery with other cats and does well. You’ll often find him snuggled up in a bed but will get up to come greet you.",
+   "description": "Male | Undetermined age (DOB ~2024)\nCurrently being fostered in hopes of an adoption!\nNever been around dogs\nNegative for FIV/FeLV\nFinn came in as a stray in October 2025. Since his first day here, he has been extremely sweet. He is in our cattery with other cats and does well. You’ll often find him snuggled up in a bed but will get up to come greet you.",
    "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/4bea5609-0616-4ae0-ae89-680959dcf0a5/IMG_2467.jpg?format=500w",
    "image_alt": "Finn",
    "record_type": "adoptable",
@@ -590,6 +590,21 @@
    "source": "whhs_adoptable",
    "id": "adbce45fc694",
    "_first_seen": "2026-11-25"
+  },
+  {
+   "url": "https://www.westernhillshumanesociety.com/cats",
+   "title": "Officer Hopps",
+   "slug": "cat-officer-hopps",
+   "species": "cat",
+   "description": "Male | Born July 2016\nDeclawed - Indoor Only \nHe did fine with his senior cat roommates, is said to have lived with dogs, and does well with older children.\nOfficer Hopps is back with us after things not working out with the person that adopted him in Oct. He has separation anxiety and started to get a bit destructive spending time alone. He is a total sweetie with us and would probably love to move in with a retired person who can spend all day showing him affection. He loves to sit and look out the window. \nSeniors are $25 to adopt or ask about our Senior for Senior Program!",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/6833638f52663f7b5354620e/9ec5d0e1-093b-4f46-b82c-d53be76d7981/Officer+Hopps.jpg?format=500w",
+   "image_alt": "Officer Hopps",
+   "record_type": "adoptable",
+   "source_label": "Western Hills Humane Society",
+   "kind": "adoptable",
+   "source": "whhs_adoptable",
+   "id": "1573d8cab8ee",
+   "_first_seen": "2026-12-11"
   },
   {
    "url": "https://www.westernhillshumanesociety.com/cats",
