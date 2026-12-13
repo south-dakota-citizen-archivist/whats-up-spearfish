@@ -3,25 +3,9 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-11T23:08:29-07:00",
- "count": 82,
+ "fetched_at": "2026-12-12T21:54:00-07:00",
+ "count": 81,
  "records": [
-  {
-   "url": "https://www.sdpb.org/politics/2026-11-11/leadership-positions-reflect-changing-legislative-makeup-ahead-of-session",
-   "title": "Leadership positions reflect changing legislative makeup ahead of session",
-   "slug": "sdpb-leadership-positions-reflect-changing-legislative-makeup-ahead-of-session",
-   "published": "2026-11-11",
-   "byline": "By C.J. Keene",
-   "description": "While South Dakota didn’t quite see the “blue wave” the rest of the country saw on election night, the waters are changing in the statehouse. This is perhaps best reflected in the new leadership positions, appointed this week, and reflective of a change in the overall makeup of the legislative body.",
-   "image_url": "https://npr.brightspotcdn.com/83/1b/0f0d33ef4e45a214d9b3ca3be6f4/70855b691c-sd2021-house-senate.jpg",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "8742cac510aa",
-   "date": "2026-11-11",
-   "_first_seen": "2026-11-11"
-  },
   {
    "url": "https://www.sdpb.org/sports-rec/2026-11-12/freeman-flyers-notch-another-50-point-game-en-route-to-9a-championship-title",
    "title": "Freeman Flyers notch another 50-point game en route to 9A Championship title",

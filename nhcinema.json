@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-11T23:08:18-07:00",
+ "fetched_at": "2026-12-12T21:53:51-07:00",
  "count": 13,
  "records": [
   {
@@ -374,17 +374,7 @@
    "rating": "PG",
    "runtime": 100,
    "no_passes": true,
-   "showtimes": [
-    {
-     "date": "2026-12-12",
-     "times": [
-      {
-       "time": "10:00",
-       "luxury": false
-      }
-     ]
-    }
-   ],
+   "showtimes": [],
    "genre": "Animated, Family, Comedy",
    "starring": "James McAvoy, Jim Broadbent, Bill Nighy, Hugh Laurie, Imelda Staunton",
    "director": "Barry Cook, Sarah Smith",
@@ -408,27 +398,6 @@
    "note": "Ends Tuesday 12/22",
    "ends": "2026-12-22",
    "showtimes": [
-    {
-     "date": "2026-12-12",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": true
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "20:45",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-13",
      "times": [
@@ -514,6 +483,27 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-19",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama",
@@ -540,27 +530,6 @@
    "note": "Ends Thursday 12/17",
    "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-12",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-13",
      "times": [
@@ -656,27 +625,6 @@
    "ends": "2026-12-17",
    "showtimes": [
     {
-     "date": "2026-12-12",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": true
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "20:45",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-13",
      "times": [
       {
@@ -765,27 +713,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-12",
-     "times": [
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-13",
      "times": [
       {
@@ -870,6 +797,27 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-19",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:45",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama, Faith",
@@ -896,27 +844,6 @@
    "note": "Ends Thursday 12/17",
    "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-12",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-13",
      "times": [
@@ -1011,27 +938,6 @@
    "note": "Ends Thursday 12/17",
    "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-12",
-     "times": [
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-13",
      "times": [
