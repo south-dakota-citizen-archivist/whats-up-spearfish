@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-13T08:04:24-07:00",
- "count": 78,
+ "fetched_at": "2026-12-13T23:48:25-07:00",
+ "count": 79,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/13/podcast-nominated-speaker-of-the-state-house-says-hell-expect-the-unexpected-in-2027-session/",
@@ -1175,6 +1175,21 @@
    "id": "1fb5207253db",
    "date": "2026-12-12",
    "_first_seen": "2026-12-12"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/13/south-dakota-officials-are-looking-for-public-input-on-where-wildlife-crossings-should-be/",
+   "title": "South Dakota officials are looking for public input on where wildlife crossings should be",
+   "slug": "south-dakota-searchlight-south-dakota-officials-are-looking-for-public-input-on",
+   "published": "2026-12-13",
+   "byline": "Joshua Haiar",
+   "description": "With wildlife accounting for at least a quarter of South Dakota’s vehicle crashes, state officials want to identify locations where highway improvements could reduce collisions and help animals cross safely. The South Dakota Department of Transportation presented preliminary findings from its Statewide Rural Wildlife Crossings Study during a virtual public meeting Thursday. Public comments to [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "64fb895d2b63",
+   "date": "2026-12-13",
+   "_first_seen": "2026-12-13"
   }
  ]
 }
