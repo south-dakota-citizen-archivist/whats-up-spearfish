@@ -3,9 +3,91 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-12T21:55:13-07:00",
+ "fetched_at": "2026-12-13T21:01:08-07:00",
  "count": 68,
  "records": [
+  {
+   "report_no": "2026.181",
+   "year": 2026,
+   "title": "Ben French Powerstation Propylene Glycol Spill",
+   "status": "Closed",
+   "category": "Other",
+   "material": "Propylene glycol",
+   "spill_source": "Line",
+   "street": "393 Deadwood Ave",
+   "city": "Rapid City",
+   "county": "Pennington",
+   "responsible_party": "Black Hills Energy",
+   "lat": 44.0874,
+   "lon": -103.26098,
+   "pdfs": [
+    {
+     "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+     "size": 3807945
+    }
+   ],
+   "url": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+   "_readings": {
+    "2026.181.pdf": {
+     "forms": [
+      {
+       "form": "spill report",
+       "spill_date": "11/11/26",
+       "reported_by": "Krisit Chamley",
+       "location": "393 Deadwood Ave",
+       "source_description": "Line",
+       "cause_description": "Line rupture",
+       "response_action": "Pooled material placed in storage tank, contaminated soil excavated and stored in drums ACTIONS Date of Tank Removal",
+       "comments": "Release remained in soil/gravel containment",
+       "county": "Pennington",
+       "page": 1,
+       "method": "ocr"
+      },
+      {
+       "form": "spill report",
+       "page": 2,
+       "method": "ocr"
+      },
+      {
+       "form": "follow-up",
+       "page": 3,
+       "method": "text"
+      },
+      {
+       "form": "follow-up",
+       "page": 4,
+       "method": "text"
+      }
+     ],
+     "version": 4
+    }
+   },
+   "spill_date": "2026-11-11",
+   "report": {
+    "spill_date": "11/11/26",
+    "source_description": "Line",
+    "cause_description": "Line rupture",
+    "location": "393 Deadwood Ave",
+    "county": "Pennington",
+    "reported_by": "Krisit Chamley",
+    "response_action": "Pooled material placed in storage tank, contaminated soil excavated and stored in drums ACTIONS Date of Tank Removal",
+    "comments": "Release remained in soil/gravel containment",
+    "read_from": "ocr",
+    "pdf": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+    "page": 1
+   },
+   "follow_up": {
+    "read_from": "text",
+    "pdf": "https://danr.sd.gov/spillimages/2026/2026.181.pdf",
+    "page": 3
+   },
+   "kind": "spill",
+   "record_type": "spill",
+   "source": "danr_spills",
+   "source_label": "SD DANR spill reports",
+   "id": "0b5691315a99",
+   "_first_seen": "2026-11-12"
+  },
   {
    "report_no": "2026.162",
    "year": 2026,
@@ -2000,6 +2082,115 @@
    "source": "danr_spills",
    "source_label": "SD DANR spill reports",
    "id": "220616d26ff1",
+   "_first_seen": "2026-11-02"
+  },
+  {
+   "report_no": "2026.109",
+   "year": 2026,
+   "title": "ATP- Grandview Elementary",
+   "status": "Open",
+   "category": "Petroleum",
+   "material": "Diesel",
+   "spill_source": "Underground tank",
+   "street": "3301 Grandview Dr",
+   "city": "Rapid City",
+   "county": "Pennington",
+   "responsible_party": "Rapid City School District 51-4",
+   "lat": 44.05358,
+   "lon": -103.21768,
+   "pdfs": [
+    {
+     "url": "https://danr.sd.gov/spillimages/2026/2026.109.pdf",
+     "size": 1399145
+    }
+   ],
+   "url": "https://danr.sd.gov/spillimages/2026/2026.109.pdf",
+   "_readings": {
+    "2026.109.pdf": {
+     "forms": [
+      {
+       "form": "spill report",
+       "source": [
+        "UST"
+       ],
+       "medium": [
+        "Land"
+       ],
+       "responding_agency": [
+        "DANR"
+       ],
+       "reported_date": "07/21/26",
+       "reported_time": "9:30am",
+       "recorded_by": "Justin Allen",
+       "reported_by": "Robert Prann",
+       "reporter_organization": "American Engineering Testing, Inc",
+       "discharger": "Rapid City School District 51-4",
+       "spill_date": "06/09/26",
+       "source_description": "One - 3,000 gal diesel UST",
+       "comments": "10 tons of contaminated soils removed. Tank basin soil samples@ 12 ft below grade had a TPH-D concentration of 6,810 ppm. This sample was obtained after 10 tons of impacted soil had been removed.",
+       "fields": {
+        "header.spill_case_number": "2026.109",
+        "header.time": "9:30am",
+        "header.recorded_by": "Justin Allen",
+        "header.reported": "07/21/26",
+        "reporter.reported_by": "Robert Prann",
+        "reporter.organization_name": "American Engineering Testing, Inc",
+        "reporter.address": "1745 Samco Road",
+        "reporter.city": "Rapid City",
+        "reporter.county": "Pennington",
+        "reporter.state": "SD",
+        "reporter.zip": "57702",
+        "reporter.phone": "605-388-0029",
+        "discharger.name": "Rapid City School District 51-4",
+        "discharger.address": "625 9th Street",
+        "discharger.city": "Rapid City; Rapid City",
+        "discharger.county": "Pennington; Pennington",
+        "discharger.state": "SD; SD",
+        "discharger.zip": "57701; 57702",
+        "discharger.phone": "605-394-4105",
+        "discharger.street_or_approx_location": "44.053575; Grandview Elementary, 3301 Grandview Dr",
+        "discharger.long": "-103.217689",
+        "incident.spill_date": "06/09/26",
+        "incident.material_spilled_1": "Diesel",
+        "source.description": "One - 3,000 gal diesel UST",
+        "medium.description": "Leaky UST",
+        "medium.date_of_tank_removal": "06/09/26; Removed one UST",
+        "medium.atp": "3856",
+        "medium.atp_prcf": "8797",
+        "comments.comments": "10 tons of contaminated soils removed. Tank basin soil samples@ 12 ft below grade had a TPH-D concentration of 6,810 ppm. This sample was obtained after 10 tons of impacted soil had been removed."
+       },
+       "page": 1,
+       "method": "fields"
+      }
+     ],
+     "version": 4
+    }
+   },
+   "spill_date": "2026-06-09",
+   "reported_date": "2026-07-21",
+   "report": {
+    "spill_date": "06/09/26",
+    "reported_date": "07/21/26",
+    "source": [
+     "UST"
+    ],
+    "source_description": "One - 3,000 gal diesel UST",
+    "medium": [
+     "Land"
+    ],
+    "discharger": "Rapid City School District 51-4",
+    "reported_by": "Robert Prann",
+    "reporter_organization": "American Engineering Testing, Inc",
+    "comments": "10 tons of contaminated soils removed. Tank basin soil samples@ 12 ft below grade had a TPH-D concentration of 6,810 ppm. This sample was obtained after 10 tons of impacted soil had been removed.",
+    "read_from": "fields",
+    "pdf": "https://danr.sd.gov/spillimages/2026/2026.109.pdf",
+    "page": 1
+   },
+   "kind": "spill",
+   "record_type": "spill",
+   "source": "danr_spills",
+   "source_label": "SD DANR spill reports",
+   "id": "c55435421be1",
    "_first_seen": "2026-11-02"
   },
   {
@@ -5031,6 +5222,140 @@
    "source": "danr_spills",
    "source_label": "SD DANR spill reports",
    "id": "4cc9a1fb1e2c",
+   "_first_seen": "2026-11-02"
+  },
+  {
+   "report_no": "2025.111",
+   "year": 2025,
+   "title": "Phase II Hot Springs Dakotamart",
+   "status": "Closed",
+   "category": "Unknown",
+   "material": "",
+   "spill_source": "Underground tank",
+   "street": "445 South Chicago Street",
+   "city": "Hot Springs",
+   "county": "Fall River",
+   "responsible_party": "Lynn's Dakotamart",
+   "lat": 43.42792,
+   "lon": -103.47174,
+   "pdfs": [
+    {
+     "url": "https://danr.sd.gov/spillimages/2025/2025.111.pdf",
+     "size": 6478744
+    }
+   ],
+   "url": "https://danr.sd.gov/spillimages/2025/2025.111.pdf",
+   "_readings": {
+    "2025.111.pdf": {
+     "forms": [
+      {
+       "form": "spill report",
+       "reporter_type": "Public",
+       "source": [
+        "Other"
+       ],
+       "regulated_tank_facility": true,
+       "medium": [
+        "Land"
+       ],
+       "cause": [
+        "Unknown"
+       ],
+       "materials": [
+        {
+         "name": "unknown",
+         "quantity": "unknown"
+        }
+       ],
+       "case_number": "2025.111",
+       "reported_date": "9/8/25",
+       "recorded_by": "Liam Kirk",
+       "reported_by": "Jeremy Pavlish",
+       "reporter_organization": "GZA GeoEnvironmental",
+       "discharger": "Lynn's Dakotamart Gas",
+       "location": "445 S Chicago Street",
+       "city": "Hot Springs",
+       "county": "Fall River",
+       "source_description": "Historical contamination",
+       "tank_facility_id": "2700011",
+       "cause_description": "Historical contamination",
+       "injuries": "0",
+       "fatalities": "0",
+       "comments": "Phase II ESA conducted prior to potential purchase of the property, very low levels of contamination found, DANR assigning closure to file.",
+       "fields": {
+        "header.case": "2025.111",
+        "header.reported_mm_dd_yy": "9/8/25",
+        "header.recorded_by": "Liam Kirk",
+        "reporter.reported_by": "Jeremy Pavlish",
+        "reporter.organization_name": "GZA GeoEnvironmental",
+        "reporter.phone": "616-956-6123",
+        "reporter.address": "601 Fifth Street NW",
+        "reporter.city": "Grand Rapids",
+        "reporter.state": "MI",
+        "reporter.zip": "49504",
+        "discharger.name": "Lynn's Dakotamart Gas",
+        "discharger.address": "3435 W Main Street",
+        "discharger.city": "Rapid City",
+        "discharger.state": "SD",
+        "discharger.zip": "57702",
+        "discharger.phone": "605-745-3203",
+        "incident.street_or_approx_location": "445 S Chicago Street",
+        "incident.city": "Hot Springs",
+        "incident.county": "Fall River",
+        "incident.state": "SD",
+        "incident.zip": "57747",
+        "source.description": "Historical contamination",
+        "source.tank_facility_id": "2700011",
+        "cause.description": "Historical contamination",
+        "damages.of_injuries": "0",
+        "damages.of_fatalities": "0",
+        "comments.comments": "Phase II ESA conducted prior to potential purchase of the property, very low levels of contamination found, DANR assigning closure to file."
+       },
+       "page": 1,
+       "method": "fields"
+      }
+     ],
+     "version": 4
+    }
+   },
+   "reported_date": "2025-09-08",
+   "report": {
+    "reported_date": "9/8/25",
+    "materials": [
+     {
+      "name": "unknown",
+      "quantity": "unknown"
+     }
+    ],
+    "source": [
+     "Other"
+    ],
+    "source_description": "Historical contamination",
+    "cause": [
+     "Unknown"
+    ],
+    "cause_description": "Historical contamination",
+    "medium": [
+     "Land"
+    ],
+    "location": "445 S Chicago Street",
+    "city": "Hot Springs",
+    "county": "Fall River",
+    "discharger": "Lynn's Dakotamart Gas",
+    "reported_by": "Jeremy Pavlish",
+    "reporter_organization": "GZA GeoEnvironmental",
+    "comments": "Phase II ESA conducted prior to potential purchase of the property, very low levels of contamination found, DANR assigning closure to file.",
+    "injuries": "0",
+    "fatalities": "0",
+    "read_from": "fields",
+    "pdf": "https://danr.sd.gov/spillimages/2025/2025.111.pdf",
+    "page": 1
+   },
+   "kind": "spill",
+   "record_type": "spill",
+   "source": "danr_spills",
+   "source_label": "SD DANR spill reports",
+   "id": "a13a58fc69a6",
    "_first_seen": "2026-11-02"
   },
   {
@@ -8840,30 +9165,6 @@
    "_first_seen": "2026-11-02"
   },
   {
-   "report_no": "2026.181",
-   "year": 2026,
-   "title": "Ben French Powerstation Propylene Glycol Spill",
-   "status": "Closed",
-   "category": "Other",
-   "material": "Propylene glycol",
-   "spill_source": "Line",
-   "street": "393 Deadwood Ave",
-   "city": "Rapid City",
-   "county": "Pennington",
-   "responsible_party": "Black Hills Energy",
-   "lat": 44.0874,
-   "lon": -103.26098,
-   "pdfs": [],
-   "url": "https://apps.sd.gov/NR42InteractiveMap/",
-   "_readings": {},
-   "kind": "spill",
-   "record_type": "spill",
-   "source": "danr_spills",
-   "source_label": "SD DANR spill reports",
-   "id": "0b5691315a99",
-   "_first_seen": "2026-11-12"
-  },
-  {
    "report_no": "2026.163",
    "year": 2026,
    "title": "Broken Mercury Thermostat",
@@ -8909,30 +9210,6 @@
    "source": "danr_spills",
    "source_label": "SD DANR spill reports",
    "id": "39e5ba60fb47",
-   "_first_seen": "2026-11-02"
-  },
-  {
-   "report_no": "2026.109",
-   "year": 2026,
-   "title": "ATP- Grandview Elementary",
-   "status": "Open",
-   "category": "Petroleum",
-   "material": "Diesel",
-   "spill_source": "Underground tank",
-   "street": "3301 Grandview Dr",
-   "city": "Rapid City",
-   "county": "Pennington",
-   "responsible_party": "Rapid City School District 51-4",
-   "lat": 44.05358,
-   "lon": -103.21768,
-   "pdfs": [],
-   "url": "https://apps.sd.gov/NR42InteractiveMap/",
-   "_readings": {},
-   "kind": "spill",
-   "record_type": "spill",
-   "source": "danr_spills",
-   "source_label": "SD DANR spill reports",
-   "id": "c55435421be1",
    "_first_seen": "2026-11-02"
   },
   {
@@ -9437,30 +9714,6 @@
    "source": "danr_spills",
    "source_label": "SD DANR spill reports",
    "id": "df39b4b857b5",
-   "_first_seen": "2026-11-02"
-  },
-  {
-   "report_no": "2025.111",
-   "year": 2025,
-   "title": "Phase II Hot Springs Dakotamart",
-   "status": "Closed",
-   "category": "Unknown",
-   "material": "",
-   "spill_source": "Underground tank",
-   "street": "445 South Chicago Street",
-   "city": "Hot Springs",
-   "county": "Fall River",
-   "responsible_party": "Lynn's Dakotamart",
-   "lat": 43.42792,
-   "lon": -103.47174,
-   "pdfs": [],
-   "url": "https://apps.sd.gov/NR42InteractiveMap/",
-   "_readings": {},
-   "kind": "spill",
-   "record_type": "spill",
-   "source": "danr_spills",
-   "source_label": "SD DANR spill reports",
-   "id": "a13a58fc69a6",
    "_first_seen": "2026-11-02"
   },
   {
