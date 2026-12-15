@@ -3,24 +3,9 @@
  "name": "City of Spearfish News Flash",
  "kind": "press_release",
  "url": "https://www.spearfish.gov/CivicAlerts.aspx",
- "fetched_at": "2026-12-13T21:00:28-07:00",
- "count": 8,
+ "fetched_at": "2026-12-14T21:06:28-07:00",
+ "count": 7,
  "records": [
-  {
-   "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=584",
-   "title": "Trenchless Sewer Project to Start October 16, 2026",
-   "slug": "trenchless-sewer-project-to-start-october-16-2026",
-   "description": "On Friday, October 16, 2026, the City of Spearfish will launch its Cured-In-Place Pipe (CIPP) project to improve the city's aging sewer system with minimal disruption to homes, roads, and businesses.",
-   "published": "2026-10-14T10:29:05-06:00",
-   "start_dt": "Wed, 14 Oct 2026 09:29:05 -0700",
-   "record_type": "press_release",
-   "source_label": "City of Spearfish",
-   "kind": "press_release",
-   "source": "spearfish_news",
-   "id": "25718d0b558f",
-   "date": "2026-10-14",
-   "_first_seen": "2026-11-01"
-  },
   {
    "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=586",
    "title": "SPD urges everyone to designate a sober driver on Halloween",

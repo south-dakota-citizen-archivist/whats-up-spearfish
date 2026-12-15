@@ -3,8 +3,8 @@
  "name": "Public Meetings (YouTube)",
  "kind": "youtube_video",
  "url": "https://www.youtube.com/@spearfishschooldistrictliv3794/streams",
- "fetched_at": "2026-12-13T21:00:04-07:00",
- "count": 174,
+ "fetched_at": "2026-12-14T21:06:09-07:00",
+ "count": 175,
  "records": [
   {
    "url": "https://www.youtube.com/watch?v=qMkwX7lt0Nc",
@@ -2789,6 +2789,22 @@
    "id": "6d7fc833c2b4",
    "date": "2026-12-08",
    "_first_seen": "2026-12-08"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=UD4xB8JG54Y",
+   "video_id": "UD4xB8JG54Y",
+   "title": "SSD School Board Meeting 5:29 PM 12/14/2026",
+   "description": "Spearfish School District School Board Meeting Livestream",
+   "published": "2026-12-15",
+   "thumbnail_url": "https://i.ytimg.com/vi/UD4xB8JG54Y/mqdefault.jpg?v=b",
+   "source_label": "Spearfish School District",
+   "channel_url": "https://www.youtube.com/@spearfishschooldistrictliv3794/streams",
+   "record_type": "youtube_video",
+   "kind": "youtube_video",
+   "source": "public_meetings_youtube",
+   "id": "120ec6d5bd47",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-14"
   }
  ]
 }

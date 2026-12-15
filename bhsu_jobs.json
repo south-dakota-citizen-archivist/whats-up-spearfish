@@ -3,7 +3,7 @@
  "name": "BHSU",
  "kind": "job",
  "url": "https://yourfuture.sdbor.edu/",
- "fetched_at": "2026-12-13T20:59:49-07:00",
+ "fetched_at": "2026-12-14T21:05:52-07:00",
  "count": 5,
  "records": [
   {
@@ -37,21 +37,6 @@
    "_first_seen": "2026-11-19"
   },
   {
-   "url": "https://yourfuture.sdbor.edu/postings/50687",
-   "title": "Building Maintenance Specialist",
-   "slug": "building-maintenance-specialist",
-   "department": "BHSU-Facility Services",
-   "description": "Black Hills State University invites qualified, self-motivated candidates for a Building Maintenance Specialist for the Facilities Services Department. &nbsp; DUTIES: This position will be expected to maintain the heating and cooling systems of the campus and keep them in proper working order. Perform preventive, predictive, and scheduled maintenance and repairs to the HVAC and Boiler systems. &nbsp; &nbsp;RESPONSIBILITIES: &nbsp;Work on all campus HVAC equipment: Boilers &amp; boiler controls Water heaters Basic energy monitoring on central and remote systems Coordinate the above HVAC work with all other facets of maintenance &nbsp;SUCCESSFUL CANDIDATES WILL HAVE: Experience with managing workflow processes and balancing multiple tasks simultaneously. Excellent communication and interpersonal skills. Exceptional attention to detail and accuracy. Ability to make decisions independently and to determine when consultation with supervisor is required. Ability to establish and maintain professional relationships with students, faculty, staff and the public. &nbsp;QUALIFICATIONS: &nbsp;Required: Minimum of three years of HVAC work in the field or three full years of school or a combination of both. Acquire a license within 6 months of employment. Must have working knowledge of computers, knowledge of local and national mechanical and building codes, basic knowledge of electrical controls, several years of experience in boiler controls, be able to lift heavy loads, be able to climb ladders, stairs, and scaffold, be able to work long and late hours should the need arise. COMMENTS: Periodically will be required to work at the Rapid City Campus. Typical office hours are Monday through Friday 7:00AM-3:30PM. After hours ON CALL will be required on a rotation basis. Sponsorship not available for this position. &nbsp; TO APPLY: Applications must be made online at https://yourfuture.sdbor.edu . Candidates will need to attach a cover letter, resume and the names/contact information of at least three professional references. This position is open until filled with a first review date of December 8 , 2026 at 11PM mountain time. For application assistance, please contact Human Resources at 605.642.6549. Questions specific to the position may directed towards Scott Hansen at 605.642.6244 or at Scott.Hansen@bhsu.edu. Arrangements for accommodations required by disabilities can be made by contacting Cassie Maser at 605-642-6545 or Cassie.Maser@bhsu.edu . Employment is dependent upon a satisfactory background check.",
-   "published": "2026-11-25T13:08:53-07:00",
-   "record_type": "job",
-   "source_label": "BHSU",
-   "kind": "job",
-   "source": "bhsu_jobs",
-   "id": "dfa4de74a90d",
-   "date": "2026-11-25",
-   "_first_seen": "2026-11-25"
-  },
-  {
    "url": "https://yourfuture.sdbor.edu/postings/50815",
    "title": "Adjunct Instructor - Physics",
    "slug": "adjunct-instructor-physics",
@@ -80,6 +65,21 @@
    "id": "135390897216",
    "date": "2026-12-09",
    "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://yourfuture.sdbor.edu/postings/50869",
+   "title": "Building Maintenance Specialist",
+   "slug": "building-maintenance-specialist",
+   "department": "BHSU-Facility Services",
+   "description": "Black Hills State University invites qualified, self-motivated candidates for a Building Maintenance Specialist for the Facilities Services Department. DUTIES: This position will be expected to maintain the heating and cooling systems of the campus and keep them in proper working order. Perform preventive, predictive, and scheduled maintenance and repairs to the HVAC and Boiler systems. RESPONSIBILITIES: Work on all campus HVAC equipment: Boilers &amp; boiler controls Water heaters Basic energy monitoring on central and remote systems Coordinate the above HVAC work with all other facets of maintenance SUCCESSFUL CANDIDATES WILL HAVE: Experience with managing workflow processes and balancing multiple tasks simultaneously. Excellent communication and interpersonal skills. Exceptional attention to detail and accuracy. Ability to make decisions independently and to determine when consultation with supervisor is required. Ability to establish and maintain professional relationships with students, faculty, staff and the public. QUALIFICATIONS: Required: Minimum of three years of HVAC work in the field or three full years of school or a combination of both. Acquire a license within 6 months of employment. Must have working knowledge of computers, knowledge of local and national mechanical and building codes, basic knowledge of electrical controls, several years of experience in boiler controls, be able to lift heavy loads, be able to climb ladders, stairs, and scaffold, be able to work long and late hours should the need arise. COMMENTS: Periodically will be required to work at the Rapid City Campus. Typical office hours are Monday through Friday 7:00AM-3:30PM. After hours ON CALL will be required on a rotation basis. Sponsorship not available for this position. TO APPLY: Applications must be made online at https://yourfuture.sdbor.edu . Candidates will need to attach a cover letter, resume and the names/contact information of at least three professional references. This position is open until filled with a first review date of December 8 , 2026 at 11PM mountain time. For application assistance, please contact Human Resources at 605.642.6549. Questions specific to the position may directed towards Scott Hanson at 605.642.6244 or at Scott.Hanson@bhsu.edu. Arrangements for accommodations required by disabilities can be made by contacting Cassie Maser at 605-642-6545 or Cassie.Maser@bhsu.edu . Employment is dependent upon a satisfactory background check.",
+   "published": "2026-12-14T14:09:04-07:00",
+   "record_type": "job",
+   "source_label": "BHSU",
+   "kind": "job",
+   "source": "bhsu_jobs",
+   "id": "d4c01ef6fdd3",
+   "date": "2026-12-14",
+   "_first_seen": "2026-12-14"
   }
  ]
 }

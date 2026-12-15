@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-13T21:00:10-07:00",
+ "fetched_at": "2026-12-14T21:06:15-07:00",
  "count": 13,
  "records": [
   {
@@ -399,23 +399,6 @@
    "ends": "2026-12-22",
    "showtimes": [
     {
-     "date": "2026-12-13",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": true
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-14",
      "times": [
       {
@@ -504,6 +487,23 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-20",
+     "times": [
+      {
+       "time": "11:30",
+       "luxury": false
+      },
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama",
@@ -530,23 +530,6 @@
    "note": "Ends Thursday 12/17",
    "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-13",
-     "times": [
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-14",
      "times": [
@@ -625,23 +608,6 @@
    "ends": "2026-12-17",
    "showtimes": [
     {
-     "date": "2026-12-13",
-     "times": [
-      {
-       "time": "13:00",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-14",
      "times": [
       {
@@ -712,23 +678,6 @@
    "runtime": 115,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-13",
-     "times": [
-      {
-       "time": "12:45",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-12-14",
      "times": [
@@ -818,6 +767,23 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-20",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": true
+      }
+     ]
     }
    ],
    "genre": "Action, Drama, Faith",
@@ -844,23 +810,6 @@
    "note": "Ends Thursday 12/17",
    "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-13",
-     "times": [
-      {
-       "time": "12:30",
-       "luxury": true
-      },
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-14",
      "times": [
@@ -938,23 +887,6 @@
    "note": "Ends Thursday 12/17",
    "ends": "2026-12-17",
    "showtimes": [
-    {
-     "date": "2026-12-13",
-     "times": [
-      {
-       "time": "13:00",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-14",
      "times": [

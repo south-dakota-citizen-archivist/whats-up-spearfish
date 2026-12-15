@@ -3,8 +3,8 @@
  "name": "Spearfish School District",
  "kind": "job",
  "url": "https://www.applitrack.com/bhssc/onlineapp/default.aspx",
- "fetched_at": "2026-12-13T21:00:39-07:00",
- "count": 9,
+ "fetched_at": "2026-12-14T21:06:39-07:00",
+ "count": 10,
  "records": [
   {
    "url": "https://www.applitrack.com/bhssc/onlineapp/_application.aspx?posJobCodes=4340&posFirstChoice=Student%20Support%20Services/",
@@ -167,6 +167,24 @@
    "id": "55e0acd83ed6",
    "date": "2026-12-10",
    "_first_seen": "2026-12-10"
+  },
+  {
+   "url": "https://www.applitrack.com/bhssc/onlineapp/_application.aspx?posJobCodes=4665&posFirstChoice=Support%20Staff/",
+   "title": "High School Cabin - Educational Support Personnel (paraprofessional)",
+   "slug": "4665-high-school-cabin-educational-support-personnel-paraprofessional",
+   "location": "Spearfish High School",
+   "district": "Spearfish School District",
+   "position_type": "Support Staff/",
+   "published": "2026-12-14",
+   "closing": "Open Until Filled",
+   "description": "Position type: Support Staff/ • Location: Spearfish High School • Closes: Open Until Filled",
+   "record_type": "job",
+   "source_label": "Spearfish School District",
+   "kind": "job",
+   "source": "spearfish_schools_jobs",
+   "id": "ce9afa674d47",
+   "date": "2026-12-14",
+   "_first_seen": "2026-12-14"
   }
  ]
 }

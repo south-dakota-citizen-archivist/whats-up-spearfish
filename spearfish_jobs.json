@@ -3,8 +3,8 @@
  "name": "City of Spearfish Jobs",
  "kind": "job",
  "url": "https://www.spearfish.gov/161/Career-Opportunities",
- "fetched_at": "2026-12-13T21:00:25-07:00",
- "count": 3,
+ "fetched_at": "2026-12-14T21:06:26-07:00",
+ "count": 4,
  "records": [
   {
    "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#330",
@@ -59,6 +59,24 @@
    "id": "f06e5f661ca5",
    "date": "2026-11-18",
    "_first_seen": "2026-11-19"
+  },
+  {
+   "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#382",
+   "title": "Utilities Operator",
+   "slug": "utilities-operator",
+   "department": "Public Works",
+   "position_type": "FT Employee",
+   "salary": "",
+   "published": "2026-12-14",
+   "closing": "",
+   "description": "Public Works • FT Employee",
+   "record_type": "job",
+   "source_label": "City of Spearfish",
+   "kind": "job",
+   "source": "spearfish_jobs",
+   "id": "7588e3171894",
+   "date": "2026-12-14",
+   "_first_seen": "2026-12-14"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "Lawrence County Jobs",
  "kind": "job",
  "url": "https://lawrence.sd.us/381/Employment-Opportunities",
- "fetched_at": "2026-12-13T20:59:53-07:00",
- "count": 4,
+ "fetched_at": "2026-12-14T21:05:56-07:00",
+ "count": 3,
  "records": [
   {
    "url": "https://lawrence.sd.us/DocumentCenter/View/2188/Job-Opening---Correctional-Officer-I-Part-Time-PDF",
@@ -38,23 +38,6 @@
    "source": "lawrence_county_jobs",
    "id": "f556cc53b822",
    "date": "2026-01-23",
-   "_first_seen": "2026-11-03"
-  },
-  {
-   "url": "https://lawrence.sd.us/DocumentCenter/View/2309/Job-Opening---Custodian-PDF",
-   "title": "Custodian I",
-   "slug": "custodian-i",
-   "department": "Lawrence County Buildings & Grounds",
-   "description": "Perform a variety of custodial duties assigned on a daily basis by the Supervisor. Required to understand the proper use of various chemicals and equipment used to clean and sanitize floors and fixtures.",
-   "record_type": "job",
-   "source_label": "Lawrence County",
-   "published": "2026-10-13",
-   "closing": "Open until filled",
-   "salary": "$20.82 hour",
-   "kind": "job",
-   "source": "lawrence_county_jobs",
-   "id": "8382b55925d3",
-   "date": "2026-10-13",
    "_first_seen": "2026-11-03"
   },
   {
