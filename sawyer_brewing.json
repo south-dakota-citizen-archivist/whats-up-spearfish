@@ -3,8 +3,8 @@
  "name": "Sawyer Brewing Co.",
  "kind": "beer",
  "url": "https://www.sawyerbrewingco.com/menu",
- "fetched_at": "2026-12-14T21:06:21-07:00",
- "count": 16,
+ "fetched_at": "2026-12-15T03:19:51-07:00",
+ "count": 17,
  "records": [
   {
    "url": "https://www.sawyerbrewingco.com/menu",
@@ -335,6 +335,32 @@
    "source": "sawyer_brewing",
    "id": "9125edb5d620",
    "_first_seen": "2026-11-01"
+  },
+  {
+   "url": "https://www.sawyerbrewingco.com/menu",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5c484d047c9327393b19dc04/d55f99f8-6ce2-4558-9926-8e4fa3807d99/cycadwebsite.jpg",
+   "title": "Cycad Nectar IPA with pineapple & guava",
+   "slug": "cycad-nectar-ipa-with-pineapple-guava",
+   "category": "Hop Heads",
+   "description": "What’s a cycad you ask? It’s a prehistoric treat that was found right here in the Black Hills! Our salute to this local fossil is a juicy and bright IPA. Cycad Nectar is loaded with real pineapple and a hint of sweet guava. Millions of years in the making...or a few weeks in the tank that felt like millions! We were so excited!",
+   "abv": "5.8%",
+   "notes": "",
+   "prices": [
+    {
+     "price": 4.0,
+     "ounces": 5
+    },
+    {
+     "price": 8.0,
+     "ounces": 16
+    }
+   ],
+   "record_type": "beer",
+   "source_label": "Sawyer Brewing Co.",
+   "kind": "beer",
+   "source": "sawyer_brewing",
+   "id": "2021a88fc0d5",
+   "_first_seen": "2026-12-15"
   },
   {
    "url": "https://www.sawyerbrewingco.com/menu",
