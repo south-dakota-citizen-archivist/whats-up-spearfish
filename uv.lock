@@ -11,7 +11,7 @@ resolution-markers = [
 ]
 
 [manifest]
-overrides = [{ name = "sdfetch", extras = ["impersonate"], git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsdfetch&tag=sdfetch-v0.4.1" }]
+overrides = [{ name = "sdfetch", extras = ["impersonate"], git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsdfetch&tag=sdfetch-v0.4.2" }]
 
 [[package]]
 name = "asn1crypto"
@@ -1342,8 +1342,8 @@ dependencies = [
 
 [[package]]
 name = "sdfetch"
-version = "0.4.1"
-source = { git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsdfetch&tag=sdfetch-v0.4.1#4dae3f7a9bc6f8f1830fda3155538f0d4bcc5c2b" }
+version = "0.4.2"
+source = { git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsdfetch&tag=sdfetch-v0.4.2#32b3628aa14dd90da9463814e5e2eee744268daf" }
 dependencies = [
     { name = "asn1crypto" },
     { name = "certifi" },
@@ -1604,7 +1604,7 @@ requires-dist = [
     { name = "rapidocr", specifier = ">=3.10.0" },
     { name = "requests" },
     { name = "sddocs", git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsddocs&tag=sddocs-v0.1.1" },
-    { name = "sdfetch", extras = ["impersonate"], git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsdfetch&tag=sdfetch-v0.4.1" },
+    { name = "sdfetch", extras = ["impersonate"], git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsdfetch&tag=sdfetch-v0.4.2" },
     { name = "sdplaces", extras = ["address", "geocode"], git = "https://github.com/south-dakota-citizen-archivist/sd-archive?subdirectory=packages%2Fsdplaces&tag=sdplaces-v0.1.0" },
     { name = "shapely", specifier = ">=2.2.0" },
 ]
