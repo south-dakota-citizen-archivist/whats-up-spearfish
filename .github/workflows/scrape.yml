@@ -134,6 +134,17 @@ jobs:
         with:
           path: _site
 
+      # GitHub sometimes doesn't list the site just uploaded for a few seconds ("No artifacts
+      # named github-pages were found"), so a deploy that fails is tried once more.
       - name: Deploy
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before trying again
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy again
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
