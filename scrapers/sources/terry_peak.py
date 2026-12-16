@@ -3,14 +3,11 @@ scrapers/sources/terry_peak.py
 
 Terry Peak Ski Area (near Lead): the snow report, and which lifts and trails are open.
 
-  https://terrypeak.com/the-mountain/weather-snow/   snow report: overnight, 48 and 72 hours,
-                                                     season total, base depth
-  https://terrypeak.com/the-mountain/trails-lifts/   lift and trail status, trail difficulty,
-                                                     and whether a trail is groomed or has snowmaking
+  https://terrypeak.com/snow-report    new snow in 24, 48 and 72 hours, and base depth
+  https://terrypeak.com/trails-lifts   lift and trail status, trail difficulty, and whether a
+                                       trail is groomed or has snowmaking
 
-Both pages are server-rendered. Status, lift type, difficulty and trail condition are
-icons (icon-open.svg, icon-quad.svg, icon-beginner.svg, icon-groomed.svg …), read from
-their file names.
+Both pages are server-rendered. The snow report gives ranges as well as single figures ('5–6"').
 """
 
 from __future__ import annotations
@@ -22,83 +19,71 @@ from bs4 import BeautifulSoup
 from scrapers import net
 from scrapers.base import BaseScraper
 
-SNOW_URL = "https://terrypeak.com/the-mountain/weather-snow/"
-TRAILS_URL = "https://terrypeak.com/the-mountain/trails-lifts/"
-WEBCAMS_URL = "https://terrypeak.com/the-mountain/live-web-cams/"
+SNOW_URL = "https://terrypeak.com/snow-report"
+TRAILS_URL = "https://terrypeak.com/trails-lifts"
+WEBCAMS_URL = "https://terrypeak.com/webcams"
 
-SNOW_FIELDS = {"overnight": "overnight", "48 hours": "48h", "72 hours": "72h", "season": "season", "base": "base"}
+SNOW_FIELDS = {"24h": "24h", "48h": "48h", "72h": "72h", "base": "base"}
 LIFT_TYPES = {"surface": "surface lift", "triple": "triple chair", "quad": "high-speed quad"}
-CONDITIONS = {"groomed": "groomed", "snow": "snowmaking"}
+CONDITIONS = {"groomed": "groomed", "snow making": "snowmaking"}
+LEVELS = ("beginner", "intermediate", "advanced")
 
 
-def _icons(node) -> list[str]:
-    """Icon names in a node: '…/icons/icon-closed.svg' → 'closed'."""
-    return [m.group(1) for img in node.find_all("img") if (m := re.search(r"icon-([a-z-]+)\.svg", img.get("src", "")))]
+def _text(node) -> str:
+    return " ".join(node.get_text(" ").split()) if node else ""
 
 
-def _inches(text: str) -> float | None:
-    m = re.search(r"(\d+(?:\.\d+)?)", text or "")
-    return float(m.group(1)) if m else None
+def _inches(text: str) -> float | list[float] | None:
+    """'6"' → 6.0, '5–6"' → [5.0, 6.0]."""
+    amounts = [float(n) for n in re.findall(r"\d+(?:\.\d+)?", text)]
+    if not amounts:
+        return None
+    return amounts[:2] if len(amounts) > 1 else amounts[0]
 
 
 def parse_snow(page: str) -> dict:
-    """{'overnight': 1.0, '48h': 1.0, '72h': 1.0, 'season': 1.0, 'base': 0.0} from the snow report."""
-    soup = BeautifulSoup(page, "html.parser")
-    pairs = []
-    report = soup.select_one(".o-snow-report")
-    if report:
-        # the report itself: '1”' over 'Overnight', then '<strong>1"</strong> Season Snow Accumulation'
-        for item in report.select(".o-snow-report__row-item"):
-            inches, label = item.select_one(".o-snow-report__inches"), item.select_one(".o-snow-report__text")
-            if inches and label:
-                pairs.append((label.get_text(" "), inches.get_text()))
-            for line in item.find_all("div", recursive=False):
-                if strong := line.find("strong"):
-                    pairs.append((line.get_text(" ").replace(strong.get_text(), ""), strong.get_text()))
-    # every page's sidebar has the short version (overnight, 72 hours, base)
-    for item in soup.select(".o-weather-sidebar__snow"):
-        label = item.select_one(".o-weather-sidebar__small-text")
-        inches = item.select_one(".o-weather-sidebar__snow-inch")
-        if label and inches:
-            pairs.append((label.get_text(" "), inches.get_text()))
+    """{'24h': [5.0, 6.0], '48h': 6.0, '72h': 6.0, 'base': [12.0, 24.0]} from the snow report."""
     snow = {}
-    for label, inches in pairs:
-        label = " ".join(label.split()).lower()
+    for item in BeautifulSoup(page, "html.parser").select(".stats_temp .item"):
+        label = _text(item.select_one(".label")).lower()
         key = next((v for k, v in SNOW_FIELDS.items() if k in label), None)
-        if key and key not in snow and (amount := _inches(inches)) is not None:
+        if key and (amount := _inches(_text(item.select_one(".value")))) is not None:
             snow[key] = amount
     return snow
+
+
+def _is_open(item) -> bool:
+    return item.select_one(".dor-status-display__badge--open") is not None
 
 
 def parse_status(page: str) -> dict:
     """Lifts and trails, each with whether it's open."""
     soup = BeautifulSoup(page, "html.parser")
     lifts, trails = [], []
-    lift_box = soup.select_one("#liftStatus")
-    for row in lift_box.select(".o-status__table-row") if lift_box else []:
-        name_col, *rest = row.select(".o-status__table-column")
-        icons = _icons(name_col) + [i for col in rest for i in _icons(col)]
-        name = " ".join(name_col.get_text(" ").split())
-        if name:
+    for item in soup.select(".dor-status-display__item"):
+        name = _text(item.select_one(".dor-status-display__name"))
+        if not name:
+            continue
+        column = item.find_parent(class_="dor-status-display__column")
+        if column is None:  # trails are in a column per difficulty; lifts aren't
+            kind = item.select_one(".dor-status-display__lift-type")
+            title = (kind.get("title") or "").lower() if kind else ""
             lifts.append(
                 {
                     "name": name,
-                    "open": "open" in icons,
-                    "type": next((LIFT_TYPES[i] for i in icons if i in LIFT_TYPES), ""),
+                    "open": _is_open(item),
+                    "type": next((v for k, v in LIFT_TYPES.items() if k in title), ""),
                 }
             )
-    for row in soup.select(".js-trails-item"):
-        name_col, *rest = row.select(".o-status__table-column")
-        icons = _icons(name_col)
-        condition = [CONDITIONS[i] for col in rest for i in _icons(col) if i in CONDITIONS]
-        name = " ".join(name_col.get_text(" ").split())
-        if name:
+        else:
+            level = _text(column.select_one(".dor-status-display__column-heading")).lower()
+            titles = [i.get("title", "").lower() for i in item.select(".dor-status-display__conditions [title]")]
             trails.append(
                 {
                     "name": name,
-                    "open": "open" in icons,
-                    "difficulty": next((i for i in icons if i in ("beginner", "intermediate", "advanced")), ""),
-                    "conditions": condition,
+                    "open": _is_open(item),
+                    "difficulty": level if level in LEVELS else "",
+                    "conditions": [CONDITIONS[t] for t in titles if t in CONDITIONS],
                 }
             )
     return {"lifts": lifts, "trails": trails}

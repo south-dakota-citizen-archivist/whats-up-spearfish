@@ -758,6 +758,11 @@ def plant_of_the_day(site: Site, today: date) -> dict | None:
 SKI_MONTHS = (12, 1, 2, 3)
 
 
+def inches(amount: float | list[float]) -> str:
+    """6.0 → '6', [5.0, 6.0] → '5–6'."""
+    return "–".join(f"{n:g}" for n in (amount if isinstance(amount, list) else [amount]))
+
+
 def terry_peak_context(site: Site, today: date) -> dict:
     """The ski area's snow report and what's open, for the Outdoors card."""
     src = site.get("terry_peak")
@@ -766,7 +771,7 @@ def terry_peak_context(site: Site, today: date) -> dict:
     open_trails = [t for t in trails if t.get("open")]
     return {
         "source": src,
-        "snow": data.get("snow") or {},
+        "snow": {key: inches(amount) for key, amount in (data.get("snow") or {}).items()},
         "lifts": lifts,
         "lifts_open": [lift for lift in lifts if lift.get("open")],
         "trails": trails,
@@ -775,7 +780,7 @@ def terry_peak_context(site: Site, today: date) -> dict:
             for level in ("beginner", "intermediate", "advanced")
         },
         "trails_open_count": len(open_trails),
-        "webcams": data.get("webcams") or "https://terrypeak.com/the-mountain/live-web-cams/",
+        "webcams": data.get("webcams") or "https://terrypeak.com/webcams",
         # top of the Outdoors page in ski season: winter, or whenever a lift is running
         "first": today.month in SKI_MONTHS or any(lift.get("open") for lift in lifts),
     }

@@ -11,16 +11,16 @@
    full width, snow on the left and what's open on the right; the rest of the year a half-width card at
    the bottom, beside the national forest card #}
 {% macro terry_peak_card(wide) %}
-  {% call card("Terry Peak", "terry-peak", sources=ski.source, more=ski.source.url or "https://terrypeak.com/the-mountain/trails-lifts/", more_label="Trails & lifts", class="lg:col-span-2" if wide else "") %}
+  {% call card("Terry Peak", "terry-peak", sources=ski.source, more=ski.source.url or "https://terrypeak.com/trails-lifts", more_label="Trails & lifts", class="lg:col-span-2" if wide else "") %}
     {% if ski.lifts or ski.snow %}
     <div class="grid {{ 'lg:grid-cols-2' if wide }} gap-x-10 gap-y-4">
       {% if ski.snow %}
       <div>
         <h3 class="text-sm font-bold mb-2">Snow report</h3>
-        <dl class="grid grid-cols-5 gap-2 text-center">
-          {% for key, label in [("overnight", "Overnight"), ("48h", "48 hours"), ("72h", "72 hours"), ("season", "Season"), ("base", "Base")] %}
+        <dl class="flex justify-between sm:justify-start gap-2 sm:gap-x-10">
+          {% for key, label in [("24h", "24 hours"), ("48h", "48 hours"), ("72h", "72 hours"), ("base", "Base")] %}
           {% if ski.snow[key] is defined %}
-          <div class="flex flex-col-reverse"><dt class="text-xs text-stone-600">{{ label }}</dt><dd class="text-2xl font-extrabold tabular-nums">{{ ski.snow[key] | round(1) | replace('.0', '') }}&rdquo;</dd></div>
+          <div class="flex flex-col-reverse"><dt class="text-xs text-stone-600">{{ label }}</dt><dd class="text-xl sm:text-2xl font-extrabold tabular-nums whitespace-nowrap">{{ ski.snow[key] }}&rdquo;</dd></div>
           {% endif %}
           {% endfor %}
         </dl>
@@ -51,13 +51,13 @@
     <h2 id="terry-peak-heading" class="text-base font-bold text-stone-900">Terry Peak</h2>
     {% if ski.lifts or ski.snow %}
     {% if ski.snow %}
-    <p>{% set bits = [] %}{% for key, label in [("overnight", "overnight"), ("season", "this season"), ("base", "base")] if ski.snow[key] is defined %}{% set _ = bits.append('<span class="font-bold">' ~ (ski.snow[key] | round(1) | replace('.0', '')) ~ '&rdquo;</span> ' ~ label) %}{% endfor %}{{ bits | join(' • ') | safe }}</p>
+    <p>{% set bits = [] %}{% for key, label in [("24h", "in 24 hours"), ("base", "base")] if ski.snow[key] is defined %}{% set _ = bits.append('<span class="font-bold">' ~ ski.snow[key] ~ '&rdquo;</span> ' ~ label) %}{% endfor %}{{ bits | join(' • ') | safe }}</p>
     {% endif %}
     {% if ski.lifts %}<p><span class="font-bold">{{ ski.lifts_open | length }} of {{ ski.lifts | length }}</span> lifts • <span class="font-bold">{{ ski.trails_open_count }} of {{ ski.trails | length }}</span> trails open</p>{% endif %}
     {% else %}
     <p class="text-stone-600">The ski report isn't available right now.</p>
     {% endif %}
-    <p class="sm:ml-auto flex flex-wrap gap-x-5 gap-y-1 font-semibold">{{ ext(ski.webcams, "Live web cams", "link-action") }}{{ ext(ski.source.url or "https://terrypeak.com/the-mountain/trails-lifts/", "Trails & lifts", "link-action") }}</p>
+    <p class="sm:ml-auto flex flex-wrap gap-x-5 gap-y-1 font-semibold">{{ ext(ski.webcams, "Live web cams", "link-action") }}{{ ext(ski.source.url or "https://terrypeak.com/trails-lifts", "Trails & lifts", "link-action") }}</p>
   </section>
 {% endmacro %}
 
