@@ -3,8 +3,8 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-15T03:19:48-07:00",
- "count": 72,
+ "fetched_at": "2026-12-15T23:07:31-07:00",
+ "count": 75,
  "records": [
   {
    "url": "https://www.sdpb.org/sports-rec/2026-11-15/cavaliers-second-half-comeback-secures-11aaa-title-in-late-game-thriller",
@@ -1157,6 +1157,54 @@
    "id": "792a693072c8",
    "date": "2026-12-14",
    "_first_seen": "2026-12-14"
+  },
+  {
+   "url": "https://www.sdpb.org/politics/2026-12-15/communities-across-south-dakota-facing-questions-on-data-center-regulations",
+   "title": "Communities across South Dakota facing questions on data center regulations",
+   "slug": "sdpb-communities-across-south-dakota-facing-questions-on-data-center-regulations",
+   "published": "2026-12-15",
+   "byline": "By Jackson Dircks",
+   "description": "Data centers are at the center of political discourse today. The United States is in a data center-driven race with China. But local communities are arguing over whether they want the tech giants in their backyards, and South Dakota is no different.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/b9/8d/e4977284492483a6859ba6348cae/latest-d-wave-2000-qubit-processor-25215169297.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "86afbc928bc7",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-15"
+  },
+  {
+   "url": "https://www.sdpb.org/politics/2026-12-15/secretary-of-state-elect-levels-new-allegations-against-johnson",
+   "title": "Secretary of State-elect levels new allegations against Johnson",
+   "slug": "sdpb-secretary-of-state-elect-levels-new-allegations-against-johnson",
+   "published": "2026-12-15",
+   "byline": "By SDPB News Staff",
+   "description": "The ongoing spat between outgoing Secretary of State Monae Johnson and the person replacing her, Heather Baxter, continues.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/34/32/9d0bfb704f05a5a6f3b46c9c890b/heather-baxter.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "98c8bbf5e302",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-15"
+  },
+  {
+   "url": "https://www.sdpb.org/politics/2026-12-15/rapid-city-on-track-to-pass-data-center-rules-package",
+   "title": "Rapid City on track to pass data center rules package",
+   "slug": "sdpb-rapid-city-on-track-to-pass-data-center-rules-package",
+   "published": "2026-12-15",
+   "byline": "By C.J. Keene",
+   "description": "Opponents of data center development in Rapid City appear to have lost their push for a moratorium. The first of two votes laying down ground rules for data centers is approved by the local council, and it’s one vote away from becoming policy.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/6f/d6/26b1968b47ee87fcd718ea53b0dd/bac00fed25-rapid-city-hall.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "cbe3a06b4cca",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-15"
   }
  ]
 }

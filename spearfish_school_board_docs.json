@@ -3,8 +3,8 @@
  "name": "Spearfish School Board",
  "kind": "document",
  "url": "https://www.spearfish.k12.sd.us/documents/board-of-education/board-meeting-agendas/25745609",
- "fetched_at": "2026-12-15T03:20:00-07:00",
- "count": 11,
+ "fetched_at": "2026-12-15T23:07:40-07:00",
+ "count": 12,
  "records": [
   {
    "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5977/Ssd/523a72fe-3e68-45a5-9485-d42a4958d17a/g..-November-13%2C-2023-School-Board-Audio-Minutes.mp3?disposition=inline",
@@ -161,6 +161,20 @@
    "id": "a39781b9b300",
    "date": "2026-12-14",
    "_first_seen": "2026-12-11"
+  },
+  {
+   "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5977/Ssd/10c022b5-7b01-45fc-b714-7c6e372da9bb/December-14%2C-2026-School-Board-Minutes.pdf?disposition=inline",
+   "title": "December 14, 2026 School Board Minutes",
+   "slug": "spearfish-board-minutes-december-14-2026-school-board-minutes",
+   "published": "2026-12-14",
+   "asset_type": "minutes",
+   "record_type": "document",
+   "source_label": "Spearfish School Board",
+   "kind": "document",
+   "source": "spearfish_school_board_docs",
+   "id": "bdea723c0c0d",
+   "date": "2026-12-14",
+   "_first_seen": "2026-12-15"
   }
  ]
 }

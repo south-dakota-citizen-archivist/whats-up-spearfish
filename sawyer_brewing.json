@@ -3,8 +3,8 @@
  "name": "Sawyer Brewing Co.",
  "kind": "beer",
  "url": "https://www.sawyerbrewingco.com/menu",
- "fetched_at": "2026-12-15T03:19:51-07:00",
- "count": 17,
+ "fetched_at": "2026-12-15T23:07:27-07:00",
+ "count": 16,
  "records": [
   {
    "url": "https://www.sawyerbrewingco.com/menu",
@@ -338,7 +338,7 @@
   },
   {
    "url": "https://www.sawyerbrewingco.com/menu",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/5c484d047c9327393b19dc04/d55f99f8-6ce2-4558-9926-8e4fa3807d99/cycadwebsite.jpg",
+   "image_url": "https://images.squarespace-cdn.com/content/v1/5c484d047c9327393b19dc04/6a7011dc-01c9-4f69-8421-4bed123957dd/cycadwebsite.jpg",
    "title": "Cycad Nectar IPA with pineapple & guava",
    "slug": "cycad-nectar-ipa-with-pineapple-guava",
    "category": "Hop Heads",
@@ -347,11 +347,15 @@
    "notes": "",
    "prices": [
     {
-     "price": 4.0,
+     "price": 3.0,
      "ounces": 5
     },
     {
-     "price": 8.0,
+     "price": 5.0,
+     "ounces": 10
+    },
+    {
+     "price": 7.5,
      "ounces": 16
     }
    ],
@@ -359,7 +363,7 @@
    "source_label": "Sawyer Brewing Co.",
    "kind": "beer",
    "source": "sawyer_brewing",
-   "id": "2021a88fc0d5",
+   "id": "b0377f7686b6",
    "_first_seen": "2026-12-15"
   },
   {
@@ -398,7 +402,7 @@
    "title": "Night Owl Coffee Stout",
    "slug": "night-owl-coffee-stout",
    "category": "Dark Side",
-   "description": "Dark roasted malts meld with the Night Owl coffee from Sawyer Coffee Lab to create layers of oittersweet chocolate. Full bodied and smooth with a decadent coffee aroma.",
+   "description": "Dark roasted malts meld with the Night Owl coffee from Sawyer Coffee Lab to create layers of dittersweet chocolate. Full bodied and smooth with a decadent coffee aroma.",
    "abv": "7.0%",
    "notes": "",
    "prices": [
@@ -447,28 +451,6 @@
    "source": "sawyer_brewing",
    "id": "8f629b14c88d",
    "_first_seen": "2026-11-04"
-  },
-  {
-   "url": "https://www.sawyerbrewingco.com/menu",
-   "image_url": "https://images.squarespace-cdn.com/content/v1/5c484d047c9327393b19dc04/375bf99f-ce09-4020-8c90-886312cedbfc/100ll2026.jpg",
-   "title": "100LL • 2026 Barrel Aged Stout",
-   "slug": "100ll-2026-barrel-aged-stout",
-   "category": "Dark Side",
-   "description": "Limited Release The 2026 version of 100LL is an imperial stout aged 36 months in a single barrel of Rabbit Hole Rye.",
-   "abv": "",
-   "notes": "",
-   "prices": [
-    {
-     "price": 8.0,
-     "ounces": 6
-    }
-   ],
-   "record_type": "beer",
-   "source_label": "Sawyer Brewing Co.",
-   "kind": "beer",
-   "source": "sawyer_brewing",
-   "id": "a46e9ef2c5e8",
-   "_first_seen": "2026-11-01"
   },
   {
    "url": "https://www.sawyerbrewingco.com/menu",

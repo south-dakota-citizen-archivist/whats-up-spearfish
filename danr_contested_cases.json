@@ -3,7 +3,7 @@
  "name": "SD DANR contested cases",
  "kind": "case",
  "url": "https://danr.sd.gov/public/ContestedCase.aspx",
- "fetched_at": "2026-12-15T03:19:21-07:00",
+ "fetched_at": "2026-12-15T23:07:02-07:00",
  "count": 8,
  "records": [
   {
@@ -49,22 +49,22 @@
    "url": "https://danr.sd.gov/public/ccdocs.aspx?CCID=CCID124",
    "documents": [
     {
-     "title": "Letter and Affidavit of Carla R Cushman for City of Rapid City's Second Set of Supplemental Discovery Responses",
-     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Cushman 12.4 Ltr and Affidavit.pdf",
-     "added": "2026-12-08"
+     "title": "Petitioners' Response and Objection to City of Rapid City's Motion for Partial Summary Judgment on Status of Rapid City Landfill as Type I Facility and Memorandum of Support",
+     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Dec 14 2026 Pet Resp City Motion part s.j. status LF Type I facility.pdf",
+     "added": "2026-12-15"
     },
     {
-     "title": "Affidavit of Jeff Barber in Support of City of Rapid City's Motion for Partial Summary Judgment on Status of Rapid City Landfill as a Type I Facility and City of Rapid City's Motion to Preclude Evidence on Matters Outside Scope of Contested Case",
-     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Affidavit of Jeff Barber.pdf",
-     "added": "2026-12-03"
+     "title": "Petitioners' Response and Objection to City of Rapid City's Motion for Judgment & Supporting Brief Regarding Scope of Review Under SDCL § 34A-6-1.13 & City of Rapid City's Statement of Undisputed Material Facts & Statement of Additional Material Facts",
+     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Dec 14 2026 Pet Rsp Obj City SJ Scope Rev Stmt Issues.pdf",
+     "added": "2026-12-15"
     },
     {
-     "title": "City of Rapid City's Response to Petitioners' Statement of Undisputed Material Facts and Separate Statement of Undisputed Material Facts",
-     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/City Response to Petitioners' Statement of Undisputed Material Facts and Separate Statement of Undisputed Material Facts.pdf",
-     "added": "2026-12-03"
+     "title": "Petitioners' Response and Objection to City of Rapid City's Motion to Preclude Evidence on Matters Outside Scope of Contested Case and Exhibits",
+     "url": "https://danr.sd.gov/Environment/WasteManagement/docs/RapidCityContestedCase2025/Petitioners' Response and Objection to City of Rapid City's Motion to Preclude Evidence on Matters Outside Scope of Contested Case and Exhibits.pdf",
+     "added": "2026-12-15"
     }
    ],
-   "updated": "2026-12-08",
+   "updated": "2026-12-15",
    "kind": "case",
    "record_type": "case",
    "source": "danr_contested_cases",
@@ -148,6 +148,11 @@
    "url": "https://danr.sd.gov/public/ccdocs.aspx?CCID=CCID135",
    "documents": [
     {
+     "title": "Notice of Appearance, Motion for Order Requiring Election of Participation, and Proposed Order Requiring Election of Participation - Counsel for Chief Engineer & Water Rights Program",
+     "url": "https://danr.sd.gov/wrimage/pub/2915-2_GrecoNOA_propORDERS.pdf",
+     "added": "2026-12-15"
+    },
+    {
      "title": "Letters to Un-timely Petitioners",
      "url": "https://danr.sd.gov/wrimage/pub/2914-2_2915-2_Untimely.pdf",
      "added": "2026-11-24"
@@ -156,14 +161,9 @@
      "title": "Notice of Delay of Hearing",
      "url": "https://danr.sd.gov/wrimage/pub/2915-2_Delay.pdf",
      "added": "2026-11-24"
-    },
-    {
-     "title": "Notice of Withdrawal of Petition in Opposition",
-     "url": "https://danr.sd.gov/wrimage/pub/2914-2_2915-2_PetWithdrawn.pdf",
-     "added": "2026-11-16"
     }
    ],
-   "updated": "2026-11-24",
+   "updated": "2026-12-15",
    "kind": "case",
    "record_type": "case",
    "source": "danr_contested_cases",
@@ -181,6 +181,11 @@
    "url": "https://danr.sd.gov/public/ccdocs.aspx?CCID=CCID134",
    "documents": [
     {
+     "title": "Notice of Appearance, Motion for Order Requiring Election of Participation, and Proposed Order Requiring Election of Participation - Counsel for Chief Engineer & Water Rights Program",
+     "url": "https://danr.sd.gov/wrimage/pub/2914-2_GrecoNOA_propORDERS.pdf",
+     "added": "2026-12-15"
+    },
+    {
      "title": "Letters to Un-timely Petitioners",
      "url": "https://danr.sd.gov/wrimage/pub/2914-2_2915-2_Untimely.pdf",
      "added": "2026-11-24"
@@ -189,14 +194,9 @@
      "title": "Notice of Delay of Hearing",
      "url": "https://danr.sd.gov/wrimage/pub/2914-2_Delay.pdf",
      "added": "2026-11-24"
-    },
-    {
-     "title": "Notice of Withdrawal of Petition in Opposition",
-     "url": "https://danr.sd.gov/wrimage/pub/2914-2_2915-2_PetWithdrawn.pdf",
-     "added": "2026-11-16"
     }
    ],
-   "updated": "2026-11-24",
+   "updated": "2026-12-15",
    "kind": "case",
    "record_type": "case",
    "source": "danr_contested_cases",

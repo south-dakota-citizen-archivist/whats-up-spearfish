@@ -3,8 +3,8 @@
  "name": "Spearfish MS Sports",
  "kind": "event",
  "url": "https://gobound.com/sd/schools/spearfishmiddleschool",
- "fetched_at": "2026-12-15T03:19:52-07:00",
- "count": 68,
+ "fetched_at": "2026-12-15T23:07:34-07:00",
+ "count": 69,
  "records": [
   {
    "uid": "h20260608060320795241e5fac743e4b",
@@ -1380,6 +1380,31 @@
    "date": "2027-05-01",
    "event_category": "school sports",
    "_first_seen": "2026-11-01"
+  },
+  {
+   "uid": "h20261215101329799c19378ff89ae41",
+   "url": "https://gobound.com/direct/comps/h20261215101329799c19378ff89ae41/show",
+   "title": "Boys Tennis: Pierre T.F. Riggs vs Spearfish MS (Middle School - Club)",
+   "slug": "boys-tennis-pierre-t-f-riggs-vs-spearfish-ms-middle-school-club",
+   "sport": "Boys Tennis",
+   "level": "Middle School - Club",
+   "sex": "male",
+   "description": "Middle School - Club Boys Tennis - Pierre T.F. Riggs vs Spearfish MS",
+   "start_dt": "2027-05-03T19:00:00",
+   "end_dt": "2027-05-03T23:00:00",
+   "location": "Spearfish High School High School Spartan Tennis Courts",
+   "status": "CONFIRMED",
+   "record_type": "event",
+   "source_label": "Spearfish MS Sports",
+   "kind": "event",
+   "source": "spearfish_ms_sports",
+   "id": "5531f03bd96a",
+   "start": "2027-05-03T13:00:00-06:00",
+   "end": "2027-05-03T17:00:00-06:00",
+   "all_day": false,
+   "date": "2027-05-03",
+   "event_category": "school sports",
+   "_first_seen": "2026-12-15"
   },
   {
    "uid": "h2026060805200076021752debe7ea41",
