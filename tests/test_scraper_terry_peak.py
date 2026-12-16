@@ -1,68 +1,56 @@
 """
 tests/test_scraper_terry_peak.py
 
-Terry Peak's snow report and lift and trail status, read from the icons and
-numbers on its pages.
+Terry Peak's snow report and lift and trail status, read from its pages as they were on
+December 16, 2026.
 """
 
 from __future__ import annotations
 
+from collections import Counter
+from pathlib import Path
+
 from scrapers.sources.terry_peak import parse_snow, parse_status
+from sitegen.pages import inches
 
-ICON = "https://terrypeak.com/wp-content/themes/terrypeak/dist/img/icons/icon-{}.svg"
-
-SNOW = """
-<section class="slice o-snow-report"><div class="o-snow-report__row">
-  <div class="o-snow-report__row-item"><div class="o-snow-report__inches">3&rdquo;</div>
-    <div class="o-snow-report__text">Overnight</div></div>
-  <div class="o-snow-report__row-item"><div class="o-snow-report__inches">5&rdquo;</div>
-    <div class="o-snow-report__text">48 Hours</div></div>
-  <div class="o-snow-report__row-item"><div class="o-snow-report__inches">7&rdquo;</div>
-    <div class="o-snow-report__text">72 Hours</div></div>
-  <div class="o-snow-report__row-item">
-    <div class="mb-1"><strong>41&quot;</strong> Season Snow Accumulation</div>
-    <div class=""><strong>18&quot;</strong> Base Depth</div></div>
-</div></section>
-<div class="o-weather-sidebar__snow"><div class="o-weather-sidebar__snow-inch">9&rdquo;</div>
-  <span class="o-weather-sidebar__small-text">Overnight</span></div>
-"""
+FIXTURES = Path(__file__).parent / "fixtures"
 
 
-def _row(name, *icons, condition=()):
-    imgs = "".join(f'<img src="{ICON.format(i)}">' for i in icons)
-    cond = "".join(f'<img src="{ICON.format(i)}">' for i in condition)
-    return (f'<div class="o-status__table-row js-trails-item"><div class="o-status__table-column">{imgs}'
-            f'<span class="o-status__table-column-text"> {name} </span></div>'
-            f'<div class="o-status__table-column">{cond}</div></div>')  # fmt: skip
+def test_snow_report_keeps_ranges():
+    assert parse_snow((FIXTURES / "terry_peak_snow.html").read_text()) == {
+        "24h": [5.0, 6.0],
+        "48h": [5.0, 6.0],
+        "72h": [5.0, 6.0],
+        "base": [12.0, 24.0],
+    }
 
 
-STATUS = f"""
-<div id="liftStatus"><div class="o-status__table">
-  <div class="o-status__table-row"><div class="o-status__table-column"><img src="{ICON.format("open")}">
-    <span class="o-status__table-column-text"> Stewart Lift</span></div>
-    <div class="o-status__table-column"><img src="{ICON.format("triple")}"></div></div>
-  <div class="o-status__table-row"><div class="o-status__table-column"><img src="{ICON.format("closed")}">
-    <span class="o-status__table-column-text">Kussy Express</span></div>
-    <div class="o-status__table-column"><img src="{ICON.format("quad")}"></div></div>
-</div></div>
-<div class="js-trails-container">
-  {_row("Stewart Slope", "open", "beginner", condition=("groomed", "snow"))}
-  {_row("Holy Terror", "closed", "advanced")}
-</div>
-"""
-
-
-def test_snow_report_takes_the_full_report_first():
-    assert parse_snow(SNOW) == {"overnight": 3.0, "48h": 5.0, "72h": 7.0, "season": 41.0, "base": 18.0}
+def test_snow_report_with_single_figures():
+    item = '<div class="item"><div class="label">{}</div><div class="value">{}</div></div>'
+    page = f"""<section class="stats_temp">{item.format("New Snow (24H)", '0"')}{item.format("Last 48hr", '2.5"')}
+        {item.format("Last 72hr", "")}{item.format("Stewart Slope Temp", "17°F")}</section>"""
+    assert parse_snow(page) == {"24h": 0.0, "48h": 2.5}
 
 
 def test_lifts_and_trails():
-    status = parse_status(STATUS)
+    status = parse_status((FIXTURES / "terry_peak_status.html").read_text())
     assert status["lifts"] == [
         {"name": "Stewart Lift", "open": True, "type": "triple chair"},
+        {"name": "Snow Carpet", "open": True, "type": "surface lift"},
+        {"name": "Surprise Express", "open": True, "type": "high-speed quad"},
         {"name": "Kussy Express", "open": False, "type": "high-speed quad"},
+        {"name": "Coeur Wharf Express", "open": False, "type": "high-speed quad"},
     ]
-    assert status["trails"] == [
-        {"name": "Stewart Slope", "open": True, "difficulty": "beginner", "conditions": ["groomed", "snowmaking"]},
-        {"name": "Holy Terror", "open": False, "difficulty": "advanced", "conditions": []},
-    ]
+    trails = {t["name"]: t for t in status["trails"]}
+    assert len(status["trails"]) == len(trails) == 29  # the snow report page says 5/29 open
+    assert [t["name"] for t in status["trails"] if t["open"]] == [
+        "Stewart Slope", "Little Phil", "Snowstorm", "Welcome", "Surprise",
+    ]  # fmt: skip
+    assert Counter(t["difficulty"] for t in status["trails"]) == {"beginner": 6, "intermediate": 11, "advanced": 12}
+    assert trails["Stewart Slope"]["conditions"] == ["groomed"]
+    assert trails["Kussy"]["conditions"] == ["snowmaking"]
+    assert trails["Ricky's Run"]["conditions"] == []
+
+
+def test_inches():
+    assert [inches(n) for n in (0.0, 2.5, [5.0, 6.0])] == ["0", "2.5", "5–6"]
