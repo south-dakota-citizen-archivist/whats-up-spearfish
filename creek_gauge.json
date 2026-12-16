@@ -3,7 +3,7 @@
  "name": "Spearfish Creek gauge (USGS)",
  "kind": "gauge",
  "url": "https://waterdata.usgs.gov/monitoring-location/USGS-06431500/",
- "fetched_at": "2026-12-16T14:48:24-07:00",
+ "fetched_at": "2026-12-16T14:52:53-07:00",
  "data": {
   "current": {
    "cfs": 46,
