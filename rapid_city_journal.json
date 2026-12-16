@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-16T05:54:50-07:00",
- "count": 168,
+ "fetched_at": "2026-12-16T12:47:16-07:00",
+ "count": 172,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_58a4ee17-2211-5cf7-83bf-5252e074c268.html",
@@ -2525,6 +2525,66 @@
    "id": "56695673a122",
    "date": "2026-12-14",
    "_first_seen": "2026-12-15"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/education/article_8d9e4f4a-e1fb-4f38-af48-bdb03139dcd0.html",
+   "title": "Board of Regents approves new aerospace engineering master's degree at SD Mines",
+   "slug": "rapid-city-journal-board-of-regents-approves-new-aerospace-engineering-master-s",
+   "published": "2026-12-15",
+   "byline": "South Dakota Mines",
+   "description": "The South Dakota Board of Regents voted Thursday, Dec. 10, to approve the creation of a new master's degree in aerospace engineering at South Dakota Mines, expanding educational opportunities for students interested in pursuing careers in one of the nation's fastest-growing and innovative industries.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "da49677929d3",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/government-politics/article_e5dcb12e-f500-47ba-9643-15eae186741f.html",
+   "title": "‘A new chapter’: Pennco Commissioners Rossknecht and Drewes bid farewell",
+   "slug": "rapid-city-journal-a-new-chapter-pennco-commissioners-rossknecht-and-drewes-bid",
+   "published": "2026-12-15",
+   "byline": "MADISON WILLIS<br>Journal staff",
+   "description": "After eight years of public service, Pennington County Commissioners Ron Rossknecht (District 1) and Gary Drewes (District 5) bid farewell during their final commission meeting before the new year brings new commissioners. The pair earned praise from fellow commissioners for their professionalism, temperament and emotional intelligence.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "3347bfecd3aa",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_a9696ae9-f860-488d-9112-7220067f1b82.html",
+   "title": "Rapid City man points fake gun at state trooper, receives suspended sentence",
+   "slug": "rapid-city-journal-rapid-city-man-points-fake-gun-at-state-trooper-receives",
+   "published": "2026-12-15",
+   "byline": "MADISON WILLIS<br>Journal staff",
+   "description": "After pointing a fake gun at law enforcement while on a motorcycle, a Rapid City man was sentenced to five-years in prison, all suspended.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "4df3df95fb30",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/education/article_b509109b-2fd8-42b9-b1ea-446b999a707c.html",
+   "title": "Lakota book festival to be held in conjunction with LNI",
+   "slug": "rapid-city-journal-lakota-book-festival-to-be-held-in-conjunction-with-lni",
+   "published": "2026-12-15",
+   "byline": "<p>TANYA MANUS</p><p>Journal staff</p>",
+   "description": "Olympic gold medalist Billy Mills and Oglala Lakota actor Mo Brings Plenty will headline the second annual “Lakota Voices of the Land” Book Festival in Rapid City. The festival is held in conjunction with the 49th annual Lakota Nation Invitational .",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "af6845d11509",
+   "date": "2026-12-15",
+   "_first_seen": "2026-12-16"
   }
  ]
 }

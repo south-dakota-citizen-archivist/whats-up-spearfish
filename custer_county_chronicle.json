@@ -3,8 +3,8 @@
  "name": "Custer County Chronicle",
  "kind": "news",
  "url": "https://custercountychronicle.com",
- "fetched_at": "2026-12-16T05:54:52-07:00",
- "count": 29,
+ "fetched_at": "2026-12-16T12:47:19-07:00",
+ "count": 32,
  "records": [
   {
    "url": "https://custercountychronicle.com/content/sales-tax-bridge-repair-top-agenda",
@@ -440,6 +440,51 @@
    "id": "f4f2dd1d03c6",
    "date": "2026-12-09",
    "_first_seen": "2026-12-10"
+  },
+  {
+   "url": "https://custercountychronicle.com/content/governor-rhoden-gives-optimistic-budget-address",
+   "title": "Governor Rhoden gives optimistic budget address",
+   "slug": "custer-county-chronicle-governor-rhoden-gives-optimistic-budget-address",
+   "published": "2026-12-16",
+   "byline": "",
+   "description": "",
+   "record_type": "news",
+   "source_label": "Custer County Chronicle",
+   "kind": "news",
+   "source": "custer_county_chronicle",
+   "id": "165ffed77930",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://custercountychronicle.com/content/vandals-strike-wilderness-area",
+   "title": "Vandals strike at wilderness area",
+   "slug": "custer-county-chronicle-vandals-strike-at-wilderness-area",
+   "published": "2026-12-16",
+   "byline": "",
+   "description": "",
+   "record_type": "news",
+   "source_label": "Custer County Chronicle",
+   "kind": "news",
+   "source": "custer_county_chronicle",
+   "id": "8b3537b20cab",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://custercountychronicle.com/content/give-less-irs-and-more-local-schools",
+   "title": "Give less to IRS and more to local schools",
+   "slug": "custer-county-chronicle-give-less-to-irs-and-more-to-local-schools",
+   "published": "2026-12-16",
+   "byline": "",
+   "description": "",
+   "record_type": "news",
+   "source_label": "Custer County Chronicle",
+   "kind": "news",
+   "source": "custer_county_chronicle",
+   "id": "7cddb7f51bbb",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-16"
   }
  ]
 }
