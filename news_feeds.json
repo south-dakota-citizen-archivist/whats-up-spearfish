@@ -3,24 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-15T17:47:35-07:00",
+ "fetched_at": "2026-12-16T05:54:50-07:00",
  "count": 81,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/15/insufficient-wellness-funding-is-a-common-hurdle-in-supporting-native-students-researchers-find/",
-   "title": "Insufficient wellness funding is a common hurdle in supporting Native students, researchers find",
-   "slug": "south-dakota-searchlight-insufficient-wellness-funding-is-a-common-hurdle-in",
-   "published": "2026-11-15",
-   "byline": "Meghan O'Brien",
-   "description": "The need for mental health and other wellness services among Native American students outpaces what’s available with existing funding, according to data collected earlier this year and presented recently to South Dakota educators. Dorothy Aguilera-Black Bear and Brooke Rumper, of the Central Comprehensive Center, asked South Dakota principals whose schools have at least one Native [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "aa02a5edc19a",
-   "date": "2026-11-15",
-   "_first_seen": "2026-11-15"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/16/black-hills-corp-northwestern-energy-complete-merger-to-create-15-billion-company/",
    "title": "Black Hills Corp., NorthWestern Energy complete merger to create $15 billion company",
@@ -577,21 +562,6 @@
    "_first_seen": "2026-11-30"
   },
   {
-   "url": "https://www.sdnewswatch.org/fact-brief-average-thanksgiving-gas-prices/",
-   "title": "Fact brief: Were average Thanksgiving gas prices the highest in history?",
-   "slug": "sd-newswatch-fact-brief-were-average-thanksgiving-gas-prices-the-highest-in",
-   "published": "2026-12-01",
-   "byline": "Emily DeCock",
-   "description": "Holiday travel keeps prices top-of-mind for drivers.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "127ef97a0fa2",
-   "date": "2026-12-01",
-   "_first_seen": "2026-12-01"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/01/south-dakotas-second-safe-haven-baby-box-installed-in-sioux-falls/",
    "title": "South Dakota’s second Safe Haven Baby Box installed in Sioux Falls",
    "slug": "south-dakota-searchlight-south-dakotas-second-safe-haven-baby-box-installed-in",
@@ -635,6 +605,21 @@
    "id": "83d0f9e7a87b",
    "date": "2026-12-01",
    "_first_seen": "2026-11-30"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-average-thanksgiving-gas-prices/",
+   "title": "Fact brief: Were average Thanksgiving gas prices the highest in history?",
+   "slug": "sd-newswatch-fact-brief-were-average-thanksgiving-gas-prices-the-highest-in",
+   "published": "2026-12-01",
+   "byline": "Emily DeCock",
+   "description": "Holiday travel keeps prices top-of-mind for drivers.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "127ef97a0fa2",
+   "date": "2026-12-01",
+   "_first_seen": "2026-12-01"
   },
   {
    "url": "https://www.sdnewswatch.org/south-dakota-missouri-river-pipeline-congress/",
@@ -1220,6 +1205,21 @@
    "id": "8ca3433ef8ff",
    "date": "2026-12-15",
    "_first_seen": "2026-12-15"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-cycle-of-abuse/",
+   "title": "The cycle of abuse",
+   "slug": "sd-newswatch-the-cycle-of-abuse",
+   "published": "2026-12-16",
+   "byline": "Megan Luther",
+   "description": "South Dakota man charged with 37 domestic violence cases repeatedly set free.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "589cb4ea8a66",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-16"
   }
  ]
 }
