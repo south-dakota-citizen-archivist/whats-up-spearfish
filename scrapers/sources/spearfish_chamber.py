@@ -4,122 +4,79 @@ scrapers/sources/spearfish_chamber.py
 Spearfish Chamber of Commerce events calendar.
 https://business.spearfishchamber.org/events/calendar/
 
-Monthly calendar pages contain day cells with links to event detail pages.
-We fetch the current month + next month, collect all detail URLs, then fetch
-each detail page to extract time, location, description, and fees.
+The Chamber's RSS feeds (the next ten events, the newly added ones and the featured ones)
+say which events there are, and each event's calendar file (.ics) has its times, place and
+description. Upcoming events already stored are read again on every run, so a changed time
+comes through and an event the Chamber has taken down is dropped.
 """
 
 from __future__ import annotations
 
+import html
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
+from xml.etree import ElementTree
 
-from bs4 import BeautifulSoup
-
-from scrapers import net
+from scrapers import dates, net
 from scrapers.base import BaseScraper
 from scrapers.utils import make_slug
 
 BASE_URL = "https://business.spearfishchamber.org"
-CALENDAR_URL = f"{BASE_URL}/events/calendar"
-_HEADERS = {"User-Agent": net.USER_AGENT}
+FEED_URL = f"{BASE_URL}/Feed/rss/{{name}}.rss"
+FEEDS = ("UpcomingEvents", "NewEvents", "FeaturedEvents")
+ICS_URL = f"{BASE_URL}/events/ical/{{page}}.ics"
 
-_TIME_SEP_RE = re.compile(r"\s*[-–]\s*")
-
-
-def _get_soup(url: str) -> BeautifulSoup:
-    resp = net.get(url, headers=_HEADERS, timeout=20)
-    resp.raise_for_status()
-    return BeautifulSoup(resp.text, "html.parser")
+_ESCAPED_RE = re.compile(r"\\(.)")
 
 
-def _collect_month_events(year: int, month: int) -> list[tuple[str, str, str]]:
-    """Return list of (date_str, detail_url, link_title) from one month's calendar page."""
-    url = f"{CALENDAR_URL}/{year:04d}-{month:02d}-01"
-    soup = _get_soup(url)
-    results: list[tuple[str, str, str]] = []
-
-    for cell in soup.select("td.gz-cal-days"):
-        day_div = cell.select_one("div.gz-cal-day")
-        if not day_div:
-            continue
-
-        # Extract date from the day number link: href="/events/index/YYYY-MM-DD"
-        day_link = day_div.select_one("a[href]")
-        if not day_link:
-            continue
-        href = day_link["href"]
-        m = re.search(r"/events/index/(\d{4}-\d{2}-\d{2})", href)
-        if not m:
-            continue
-        date_str = m.group(1)
-
-        for event_link in cell.select("li.gz-cal-event a[href]"):
-            detail_href = event_link["href"]
-            if not detail_href.startswith("http"):
-                detail_href = BASE_URL + detail_href
-            # Strip calendarMonth query param so URL is stable for dedup
-            detail_href = detail_href.split("?")[0]
-            link_title = event_link.get_text(strip=True)
-            results.append((date_str, detail_href, link_title))
-
-    return results
+def event_id(url: str) -> str:
+    """The number an event's address ends with. The rest of the address is made from its title."""
+    m = re.search(r"-(\d+)$", url)
+    return m.group(1) if m else url
 
 
-def _parse_detail(date_str: str, url: str, link_title: str = "") -> dict | None:
-    """Fetch and parse one event detail page; return normalized dict or None."""
-    try:
-        soup = _get_soup(url)
-    except Exception:
+def feed_urls(xml: bytes) -> list[str]:
+    """The event pages a feed links to."""
+    links = [(link.text or "").strip().split("?")[0] for link in ElementTree.fromstring(xml).iterfind(".//item/link")]
+    return [url for url in links if "/events/details/" in url]
+
+
+def _unescape(text: str) -> str:
+    text = _ESCAPED_RE.sub(lambda m: " " if m.group(1) in "nN" else m.group(1), text)
+    return html.unescape(text).strip()
+
+
+def _moment(value: str) -> date | datetime | None:
+    """'20261205' → a date, '20261205T160000Z' → a Mountain Time datetime."""
+    if re.fullmatch(r"\d{8}", value):
+        return datetime.strptime(value, "%Y%m%d").date()
+    return dates.parse(value)
+
+
+def parse_ics(text: str, url: str) -> dict | None:
+    """One event's calendar file, as a record."""
+    fields: dict[str, str] = {}
+    for line in re.sub(r"\r?\n[ \t]", "", text).splitlines():  # long lines are folded
+        name, _, value = line.partition(":")
+        fields.setdefault(name.split(";")[0], value)
+    title, start = _unescape(fields.get("SUMMARY", "")), _moment(fields.get("DTSTART", ""))
+    if not title or start is None:
         return None
-
-    title_el = soup.select_one(".gz-pagetitle")
-    title = title_el.get_text(strip=True) if title_el else link_title
-    if not title:
-        return None
-
-    # Time range — e.g. "8:30 AM - 10:00 AM MDT"
-    time_el = soup.select_one(".gz-details-time")
-    time_str = time_el.get_text(" ", strip=True) if time_el else ""
-
-    # Build ISO start_dt by combining the calendar date with start time
-    start_dt = date_str
-    end_time_str = ""
-    if time_str:
-        # Capture trailing timezone label (e.g. "MDT", "MST") before splitting
-        tz_match = re.search(r"\s+([A-Z]{2,4})$", time_str)
-        tz_suffix = f" {tz_match.group(1)}" if tz_match else ""
-        clean = re.sub(r"\s+[A-Z]{2,4}$", "", time_str)
-        parts = _TIME_SEP_RE.split(clean)
-        start_dt = f"{date_str} {parts[0].strip()}{tz_suffix}" if parts[0].strip() else date_str
-        if len(parts) > 1:
-            end_time_str = f"{date_str} {parts[1].strip()}{tz_suffix}"
-
-    location_el = soup.select_one(".gz-event-location p")
-    location = location_el.get_text(" ", strip=True) if location_el else ""
-
-    fees_el = soup.select_one(".gz-event-fees p")
-    fees = fees_el.get_text(" ", strip=True) if fees_el else ""
-
-    desc_el = soup.select_one(".gz-event-description p, .gz-event-description .col")
-    description = desc_el.get_text(" ", strip=True) if desc_el else ""
-    # Strip leading "Description" label if present
-    if description.startswith("Description"):
-        description = description[len("Description") :].strip()
-
-    website_el = soup.select_one(".gz-event-website a[href]")
-    website = website_el["href"] if website_el else ""
-
+    end = _moment(fields.get("DTEND", ""))
+    if isinstance(start, datetime):
+        # open for days or weeks: the times are the first day's opening and the last day's close
+        if isinstance(end, datetime) and end - start >= timedelta(days=1):
+            start, end = start.date(), end.date()
+    elif end:
+        end = max(start, end - timedelta(days=1))  # an all-day event's end is the day after it
     return {
         "url": url,
         "title": title,
         "slug": make_slug(title),
-        "start_dt": start_dt,
-        "end_dt": end_time_str,
-        "location": location,
-        "fees": fees,
-        "description": description,
-        "website": website,
+        "start_dt": dates.iso(start),
+        "end_dt": dates.iso(end),
+        "location": _unescape(fields.get("LOCATION", "")),
+        "description": _unescape(fields.get("DESCRIPTION", "")),
         "record_type": "event",
         "source_label": "Spearfish Chamber",
     }
@@ -133,23 +90,32 @@ class SpearfishChamber(BaseScraper):
     category = "community"
     dedup_key = "url"
 
-    def scrape(self) -> list[dict]:
-        today = date.today()
-        next_month = (today.replace(day=1) + timedelta(days=32)).replace(day=1)
-        months = [(today.year, today.month), (next_month.year, next_month.month)]
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        #: Stored events that were taken down, or whose address changed with their title.
+        self.gone: set[str] = set()
 
-        seen: set[str] = set()
-        candidates: list[tuple[str, str, str]] = []
-        for year, month in months:
-            for date_str, url, link_title in _collect_month_events(year, month):
-                if url not in seen:
-                    seen.add(url)
-                    candidates.append((date_str, url, link_title))
+    def load_existing(self) -> list[dict]:
+        return [r for r in super().load_existing() if r.get("url") not in self.gone]
+
+    def scrape(self) -> list[dict]:
+        today = dates.today().isoformat()
+        stored = [r["url"] for r in self.load_existing() if (r.get("end") or r["date"])[:10] >= today]
+        listed = []
+        for name in FEEDS:
+            resp = net.get(FEED_URL.format(name=name), timeout=20)
+            resp.raise_for_status()
+            listed += feed_urls(resp.content)
+        urls = {event_id(url): url for url in stored + listed}  # a listed address replaces a stored one
+        self.gone = set(stored) - set(urls.values())
 
         records = []
-        for date_str, url, link_title in candidates:
-            record = _parse_detail(date_str, url, link_title)
-            if record:
+        for url in urls.values():
+            resp = net.get(ICS_URL.format(page=url.rsplit("/", 1)[-1]), timeout=20)
+            if resp.status_code == 404:
+                self.gone.add(url)
+                continue
+            resp.raise_for_status()
+            if record := parse_ics(resp.text, url):
                 records.append(record)
-
         return records

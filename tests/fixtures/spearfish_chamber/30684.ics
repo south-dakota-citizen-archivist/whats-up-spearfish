@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChamberMaster//Event Calendar 2.0//EN
+METHOD:PUBLISH
+X-PUBLISHED-TTL:P3D
+REFRESH-INTERVAL:P3D
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+SUMMARY:Dinosaur Museum- 12 Days of Christmas
+DESCRIPTION:Join the Dinosaur of the Hell Creek Museum for their 12 Days of Christmas with an Online Fossil Auction each day.
+X-ALT-DESC;FMTTYPE=text/html:Join the Dinosaur of the Hell Creek Museum for their 12 Days of Christmas with an Online Fossil Auction each day.&nbsp\;
+LOCATION:11324 US-212\, Belle Fourche\, SD 57717
+UID:e.2381.30684
+SEQUENCE:3
+DTSTAMP:20261216T212340Z
+URL:https://business.spearfishchamber.org/events/details/dinosaur-museum-12-days-of-christmas-30684
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChamberMaster//Event Calendar 2.0//EN
+METHOD:PUBLISH
+X-PUBLISHED-TTL:P3D
+REFRESH-INTERVAL:P3D
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+SUMMARY:Art of Silversmithing
+DESCRIPTION:Learn the basics of this classic art form! Make a Sterling Silver Ring\, practice soldering\, stamping\, add texture and even set a beautiful gemstone! Only 2 students per 3 hour class. No experience necessary. Visit www.9t9designs.com to view projects and jewelry. NOTE: Additional $175 fee paid to instructor at class for materials. Adults & youth over 16 with a participating adult are welcome.
+X-ALT-DESC;FMTTYPE=text/html:Learn the basics of this classic art form! Make a Sterling Silver Ring\, practice soldering\, stamping\, add texture and even set a beautiful gemstone! Only 2 students per 3 hour class. No experience necessary. Visit www.9t9designs.com to view projects and jewelry. NOTE: Additional $175 fee paid to instructor at class for materials. Adults &amp\; youth over 16 with a participating adult are welcome.
+LOCATION:9t9 Studios\; 329 W Grant St\, Spearfish\, SD 57783
+UID:e.2381.30847
+SEQUENCE:3
+DTSTAMP:20261216T212347Z
+URL:https://business.spearfishchamber.org/events/details/art-of-silversmithing-12-05-2026-30847
+END:VEVENT
+
+END:VCALENDAR

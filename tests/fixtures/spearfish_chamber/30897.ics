@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChamberMaster//Event Calendar 2.0//EN
+METHOD:PUBLISH
+X-PUBLISHED-TTL:P3D
+REFRESH-INTERVAL:P3D
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+DTSTART:20261205T160000Z
+DTEND:20261219T230000Z
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+SUMMARY:Christmas Shoppers Village
+DESCRIPTION:Shop local this holiday season. Find one-of-a-kind gifts from local artists and makers. Tuesday - Saturday: 9:00 am - 4:00 pm Sunday: 1:00 pm - 4:00 pm
+X-ALT-DESC;FMTTYPE=text/html:Shop local this holiday season. Find one-of-a-kind gifts from local artists and makers. Tuesday - Saturday: 9:00 am - 4:00 pm Sunday: 1:00 pm - 4:00 pm
+LOCATION:High Plains Western Heritage Center and Museum 825 Heritage Dr. Spearfish\, SD 57783
+UID:e.2381.30897
+SEQUENCE:3
+DTSTAMP:20261216T212345Z
+URL:https://business.spearfishchamber.org/events/details/christmas-shoppers-village-12-05-2026-30897
+END:VEVENT
+
+END:VCALENDAR
