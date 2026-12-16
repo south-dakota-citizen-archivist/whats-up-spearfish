@@ -3,25 +3,9 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-15T23:07:31-07:00",
+ "fetched_at": "2026-12-16T14:23:45-07:00",
  "count": 75,
  "records": [
-  {
-   "url": "https://www.sdpb.org/sports-rec/2026-11-15/cavaliers-second-half-comeback-secures-11aaa-title-in-late-game-thriller",
-   "title": "Cavaliers second half comeback secures 11AAA title in late-game thriller",
-   "slug": "sdpb-cavaliers-second-half-comeback-secures-11aaa-title-in-late-game-thriller",
-   "published": "2026-11-15",
-   "byline": "By Jackson Dircks",
-   "description": "The Sioux Falls Jefferson Cavaliers are state champions once again. The 11AAA Championship game was a thriller with turnovers, explosive offenses and a late-game comeback to put the Cavaliers on top.<br/><br/>The game was within two points with a minute and a half to play, but Jefferson pulled away in that time to seal the deal, 42-26.",
-   "image_url": "https://static.npr.production.npr.brightspot.cloud/d1/43/69b5358c4ad2a6aad4e0ea30e809/untitled-design-48.jpg",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "29ecc7798f5e",
-   "date": "2026-11-15",
-   "_first_seen": "2026-11-15"
-  },
   {
    "url": "https://www.sdpb.org/politics/2026-11-16/tensions-mount-as-residents-urge-rapid-city-council-to-act-on-data-centers",
    "title": "Tensions mount as residents urge Rapid City Council to act on data centers",
@@ -1165,7 +1149,7 @@
    "published": "2026-12-15",
    "byline": "By Jackson Dircks",
    "description": "Data centers are at the center of political discourse today. The United States is in a data center-driven race with China. But local communities are arguing over whether they want the tech giants in their backyards, and South Dakota is no different.",
-   "image_url": "https://npr-brightspot.s3.amazonaws.com/b9/8d/e4977284492483a6859ba6348cae/latest-d-wave-2000-qubit-processor-25215169297.jpg",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/c1/1d/3b4ab4ef4c74afaa197912159295/dsc-7138.JPG",
    "record_type": "news",
    "source_label": "SDPB",
    "kind": "news",
@@ -1205,6 +1189,22 @@
    "id": "cbe3a06b4cca",
    "date": "2026-12-15",
    "_first_seen": "2026-12-15"
+  },
+  {
+   "url": "https://www.sdpb.org/arts-life/2026-12-16/musicians-fundraise-to-establish-music-library-for-rapid-city-students",
+   "title": "Musicians fundraise to establish music library for Rapid City students",
+   "slug": "sdpb-musicians-fundraise-to-establish-music-library-for-rapid-city-students",
+   "published": "2026-12-16",
+   "byline": "By C.J. Keene",
+   "description": "A cold Black Hills day was warmed up by acoustic music in the rustic lobby of the Hotel Alex Johnson, but this isn’t a story about the man holding the guitar. It’s about ensuring all aspiring musicians have equal access to the tools of the trade.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/84/a7/737da4334e17acd761ab59b3ce34/image-2026-12-16t110002-526.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "86e33bf8e4fe",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-16"
   }
  ]
 }

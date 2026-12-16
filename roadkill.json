@@ -3,7 +3,7 @@
  "name": "Wildlife carcass pickups",
  "kind": "stats",
  "url": "https://dot.sd.gov/",
- "fetched_at": "2026-12-15T23:08:26-07:00",
+ "fetched_at": "2026-12-16T14:24:40-07:00",
  "data": {
   "layer": "https://services1.arcgis.com/PwrabBhZHUggYYSp/ArcGIS/rest/services/service_45cc7abd52f846ce8ad10dba811a5535/FeatureServer/0",
   "bbox": {
@@ -5915,18 +5915,18 @@
     "parentglobalid": "",
     "photos": [
      {
-      "id": 17656,
-      "name": "Picture1-20261127-215853.jpg",
-      "type": "image/jpeg",
-      "size": 54384,
-      "keywords": "Picture1"
-     },
-     {
       "id": 17657,
       "name": "Picture2-20261127-215859.jpg",
       "type": "image/jpeg",
       "size": 50719,
       "keywords": "Picture2"
+     },
+     {
+      "id": 17656,
+      "name": "Picture1-20261127-215853.jpg",
+      "type": "image/jpeg",
+      "size": 54384,
+      "keywords": "Picture1"
      }
     ]
    },
@@ -49381,18 +49381,18 @@
     "parentglobalid": "",
     "photos": [
      {
-      "id": 12564,
-      "name": "Picture2-20260819-201330.jpg",
-      "type": "image/jpeg",
-      "size": 88987,
-      "keywords": "Picture2"
-     },
-     {
       "id": 12563,
       "name": "Picture1-20260819-201305.jpg",
       "type": "image/jpeg",
       "size": 77114,
       "keywords": "Picture1"
+     },
+     {
+      "id": 12564,
+      "name": "Picture2-20260819-201330.jpg",
+      "type": "image/jpeg",
+      "size": 88987,
+      "keywords": "Picture2"
      }
     ]
    },

@@ -3,249 +3,9 @@
  "name": "City of Spearfish",
  "kind": "document",
  "url": "https://spearfishsd.portal.civicclerk.com/",
- "fetched_at": "2026-12-15T23:07:33-07:00",
- "count": 86,
+ "fetched_at": "2026-12-16T14:23:49-07:00",
+ "count": 84,
  "records": [
-  {
-   "event_id": 2194,
-   "event_name": "City Council Study Session",
-   "category": "City Council",
-   "start_dt": "2026-09-16T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2194",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/607614c315.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2194/media",
-   "chapters": [
-    {
-     "id": 5713,
-     "t": 2306,
-     "title": "1. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5714,
-     "t": 2346,
-     "title": "2. Review City Council Agenda.",
-     "sub": false
-    },
-    {
-     "id": 5715,
-     "t": 2346,
-     "title": "2.A. Review the City Council Agenda for September 21, 2026.",
-     "sub": true
-    },
-    {
-     "id": 5716,
-     "t": 3246,
-     "title": "3. Items for Discussion",
-     "sub": false
-    },
-    {
-     "id": 5717,
-     "t": 3256,
-     "title": "3.A. Review of plans for library carpet and furniture replacement.",
-     "sub": true
-    },
-    {
-     "id": 5718,
-     "t": 3768,
-     "title": "4. Public Comment",
-     "sub": false
-    },
-    {
-     "id": 5719,
-     "t": 3781,
-     "title": "5. Departmental Discussion",
-     "sub": false
-    },
-    {
-     "id": 5720,
-     "t": 3565,
-     "title": "5.A. Safety Stand Down Day.",
-     "sub": true
-    },
-    {
-     "id": 5721,
-     "t": 4136,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/2194/files/agenda/8862",
-   "title": "City Council Study Session Agenda 9/16/2026",
-   "doc_type": "Agenda",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2194/files/agenda/8862",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "b84efb8498bf",
-   "published": "2026-09-16T16:15:00-06:00",
-   "date": "2026-09-16",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 2194,
-   "event_name": "City Council Study Session",
-   "category": "City Council",
-   "start_dt": "2026-09-16T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2194",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/607614c315.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2194/media",
-   "chapters": [
-    {
-     "id": 5713,
-     "t": 2306,
-     "title": "1. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5714,
-     "t": 2346,
-     "title": "2. Review City Council Agenda.",
-     "sub": false
-    },
-    {
-     "id": 5715,
-     "t": 2346,
-     "title": "2.A. Review the City Council Agenda for September 21, 2026.",
-     "sub": true
-    },
-    {
-     "id": 5716,
-     "t": 3246,
-     "title": "3. Items for Discussion",
-     "sub": false
-    },
-    {
-     "id": 5717,
-     "t": 3256,
-     "title": "3.A. Review of plans for library carpet and furniture replacement.",
-     "sub": true
-    },
-    {
-     "id": 5718,
-     "t": 3768,
-     "title": "4. Public Comment",
-     "sub": false
-    },
-    {
-     "id": 5719,
-     "t": 3781,
-     "title": "5. Departmental Discussion",
-     "sub": false
-    },
-    {
-     "id": 5720,
-     "t": 3565,
-     "title": "5.A. Safety Stand Down Day.",
-     "sub": true
-    },
-    {
-     "id": 5721,
-     "t": 4136,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/2194/files/agenda-packet/8870",
-   "title": "City Council Study Session Packet 9/21/2026",
-   "doc_type": "Agenda Packet",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2194/files/agenda-packet/8870",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "417dcfc9564c",
-   "published": "2026-09-16T16:15:00-06:00",
-   "date": "2026-09-16",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 2194,
-   "event_name": "City Council Study Session",
-   "category": "City Council",
-   "start_dt": "2026-09-16T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2194",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/607614c315.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2194/media",
-   "chapters": [
-    {
-     "id": 5713,
-     "t": 2306,
-     "title": "1. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5714,
-     "t": 2346,
-     "title": "2. Review City Council Agenda.",
-     "sub": false
-    },
-    {
-     "id": 5715,
-     "t": 2346,
-     "title": "2.A. Review the City Council Agenda for September 21, 2026.",
-     "sub": true
-    },
-    {
-     "id": 5716,
-     "t": 3246,
-     "title": "3. Items for Discussion",
-     "sub": false
-    },
-    {
-     "id": 5717,
-     "t": 3256,
-     "title": "3.A. Review of plans for library carpet and furniture replacement.",
-     "sub": true
-    },
-    {
-     "id": 5718,
-     "t": 3768,
-     "title": "4. Public Comment",
-     "sub": false
-    },
-    {
-     "id": 5719,
-     "t": 3781,
-     "title": "5. Departmental Discussion",
-     "sub": false
-    },
-    {
-     "id": 5720,
-     "t": 3565,
-     "title": "5.A. Safety Stand Down Day.",
-     "sub": true
-    },
-    {
-     "id": 5721,
-     "t": 4136,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/2194/files/minutes/8883",
-   "title": "Updated City Council Study Session Minutes 9/16/2026",
-   "doc_type": "Minutes",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2194/files/minutes/8883",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "1ce4ef78abdb",
-   "published": "2026-09-16T16:15:00-06:00",
-   "date": "2026-09-16",
-   "_first_seen": "2026-11-01"
-  },
   {
    "event_id": 2245,
    "event_name": "Park, Recreation, and Forestry Advisory Board Meeting",
@@ -3194,6 +2954,31 @@
    "published": "2026-10-15T18:00:00-06:00",
    "date": "2026-10-15",
    "_first_seen": "2026-11-01"
+  },
+  {
+   "event_id": 3406,
+   "event_name": "Historic Preservation Commission 10-15-2026",
+   "category": "General",
+   "start_dt": "2026-10-15T18:00:00-06:00",
+   "location": "222 W. Hudson St., Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3406",
+   "has_media": false,
+   "media_url": "",
+   "media_page": "",
+   "chapters": [],
+   "join_url": "",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/3406/files/minutes/12068",
+   "title": "Historic Preservation Commission Minutes 10152026",
+   "doc_type": "Minutes",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3406/files/minutes/12068",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "f8634aa2d109",
+   "published": "2026-10-15T18:00:00-06:00",
+   "date": "2026-10-15",
+   "_first_seen": "2026-12-16"
   },
   {
    "event_id": 2164,

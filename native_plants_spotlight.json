@@ -3,8 +3,8 @@
  "name": "Native plants of the Black Hills",
  "kind": "plant",
  "url": "https://www.inaturalist.org/places/black-hills-national-forest-us",
- "fetched_at": "2026-12-15T23:07:29-07:00",
- "count": 400,
+ "fetched_at": "2026-12-16T14:23:40-07:00",
+ "count": 399,
  "records": [
   {
    "taxon_id": 47192,
@@ -1330,23 +1330,6 @@
    "source": "native_plants_spotlight",
    "source_label": "Native plants of the Black Hills",
    "id": "c4203a4705b0",
-   "_first_seen": "2026-11-02"
-  },
-  {
-   "taxon_id": 58738,
-   "title": "Fragrant sumac",
-   "scientific_name": "Rhus aromatica",
-   "summary": "Rhus aromatica, the fragrant sumac, is a deciduous shrub in the family Anacardiaceae native to Canada and the United States from southeast Ontario to Vermont down into central Florida to west Texas up through Nebraska over to southern Wisconsin back to Ontario. It grows in upland open woods, fields, barrens, and rocky cliffs.",
-   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/310253516/medium.jpg",
-   "photo_credit": "(c) Catherine C. Galley, some rights reserved (CC BY), uploaded by Catherine C. Galley",
-   "url": "https://www.inaturalist.org/taxa/58738",
-   "wikipedia_url": "https://en.wikipedia.org/wiki/Rhus aromatica",
-   "sightings": 19,
-   "kind": "plant",
-   "record_type": "plant",
-   "source": "native_plants_spotlight",
-   "source_label": "Native plants of the Black Hills",
-   "id": "7dc56d9b36b8",
    "_first_seen": "2026-11-02"
   },
   {
@@ -3347,7 +3330,7 @@
    "photo_credit": "(c) Denise Gary, all rights reserved, uploaded by Denise Gary",
    "url": "https://www.inaturalist.org/taxa/78836",
    "wikipedia_url": "https://en.wikipedia.org/wiki/Ratibida columnifera",
-   "sightings": 408,
+   "sightings": 409,
    "kind": "plant",
    "record_type": "plant",
    "source": "native_plants_spotlight",
@@ -6628,7 +6611,7 @@
    "photo_credit": "(c) privera5, some rights reserved (CC BY-NC)",
    "url": "https://www.inaturalist.org/taxa/867365",
    "wikipedia_url": "https://en.wikipedia.org/wiki/Rhus_trilobata",
-   "sightings": 90,
+   "sightings": 98,
    "kind": "plant",
    "record_type": "plant",
    "source": "native_plants_spotlight",
