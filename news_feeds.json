@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-17T11:40:49-07:00",
- "count": 82,
+ "fetched_at": "2026-12-17T16:07:28-07:00",
+ "count": 83,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/17/south-dakota-lawmakers-receive-award-for-bipartisan-work-on-school-lunch-bill/",
@@ -1233,6 +1233,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "b92f6ef040c9",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/17/bill-with-funding-to-study-three-missouri-river-pipeline-projects-heads-to-trumps-desk/",
+   "title": "Bill with funding to study three Missouri River pipeline projects heads to Trump’s desk",
+   "slug": "south-dakota-searchlight-bill-with-funding-to-study-three-missouri-river-heads",
+   "published": "2026-12-17",
+   "byline": "Joshua Haiar",
+   "description": "The U.S. Senate passed a bill Wednesday authorizing up to $30 million in total federal funding to study three proposed Missouri River water pipeline projects impacting South Dakota. The South Dakota Water Feasibility Studies Act is backed by the state’s all-Republican congressional delegation: Senate Majority Leader John Thune, Sen. Mike Rounds and Rep. Dusty Johnson. [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "ff0cce32d4b6",
    "date": "2026-12-17",
    "_first_seen": "2026-12-17"
   }

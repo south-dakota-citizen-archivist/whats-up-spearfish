@@ -3,8 +3,8 @@
  "name": "BHNF Alerts",
  "kind": "alert",
  "url": "https://www.fs.usda.gov/r02/blackhills/alerts",
- "fetched_at": "2026-12-17T11:40:49-07:00",
- "count": 22,
+ "fetched_at": "2026-12-17T16:07:32-07:00",
+ "count": 21,
  "records": [
   {
    "record_type": "alert",
@@ -34,21 +34,6 @@
    "source": "bhnf_alerts",
    "id": "420882c55172",
    "date": "1993-02-09",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "record_type": "alert",
-   "title": "Order 015 - Road Use Regulations - Forest Development",
-   "url": "https://www.fs.usda.gov/r02/blackhills/alerts/order-015-road-use-regulations-forest-development",
-   "description": "Code of Federal Regulations, the following acts are prohibited on all Forest Development Roads under the jurisdiction of the Black Hills National Forest: Using a National Forest road for commercial hauling of non-federal products, commodities, or materials without a permit or written…",
-   "published": "1993-03-15",
-   "source_label": "BHNF",
-   "alert_type": "information",
-   "forest_order": "015",
-   "kind": "alert",
-   "source": "bhnf_alerts",
-   "id": "7603d92cabe4",
-   "date": "1993-03-15",
    "_first_seen": "2026-11-01"
   },
   {
@@ -202,6 +187,20 @@
   },
   {
    "record_type": "alert",
+   "title": "Don't Move Firewood & Other Firewood Information",
+   "url": "https://www.fs.usda.gov/r02/blackhills/alerts/dont-move-firewood-other-firewood-information",
+   "description": "The Forest Service sells permits to cut firewood for personal use. Firewood cutting can be a fun outing, can save on your heating bill and can be good exercise. Firewood cutting cleans up dead wood, reduces the potential for wildfires, and avoids waste of a valuable resource, but it can also cause…",
+   "published": "2025-04-01",
+   "source_label": "BHNF",
+   "alert_type": "information",
+   "kind": "alert",
+   "source": "bhnf_alerts",
+   "id": "90883c4c9369",
+   "date": "2025-04-01",
+   "_first_seen": "2026-11-01"
+  },
+  {
+   "record_type": "alert",
    "title": "Topaz timber sale near Sturgis, SD Continues Operations",
    "url": "https://www.fs.usda.gov/r02/blackhills/alerts/topaz-timber-sale-near-sturgis-sd-continues-operations",
    "description": "Topaz timber sale near Sturgis, SD continues. Tethered logging with chipping/mastication may cause flying debris near trails. Watch signs and flaggers.",
@@ -239,20 +238,6 @@
    "kind": "alert",
    "source": "bhnf_alerts",
    "id": "1cd7bcef9c51",
-   "date": "2025-04-01",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "record_type": "alert",
-   "title": "Don't Move Firewood & Other Firewood Information",
-   "url": "https://www.fs.usda.gov/r02/blackhills/alerts/dont-move-firewood-other-firewood-information",
-   "description": "The Forest Service sells permits to cut firewood for personal use. Firewood cutting can be a fun outing, can save on your heating bill and can be good exercise. Firewood cutting cleans up dead wood, reduces the potential for wildfires, and avoids waste of a valuable resource, but it can also cause…",
-   "published": "2025-04-01",
-   "source_label": "BHNF",
-   "alert_type": "information",
-   "kind": "alert",
-   "source": "bhnf_alerts",
-   "id": "90883c4c9369",
    "date": "2025-04-01",
    "_first_seen": "2026-11-01"
   },
