@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-16T14:56:57-07:00",
- "count": 81,
+ "fetched_at": "2026-12-16T19:52:16-07:00",
+ "count": 83,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/16/black-hills-corp-northwestern-energy-complete-merger-to-create-15-billion-company/",
@@ -1218,6 +1218,36 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "589cb4ea8a66",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/16/tax-refund-program-reaches-few-people-even-as-south-dakotas-sales-tax-rate-is-about-to-go-up/",
+   "title": "Tax refund program reaches few people, even as South Dakota’s sales tax rate is about to go up",
+   "slug": "south-dakota-searchlight-tax-refund-program-reaches-few-people-even-as-south-tax",
+   "published": "2026-12-16",
+   "byline": "Joshua Haiar",
+   "description": "As South Dakota prepares to raise its sales tax rate next year to reduce property taxes for homeowners, a decades-old program meant to ease the sales tax burden for some of the state’s low-income residents has historically low participation. The tax refund program is available for people who meet income limits and are either 65 [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "e09c77232776",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/16/ai-license-plate-readers-open-meetings-among-topics-for-state-attorney-generals-2027-legislation/",
+   "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+   "slug": "south-dakota-searchlight-ai-license-plate-readers-open-meetings-among-topics-for",
+   "published": "2026-12-16",
+   "byline": "Meghan O'Brien",
+   "description": "PIERRE — South Dakota Republican Attorney General Marty Jackley told reporters Wednesday that he plans to propose legislation addressing artificial intelligence, automatic license plate readers and child pornography, as well as bills that clamp down on Medicaid fraud and encourage greater transparency in public meetings. Jackley held a press conference to discuss the goals of [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "05a7dbd8863e",
    "date": "2026-12-16",
    "_first_seen": "2026-12-16"
   }
