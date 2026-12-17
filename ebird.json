@@ -3,7 +3,7 @@
  "name": "eBird recent sightings",
  "kind": "sighting",
  "url": "https://ebird.org/region/US-SD-081",
- "fetched_at": "2026-12-16T14:23:20-07:00",
+ "fetched_at": "2026-12-17T11:03:35-07:00",
  "count": 23,
  "records": [
   {
@@ -218,30 +218,6 @@
    "source": "ebird",
    "source_label": "eBird recent sightings",
    "id": "7b7e71cce420",
-   "published": "2026-12-12T12:09:00-07:00",
-   "date": "2026-12-12",
-   "_first_seen": "2026-12-12"
-  },
-  {
-   "obs_key": "S416730032:goleag",
-   "title": "Golden Eagle",
-   "url": "https://ebird.org/checklist/S416730032",
-   "species_code": "goleag",
-   "common_name": "Golden Eagle",
-   "scientific_name": "Aquila chrysaetos",
-   "observed_on": "2026-12-12 12:09",
-   "count": 1,
-   "location_name": "Spearfish Canyon--Roughlock Falls",
-   "lat": 44.3506788,
-   "lng": -103.9417036,
-   "location_id": "L1008375",
-   "checklist_id": "S416730032",
-   "photo_url": "https://static.inaturalist.org/photos/168362446/square.jpg",
-   "kind": "sighting",
-   "record_type": "sighting",
-   "source": "ebird",
-   "source_label": "eBird recent sightings",
-   "id": "07f3f1fcfacf",
    "published": "2026-12-12T12:09:00-07:00",
    "date": "2026-12-12",
    "_first_seen": "2026-12-12"
@@ -557,6 +533,30 @@
    "published": "2026-12-14T13:19:00-07:00",
    "date": "2026-12-14",
    "_first_seen": "2026-12-14"
+  },
+  {
+   "obs_key": "S417530032:goleag",
+   "title": "Golden Eagle",
+   "url": "https://ebird.org/checklist/S417530032",
+   "species_code": "goleag",
+   "common_name": "Golden Eagle",
+   "scientific_name": "Aquila chrysaetos",
+   "observed_on": "2026-12-16 11:45",
+   "count": 1,
+   "location_name": "171 Government Valley Road, Sundance, Wyoming, US (44.437, -104.348)",
+   "lat": 44.4367442,
+   "lng": -104.3476084,
+   "location_id": "L80618856",
+   "checklist_id": "S417530032",
+   "photo_url": "https://static.inaturalist.org/photos/168362446/square.jpg",
+   "kind": "sighting",
+   "record_type": "sighting",
+   "source": "ebird",
+   "source_label": "eBird recent sightings",
+   "id": "7116d3bdb4b2",
+   "published": "2026-12-16T11:45:00-07:00",
+   "date": "2026-12-16",
+   "_first_seen": "2026-12-17"
   }
  ]
 }

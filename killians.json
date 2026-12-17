@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-16T14:23:07-07:00",
+ "fetched_at": "2026-12-17T11:03:23-07:00",
  "count": 17,
  "records": [
   {
@@ -160,21 +160,21 @@
    "_first_seen": "2026-11-19"
   },
   {
-   "url": "https://untappd.com/b/sawyer-brewing-co-extra-powder-dayze/5189619",
-   "title": "Extra Powder Dayze",
-   "slug": "extra-powder-dayze",
-   "category": "IPA - Session",
-   "abv": "5%",
+   "url": "https://untappd.com/b/sawyer-brewing-co-citra-science/5920938",
+   "title": "Citra Science",
+   "slug": "citra-science",
+   "category": "Pale Ale - American",
+   "abv": "5.5%",
    "ibu": "",
    "brewery": "Sawyer Brewing Co",
-   "rating": "3.83",
-   "image_url": "https://labels.untappd.com/5189619",
+   "rating": "3.82",
+   "image_url": "https://labels.untappd.com/5920938",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "434c624594cc",
-   "_first_seen": "2026-12-09"
+   "id": "1441fd8dbf37",
+   "_first_seen": "2026-12-17"
   },
   {
    "url": "https://untappd.com/b/2-towns-ciderhouse-pacific-pineapple/2474142",

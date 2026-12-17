@@ -3,8 +3,8 @@
  "name": "City of Spearfish Jobs",
  "kind": "job",
  "url": "https://www.spearfish.gov/161/Career-Opportunities",
- "fetched_at": "2026-12-16T14:23:45-07:00",
- "count": 4,
+ "fetched_at": "2026-12-17T11:03:55-07:00",
+ "count": 3,
  "records": [
   {
    "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#330",
@@ -23,24 +23,6 @@
    "id": "81940ff77f57",
    "date": "2025-10-16",
    "_first_seen": "2026-11-03"
-  },
-  {
-   "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#380",
-   "title": "Electrician - Traffic Signal Technician",
-   "slug": "electrician-traffic-signal-technician",
-   "department": "Public Works",
-   "position_type": "FT Employee",
-   "salary": "",
-   "published": "2026-11-18",
-   "closing": "",
-   "description": "Public Works • FT Employee",
-   "record_type": "job",
-   "source_label": "City of Spearfish",
-   "kind": "job",
-   "source": "spearfish_jobs",
-   "id": "13e9c09c9d02",
-   "date": "2026-11-18",
-   "_first_seen": "2026-11-19"
   },
   {
    "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#379",
