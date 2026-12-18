@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-18T00:17:04-07:00",
- "count": 165,
+ "fetched_at": "2026-12-18T10:52:44-07:00",
+ "count": 169,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_e1ed13d5-e210-50bb-a432-9ba9d3fd323c.html",
@@ -2480,6 +2480,66 @@
    "id": "bc25f7435609",
    "date": "2026-12-16",
    "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_dc54b312-68e7-43a6-b040-6c2588cd1701.html",
+   "title": "Rapid City police looking for armed man on southside",
+   "slug": "rapid-city-journal-rapid-city-police-looking-for-armed-man-on-southside",
+   "published": "2026-12-17",
+   "byline": "Journal staff",
+   "description": "Police are looking for a gunman, and the SUV he reportedly shot at, in south Rapid City this evening.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "7b0217b88818",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/government-politics/article_541d94c3-6ff3-4084-b548-445d5b67faec.html",
+   "title": "RCFD will provide EMS to rural areas for free in 2027, giving county time to find funding",
+   "slug": "rapid-city-journal-rcfd-will-provide-ems-to-rural-areas-for-free-in-2027-giving",
+   "published": "2026-12-17",
+   "byline": "MADISON WILLIS<br>Journal staff",
+   "description": "Earlier this year, Rapid City Fire Department officials said the department would not be able to continue to provide Emergency Medical Services outside the city for free after 2026. That deadline is now extended.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "ba3018e24268",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_07f2d73f-ecff-4604-8392-ecc5e9abae1a.html",
+   "title": "Rapid City, Pennington County law enforcement partnering with feds to conduct THC compliance checks",
+   "slug": "rapid-city-journal-rapid-city-pennington-county-law-enforcement-partnering-with",
+   "published": "2026-12-17",
+   "byline": "Journal staff",
+   "description": "Over the coming weeks, the Rapid City Police Department and the Pennington County Sheriff’s Office will partner with federal law enforcement to conduct THC compliance checks at local businesses.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "dcc75a90738f",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/business/health-care/article_444013a6-9d06-4e50-904c-f34c8cbf1e45.html",
+   "title": "How to help Rapid City’s Ronald McDonald House",
+   "slug": "rapid-city-journal-how-to-help-rapid-citys-ronald-mcdonald-house",
+   "published": "2026-12-17",
+   "byline": "TANYA MANUS<br>Journal staff",
+   "description": "Rapid City’s new Ronald McDonald House in the Hills needs the community’s support to provide for the families that will stay there while their children undergo medical treatment. Kevin Miles, Ronald McDonald House South Dakota CEO, said that in addition to financial donations, volunteers and product donations will be continually needed. Here’s how you can help. For more information, go to ronaldmcdonaldhousesd.org/house-in-the-hills/",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "eee10d1d1f04",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-18"
   }
  ]
 }

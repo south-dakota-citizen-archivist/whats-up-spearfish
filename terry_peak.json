@@ -3,7 +3,7 @@
  "name": "Terry Peak Ski Area",
  "kind": "stats",
  "url": "https://terrypeak.com/trails-lifts",
- "fetched_at": "2026-12-18T00:17:04-07:00",
+ "fetched_at": "2026-12-18T10:52:45-07:00",
  "data": {
   "lifts": [
    {
@@ -223,11 +223,11 @@
    }
   ],
   "snow": {
-   "24h": 0.0,
-   "48h": 0.0,
+   "24h": 2.0,
+   "48h": 2.0,
    "72h": [
-    5.0,
-    6.0
+    8.0,
+    9.0
    ],
    "base": [
     12.0,

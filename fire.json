@@ -3,27 +3,22 @@
  "name": "Fire danger & wildfires",
  "kind": "fire",
  "url": "https://www.weather.gov/unr/",
- "fetched_at": "2026-12-18T00:17:03-07:00",
+ "fetched_at": "2026-12-18T10:52:44-07:00",
  "data": {
   "errors": [],
   "incidents": [],
   "danger": {
-   "issued": "312 AM MST Thu Dec 17 2026",
+   "issued": "303 AM MST Fri Dec 18 2026",
    "zones": [
     {
-     "name": "Western Fall River",
+     "name": "Harding, Northern Perkins, Butte, Northern Foothills, Custer Co Plains, Northern Oglala Lakota",
      "level": "High",
      "description": "The grassland fire danger index will reach the high category this afternoon. Unfavorable weather conditions and low moisture content of grasses, and other dry organic material on the ground, indicate that there is high potential for a fire to spread. Outdoor burning should be restricted to early morning or evening hours when wind speeds are usually lower and the relative humidity is higher."
     },
     {
-     "name": "Harding, Butte, Northern Foothills, Rapid City, Southern Foothills, Custer Co Plains, Pennington Co Plains, Northern Oglala Lakota, Sturgis/Piedmont Foothills, Hermosa Foothills, Eastern Fall River",
+     "name": "Northern Meade Co Plains, Ziebach, Rapid City, Southern Foothills, Pennington Co Plains, Haakon, Western Fall River, Northern Jackson, Bennett, Mellette, Todd, Tripp, Sturgis/Piedmont Foothills, Southern Meade Co Plains, Hermosa Foothills, Eastern Fall River, Southern Oglala Lakota, Southern Jackson, Southern Perkins",
      "level": "Moderate",
      "description": "The grassland fire danger index will reach the moderate category this afternoon. Marginal weather conditions or a lowering moisture content of grasses, and other dry organic material on the ground, indicate that there is some potential for a fire to spread. Any outdoor burning should be closely monitored."
-    },
-    {
-     "name": "Northern Perkins, Northern Meade Co Plains, Ziebach, Haakon, Northern Jackson, Bennett, Mellette, Todd, Tripp, Southern Meade Co Plains, Southern Oglala Lakota, Southern Jackson, Southern Perkins",
-     "level": "Low",
-     "description": "The grassland fire danger index will reach the low category this afternoon. Favorable weather conditions or a high moisture content of grasses, and other dry organic material on the ground, indicate that the probability of a fast moving fire is low. Outdoor burning under these conditions can usually be performed with reasonable safety precautions, but should be monitored."
     }
    ],
    "url": "https://forecast.weather.gov/product.php?site=UNR&issuedby=UNR&product=RFD&format=TXT&version=1&glossary=0"

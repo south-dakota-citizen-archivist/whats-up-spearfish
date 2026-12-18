@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-18T00:17:03-07:00",
- "count": 79,
+ "fetched_at": "2026-12-18T10:52:45-07:00",
+ "count": 81,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/18/voters-sd-charles-mix-clay-counties-reject-local-sales-taxes-for-property-tax-reductions/",
@@ -547,21 +547,6 @@
    "_first_seen": "2026-12-02"
   },
   {
-   "url": "https://www.sdnewswatch.org/south-dakota-sales-tax-revenue-budget-address/",
-   "title": "Ahead of budget address, sales tax revenue increasing in SD",
-   "slug": "sd-newswatch-ahead-of-budget-address-sales-tax-revenue-increasing-in-sd",
-   "published": "2026-12-03",
-   "byline": "Molly Wetsch",
-   "description": "Despite higher cost of living, consumer attitudes are generally positive. See the data and learn more about how sales taxes work in the state.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "2c6a66ac4f4c",
-   "date": "2026-12-03",
-   "_first_seen": "2026-12-03"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/03/south-dakota-governor-pitches-25-million-more-for-tech-school-scholarships/",
    "title": "South Dakota governor pitches $25 million more for tech school scholarships",
    "slug": "south-dakota-searchlight-south-dakota-governor-pitches-25-million-more-for-tech",
@@ -590,6 +575,21 @@
    "id": "ac24f76b9c79",
    "date": "2026-12-03",
    "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-sales-tax-revenue-budget-address/",
+   "title": "Ahead of budget address, sales tax revenue increasing in SD",
+   "slug": "sd-newswatch-ahead-of-budget-address-sales-tax-revenue-increasing-in-sd",
+   "published": "2026-12-03",
+   "byline": "Molly Wetsch",
+   "description": "Despite higher cost of living, consumer attitudes are generally positive. See the data and learn more about how sales taxes work in the state.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "2c6a66ac4f4c",
+   "date": "2026-12-03",
+   "_first_seen": "2026-12-03"
   },
   {
    "url": "https://www.sdnewswatch.org/fact-brief-south-dakota-hemp-thc-drinks-gummies-ban/",
@@ -1190,6 +1190,36 @@
    "id": "ff0cce32d4b6",
    "date": "2026-12-17",
    "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-succession-planning-rural-communities/",
+   "title": "New focus on succession planning helps preserve rural communities",
+   "slug": "sd-newswatch-new-focus-on-succession-planning-helps-preserve-rural-communities",
+   "published": "2026-12-18",
+   "byline": "Bart Pfankuch",
+   "description": "Many owners of agricultural and small-town businesses are reaching retirement age. Some are putting their businesses -- and their communities -- at risk by not planning for the next step.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "29868c58cabe",
+   "date": "2026-12-18",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/18/podcast-a-blue-blip-paul-tenhakens-take-on-sioux-falls-democratic-shift/",
+   "title": "Podcast: A blue ‘blip’? Paul TenHaken’s take on Sioux Falls’ Democratic shift",
+   "slug": "south-dakota-searchlight-podcast-a-blue-blip-paul-tenhakens-take-on-sioux-falls",
+   "published": "2026-12-18",
+   "byline": "Meghan O'Brien",
+   "description": "South Dakota Democrats are gaining ground in the state’s Legislature for the first time in nearly 20 years. While the party is down to two state senators, it doubled its House membership in the November election from five to 10, with all of the gains in Sioux Falls districts. When the 105-member Legislature convenes in [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "26a2050a9137",
+   "date": "2026-12-18",
+   "_first_seen": "2026-12-18"
   }
  ]
 }
