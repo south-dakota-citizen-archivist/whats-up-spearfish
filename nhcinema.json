@@ -3,8 +3,8 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-17T11:03:40-07:00",
- "count": 13,
+ "fetched_at": "2026-12-18T07:27:37-07:00",
+ "count": 8,
  "records": [
   {
    "title": "Avengers: Doomsday",
@@ -15,15 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "18:00",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-12-18",
      "times": [
@@ -189,6 +180,31 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Adventure, Fantasy, Sci-Fi",
@@ -213,15 +229,6 @@
    "runtime": 150,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-18",
      "times": [
@@ -351,6 +358,23 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Drama, Sci-Fi",
@@ -367,27 +391,6 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "title": "Arthur Christmas",
-   "url": "https://nhcinema.com/view/arthur-christmas",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3749/arthur_christmas_one_sheet__standard.jpg",
-   "rating": "PG",
-   "runtime": 100,
-   "no_passes": true,
-   "showtimes": [],
-   "genre": "Animated, Family, Comedy",
-   "starring": "James McAvoy, Jim Broadbent, Bill Nighy, Hugh Laurie, Imelda Staunton",
-   "director": "Barry Cook, Sarah Smith",
-   "synopsis": "The 3D, CG-animated family comedy Arthur Christmas , an Aardman production for Sony Pictures Animation, at last reveals the incredible, never-before seen answer to every child's question: 'So how does Santa deliver all those presents in one night?' The answer: Santa's exhilarating, ultra-high-tech operation hidden beneath the North Pole. But at the heart of the film is a story with the ingredients of a Christmas classic - a family in a state of comic dysfunction and an unlikely hero, Arthur, with an urgent mission that must be completed before Christmas morning dawns.",
-   "slug": "arthur-christmas",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "a9594cef355e",
-   "_first_seen": "2026-12-07"
-  },
-  {
    "title": "The Hunger Games: Sunrise on the Reaping",
    "url": "https://nhcinema.com/view/the-hunger-games-sunrise-on-the-reaping",
    "status": "now",
@@ -398,19 +401,6 @@
    "note": "Ends Tuesday 12/22",
    "ends": "2026-12-22",
    "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-18",
      "times": [
@@ -494,78 +484,6 @@
    "_first_seen": "2026-11-16"
   },
   {
-   "title": "Violent Night 2",
-   "url": "https://nhcinema.com/view/violent-night-2",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3739/violent_night_2_violent_night_2_-_one_sheet_1080x1920__standard.jpg",
-   "rating": "R",
-   "runtime": 110,
-   "no_passes": true,
-   "note": "Ends Thursday 12/17",
-   "ends": "2026-12-17",
-   "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    }
-   ],
-   "genre": "Action, Holiday",
-   "starring": "David Harbour, Kristen Bell, Jared Harris, Joe Pantoliano, Daniela Melchior, Andrew Bachelor",
-   "director": "Tommy Wirkola",
-   "synopsis": "Santa's back. And he's not happy. From 87North, the powerhouse producers of Bullet Train, John Wick, The Fall Guy, Atomic Blonde, Nobody and this summer's Nobody 2, comes a new chapter in yuletide mayhem: VIOLENT NIGHT 2. In 2022's bare-knuckle holiday sensation, VIOLENT NIGHT, an embittered Santa (Emmy and Golden Globe nominee David Harbour), armed with lethal combat skills, took out a team of ruthless mercenaries to rescue a girl and her family. Now, it's time for not-so-jolly Saint Nick to suit up again. VIOLENT NIGHT 2 is produced by 87North founders Kelly McCormick and David Leitch and will be released by Universal Pictures.",
-   "trailer": "FmM2giDwLAE",
-   "slug": "violent-night-2",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "dc5bc7f42725",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "title": "Focker In-Law",
-   "url": "https://nhcinema.com/view/focker-in-law",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3738/focker_in-law_focker-in-law_-_one_sheet__standard.jpg",
-   "rating": "PG-13",
-   "runtime": 105,
-   "no_passes": false,
-   "note": "Ends Thursday 12/17",
-   "ends": "2026-12-17",
-   "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      }
-     ]
-    }
-   ],
-   "genre": "Comedy",
-   "starring": "Robert De Niro, Ben Stiller, Ariana Grande, Owen Wilson, Blythe Danner, Teri Polo, Skyler Gisondo, Beanie Feldstein, Eduardo Fra",
-   "director": "John Hamburg",
-   "synopsis": "This November, comedy icon and Emmy winner Ben Stiller and two-time Oscar® winner Robert De Niro reunite, joined by Grammy winner and Oscar® nominee Ariana Grande, in Focker-In-Law, a new chapter in the blockbuster Meet the Parents franchise.",
-   "trailer": "vyISuWUWcFs",
-   "slug": "focker-in-law",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "a7011610f43b",
-   "_first_seen": "2026-11-16"
-  },
-  {
    "title": "Zero A.D.: The Birth of Christ",
    "url": "https://nhcinema.com/view/zero-a.d-the-birth-of-christ",
    "status": "now",
@@ -574,19 +492,6 @@
    "runtime": 115,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": true
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-18",
      "times": [
@@ -676,6 +581,19 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Drama, Faith",
@@ -690,78 +608,6 @@
    "source": "nhcinema",
    "id": "b18bf3c479ab",
    "_first_seen": "2026-12-07"
-  },
-  {
-   "title": "I Play Rocky",
-   "url": "https://nhcinema.com/view/i-play-rocky",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3748/i_play_rocky_i_play_rocky_-_one_sheet__standard.jpg",
-   "rating": "PG-13",
-   "runtime": 128,
-   "no_passes": true,
-   "note": "Ends Thursday 12/17",
-   "ends": "2026-12-17",
-   "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "15:45",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    }
-   ],
-   "genre": "Drama",
-   "starring": "Matt Dillon, AnnaSophia Robb, Erik Palladino, Saul Stein, Toby Kebbell, Tracy Letts, Jay Duplass, Robert Morgan, P.J. Byrne",
-   "director": "Peter Farrelly",
-   "synopsis": "I PLAY ROCKY is an electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky--he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
-   "trailer": "jq5oCjhQtIc",
-   "slug": "i-play-rocky",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "38b1d0602e19",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "title": "Ebenezer",
-   "url": "https://nhcinema.com/view/ebenezer",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3735/ebenezer_ebenezer_-_one_sheet_2__standard.jpg",
-   "rating": "PG-13",
-   "runtime": 115,
-   "no_passes": false,
-   "note": "Ends Thursday 12/17",
-   "ends": "2026-12-17",
-   "showtimes": [
-    {
-     "date": "2026-12-17",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      }
-     ]
-    }
-   ],
-   "genre": "Drama",
-   "starring": "Johnny Depp, Rupert Grint, Ian McKellen",
-   "director": "Ti West",
-   "synopsis": "This November, Johnny Depp is Ebenezer Scrooge. The name you know, the story you don’t. From Ti West, EBENEZER also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-   "trailer": "l_Ozo1xUgbU",
-   "slug": "ebenezer",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "4b406f20e274",
-   "_first_seen": "2026-11-09"
   },
   {
    "title": "The Angry Birds Movie 3",

@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-17T11:03:23-07:00",
+ "fetched_at": "2026-12-18T07:27:27-07:00",
  "count": 17,
  "records": [
   {
@@ -58,21 +58,21 @@
    "_first_seen": "2026-12-05"
   },
   {
-   "url": "https://untappd.com/b/blackstack-brewing-old-dog-new-tricks/7609247",
-   "title": "OLD DOG, NEW TRICKS",
-   "slug": "old-dog-new-tricks",
-   "category": "Lager - Other",
-   "abv": "5%",
-   "ibu": "",
-   "brewery": "BlackStack Brewing",
-   "rating": "3.73",
-   "image_url": "https://labels.untappd.com/7609247",
+   "url": "https://untappd.com/b/north-coast-brewing-company-scrimshaw/4170",
+   "title": "Scrimshaw",
+   "slug": "scrimshaw",
+   "category": "Pilsner - German",
+   "abv": "4.5%",
+   "ibu": "22",
+   "brewery": "North Coast Brewing Company",
+   "rating": "3.55",
+   "image_url": "https://labels.untappd.com/4170",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "60f92b8bac02",
-   "_first_seen": "2026-12-07"
+   "id": "47492c6dabe6",
+   "_first_seen": "2026-12-18"
   },
   {
    "url": "https://untappd.com/b/kros-strain-brewing-inflatable-snowman/4617515",
@@ -126,21 +126,21 @@
    "_first_seen": "2026-12-05"
   },
   {
-   "url": "https://untappd.com/b/sierra-nevada-brewing-co-pale-ale/6284",
-   "title": "Pale Ale",
-   "slug": "pale-ale",
-   "category": "Pale Ale - American",
-   "abv": "5.6%",
-   "ibu": "38",
-   "brewery": "Sierra Nevada Brewing Co.",
-   "rating": "3.62",
-   "image_url": "https://labels.untappd.com/6284",
+   "url": "https://untappd.com/b/fair-state-brewing-double-party/7033398",
+   "title": "Double Party",
+   "slug": "double-party",
+   "category": "IPA - Imperial / Double",
+   "abv": "8%",
+   "ibu": "",
+   "brewery": "Fair State Brewing",
+   "rating": "3.99",
+   "image_url": "https://labels.untappd.com/7033398",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "f56b56f20892",
-   "_first_seen": "2026-12-10"
+   "id": "606c57eddb10",
+   "_first_seen": "2026-12-18"
   },
   {
    "url": "https://untappd.com/b/surly-brewing-company-darkness/2100546",

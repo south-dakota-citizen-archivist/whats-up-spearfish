@@ -3,8 +3,8 @@
  "name": "Spearfish Chamber",
  "kind": "event",
  "url": "https://business.spearfishchamber.org/events/calendar/",
- "fetched_at": "2026-12-17T11:03:55-07:00",
- "count": 21,
+ "fetched_at": "2026-12-18T07:27:59-07:00",
+ "count": 20,
  "records": [
   {
    "url": "https://business.spearfishchamber.org/events/details/christmas-shoppers-village-12-05-2026-30897",
@@ -23,26 +23,6 @@
    "end": "2026-12-19",
    "all_day": true,
    "date": "2026-12-05",
-   "event_category": "community",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://business.spearfishchamber.org/events/details/rotary-northern-black-hills-12-16-2026-30062",
-   "title": "Rotary - Northern Black Hills",
-   "slug": "rotary-northern-black-hills",
-   "start_dt": "2026-12-16T12:00:00-07:00",
-   "end_dt": "2026-12-16T13:00:00-07:00",
-   "location": "Spearfish Holiday Inn/Lucky's 13, 305 N. 27th St., Spearfish",
-   "description": "Through Rotary clubs, we come together to exchange ideas, & form friendships & professional connections while making a difference locally & globally.",
-   "record_type": "event",
-   "source_label": "Spearfish Chamber",
-   "kind": "event",
-   "source": "spearfish_chamber",
-   "id": "cd4bdbbaffc3",
-   "start": "2026-12-16T12:00:00-07:00",
-   "end": "2026-12-16T13:00:00-07:00",
-   "all_day": false,
-   "date": "2026-12-16",
    "event_category": "community",
    "_first_seen": "2026-11-01"
   },

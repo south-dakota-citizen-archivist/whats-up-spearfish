@@ -3,8 +3,8 @@
  "name": "Lawrence County Agenda Center",
  "kind": "document",
  "url": "https://www.lawrence.sd.us/AgendaCenter",
- "fetched_at": "2026-12-17T11:03:23-07:00",
- "count": 9,
+ "fetched_at": "2026-12-18T07:27:28-07:00",
+ "count": 10,
  "records": [
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1358",
@@ -120,6 +120,20 @@
    "id": "ce39a6df37a4",
    "date": "2026-12-09",
    "_first_seen": "2026-11-24"
+  },
+  {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1374",
+   "title": "Lawrence County Invasive Species Management Proposed Meeting Agenda and Information",
+   "meeting_date": "",
+   "published": "2026-12-18T06:42:03-07:00",
+   "updated_note": "",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "cec7cfb053b6",
+   "date": "2026-12-18",
+   "_first_seen": "2026-12-18"
   },
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1371",
