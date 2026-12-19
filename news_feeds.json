@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-19T00:00:36-07:00",
- "count": 78,
+ "fetched_at": "2026-12-19T10:15:50-07:00",
+ "count": 79,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/19/recount-results-remain-the-same-in-sioux-falls-state-senate-race-chris-karr-aaron-matson/",
@@ -1175,6 +1175,21 @@
    "id": "26a2050a9137",
    "date": "2026-12-18",
    "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/19/dust-up-at-south-dakota-secretary-of-states-office-comes-as-no-surprise/",
+   "title": "Commentary: Dust-up at South Dakota Secretary of State’s Office comes as no surprise",
+   "slug": "south-dakota-searchlight-commentary-dust-up-at-south-dakota-secretary-of-states",
+   "published": "2026-12-19",
+   "byline": "Dana Hess",
+   "description": "In 1989, I started the year as the editor of a weekly newspaper in Milbank. I ended the year as the editor of a daily newspaper in Pierre. It’s safe to say at that point in my career, I knew something about news coverage but not a great deal about running the newsroom at a [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "5cd4db139a94",
+   "date": "2026-12-19",
+   "_first_seen": "2026-12-19"
   }
  ]
 }
