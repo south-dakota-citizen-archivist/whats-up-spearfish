@@ -3,85 +3,107 @@
  "name": "Grace Balloch Memorial Library",
  "kind": "library_book",
  "url": "https://spearfish.blackhills.bywatersolutions.com",
- "fetched_at": "2026-12-18T07:28:45-07:00",
- "count": 88,
+ "fetched_at": "2026-12-19T06:39:32-07:00",
+ "count": 91,
  "records": [
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528848",
-   "title": "Bad company",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250412196.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "a0b6da38a695",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=521052",
-   "title": "Wilderness hacks",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531438",
+   "title": "13 days of summer",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "7cddddd8c8d2",
-   "_first_seen": "2026-12-18"
+   "id": "fb01e66c424e",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532737",
-   "title": "Your body",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0794514022.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=483252",
+   "title": "49 miles alone",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1728276004.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "10ecf7598827",
-   "_first_seen": "2026-12-18"
+   "id": "1e93740cea0d",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532239",
-   "title": "The wonderful Wizard of Oz",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=476900",
+   "title": "It watches in the dark",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1728277590.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "a8300e41e5af",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=373743",
+   "title": "Forgotten fairy tales of brave and brilliant girls",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "6bc49806318b",
-   "_first_seen": "2026-12-18"
+   "id": "b8c924f662c5",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532739",
-   "title": "Planet Earth",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0794517072.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531487",
+   "title": "The little book with no pictures",
+   "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "0bfc1e6f2c72",
-   "_first_seen": "2026-12-18"
+   "id": "1390d5bbc5dd",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532445",
-   "title": "Simple kitchen magic",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593971531.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=525102",
+   "title": "The bats on the bus",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316584185.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "9d41ff415a26",
-   "_first_seen": "2026-12-18"
+   "id": "b964a808adfa",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526959",
-   "title": "Birth of the witch",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250431360.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532444",
+   "title": "Secrets",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668008238.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "4b8266a91124",
-   "_first_seen": "2026-12-14"
+   "id": "dab3f86cad8d",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=248485",
+   "title": "Ordeal by innocence",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "6e3c3b59719d",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532255",
+   "title": "Fudge-a-Mania",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "e6a72ff09692",
+   "_first_seen": "2026-12-19"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532072",
@@ -92,17 +114,6 @@
    "kind": "library_book",
    "source": "spearfish_library",
    "id": "af94984ee034",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=248485",
-   "title": "Ordeal by innocence.",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "6e3c3b59719d",
    "_first_seen": "2026-12-18"
   },
   {
@@ -117,37 +128,15 @@
    "_first_seen": "2026-12-16"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532070",
-   "title": "Amber Brown Goes Fourth",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0590934252.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532073",
+   "title": "A Star Discovered",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1402209983.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "64502715140d",
-   "_first_seen": "2026-11-19"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=282180",
-   "title": "Charlie and the chocolate factory",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0375815260.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "d72acc55fcc9",
-   "_first_seen": "2026-12-15"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=135668",
-   "title": "I love you, mom",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0816744408.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "afeba9f1fc9b",
-   "_first_seen": "2026-12-16"
+   "id": "1a3e56a9914d",
+   "_first_seen": "2026-12-19"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=253073",
@@ -158,6 +147,50 @@
    "kind": "library_book",
    "source": "spearfish_library",
    "id": "206c23c52783",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=514514",
+   "title": "It's not her",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778387992.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "4c54f260c061",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=34265",
+   "title": "Cradle and all",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0446609404.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "36d0d43d7d67",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=65869",
+   "title": "Watch the skies",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316036188.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "def0ce8eeecb",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=167864",
+   "title": "Simple machines",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0823433099.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "ef4d1e712dd3",
    "_first_seen": "2026-12-18"
   },
   {
@@ -172,224 +205,114 @@
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=128094",
-   "title": "Lie Down With Lions",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=253090",
+   "title": "Custer's Fall",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0452010950.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "dd15ad72aed7",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532092",
+   "title": "Kingdom, Vol. 13",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1974761487.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "6b0f70fccdcc",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531869",
+   "title": "Crown & captive",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "bf70a9767b7c",
-   "_first_seen": "2026-12-17"
+   "id": "0641b8ba1a9e",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=257750",
-   "title": "Kiss her goodbye",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0312358393.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532959",
+   "title": "Change of plans",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1538703726.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "3a8ac80a54b6",
-   "_first_seen": "2026-12-18"
+   "id": "1ef96116f06c",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=167864",
-   "title": "Simple machines",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0823433099.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=91836",
+   "title": "Son",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0547887205.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "ef4d1e712dd3",
-   "_first_seen": "2026-12-18"
+   "id": "9cfc5fe63dbf",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=34265",
-   "title": "Cradle and all",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0446609404.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532857",
+   "title": "Minecraft, the manga, vol. 8",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1974763129.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "36d0d43d7d67",
-   "_first_seen": "2026-12-18"
+   "id": "53b8cbc8c9e5",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=24432",
-   "title": "The princess diaries",
-   "image_url": "",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=500402",
+   "title": "For the record",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250845327.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "8c91f4b92a21",
-   "_first_seen": "2026-12-18"
+   "id": "56f837c988e6",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532019",
-   "title": "Bryce Canyon blizzard",
-   "image_url": "",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532944",
+   "title": "Holly, jolly harmony",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316228168.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "7a21d289939b",
-   "_first_seen": "2026-12-18"
+   "id": "e3760624f7a6",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532014",
-   "title": "Kingdom Vol. 12",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1974761401.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531875",
+   "title": "The Golden Huntress: An Enemies-To-Lovers Mummy Romantasy",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1649378807.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "6140df711d64",
-   "_first_seen": "2026-12-17"
+   "id": "b086e1c51283",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=522698",
-   "title": "Legend of the sea dragon",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1546127194.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528861",
+   "title": "The murder trial",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316601705.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "6ea1c812401d",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=521808",
-   "title": "A Goofy movie",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "655a4d3901de",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532097",
-   "title": "Blacker than midnight",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1967363099.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "c5104c2ea198",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=370673",
-   "title": "The crow's call",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1643520210.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "8e936b7e154d",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=513623",
-   "title": "I, Medusa",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593733762.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "c5eada0ad812",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526964",
-   "title": "Peculiar stars",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1662523297.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "d9c95bd41e79",
-   "_first_seen": "2026-12-17"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532259",
-   "title": "A weekend on Allyson island",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532259",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "5806d870ba50",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532433",
-   "title": "Don't breathe",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1647101689.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "44c890405c17",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532614",
-   "title": "The Sensualist",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "f0a6fbe11777",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532731",
-   "title": "Letters in war",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532731",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "80161d8e7140",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528617",
-   "title": "Swan song",
-   "image_url": "",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "32dc0e36464f",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532866",
-   "title": "Zyzzyva",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532866",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "053498fe96d8",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532263",
-   "title": "Heaven official's blessing",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593984420.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "566e49cf4a35",
-   "_first_seen": "2026-12-18"
+   "id": "f5fe95f2d695",
+   "_first_seen": "2026-12-19"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532730",
@@ -405,7 +328,7 @@
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532258",
    "title": "A spirited supper at Dundoon Castle",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532258",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.comdata:image/jpeg;base64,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",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
@@ -414,15 +337,26 @@
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528753",
-   "title": "The Soul Mate",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593953738.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532431",
+   "title": "Have Yourself a Merry Little Meltdown",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778332179.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "1a9dbfd005ae",
-   "_first_seen": "2026-12-18"
+   "id": "2ccbc04f6b5b",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530545",
+   "title": "The Drakon King",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250381770.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "32dd89354e27",
+   "_first_seen": "2026-12-19"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531854",
@@ -436,26 +370,92 @@
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=521946",
-   "title": "The French illusion",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0385550545.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530601",
+   "title": "The Magic of Chamomile Cottage",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250369304.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "c16aabbf6e2b",
+   "id": "953f2226901f",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528868",
+   "title": "Bleed",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "d4b95a3c1c50",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532615",
+   "title": "The nurse's new beginning",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.comdata:image/jpeg;base64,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",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "4477235451cc",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532612",
+   "title": "The Candy Cane Secret",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.comdata:image/jpeg;base64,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",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "783062f594be",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528617",
+   "title": "Swan song",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "32dc0e36464f",
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530556",
-   "title": "The Party in the Woods",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250908272.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528878",
+   "title": "Rampage of the Desert Wolf",
+   "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "41ebb1ac3577",
-   "_first_seen": "2026-12-17"
+   "id": "f46787511bd7",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530927",
+   "title": "The last leaf",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "b6236b341c6d",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532731",
+   "title": "Letters in war",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.comdata:image/jpeg;base64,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",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "80161d8e7140",
+   "_first_seen": "2026-12-18"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530599",
@@ -469,70 +469,70 @@
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528836",
-   "title": "Have courage",
-   "image_url": "",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532866",
+   "title": "Zyzzyva",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.comdata:image/jpeg;base64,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",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "01df9c81ed10",
+   "id": "053498fe96d8",
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532611",
-   "title": "My favorite holidate",
-   "image_url": "",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528625",
+   "title": "Look at me",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668200694.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "2b270272eff1",
+   "id": "e0f283aed3a9",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532263",
+   "title": "Heaven official's blessing",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593984420.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "566e49cf4a35",
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532060",
-   "title": "A marriage by the sea",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=532060",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532262",
+   "title": "Heaven official's blessing",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593984390.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "06e7efe15694",
-   "_first_seen": "2026-12-16"
+   "id": "4518eed4fd84",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=495571",
-   "title": "All creatures great & small.",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=495571",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=524179",
+   "title": "Regime change",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668067242.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "35181604cd2b",
-   "_first_seen": "2026-12-15"
+   "id": "ea7a953791b9",
+   "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=369960",
-   "title": "The only good Indians",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1982136456.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526959",
+   "title": "Birth of the witch",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250431360.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "ba06414dd17c",
-   "_first_seen": "2026-12-17"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532290",
-   "title": "The Hunt: A True Story of Resurrection and Retribution in the West",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668060620.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "51a91403d35c",
-   "_first_seen": "2026-12-17"
+   "id": "4b8266a91124",
+   "_first_seen": "2026-12-14"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532758",
@@ -546,25 +546,80 @@
    "_first_seen": "2026-12-11"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=443874",
-   "title": "The Very Busy Spider",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0399229191.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532942",
+   "title": "A diversity of dragons",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/006105531X.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "ab2b1f1bc095",
+   "id": "81e45fc021ef",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=527758",
+   "title": "Peck & Peck",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/166825106X.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "84005680c939",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=131741",
+   "title": "Women who run with the wolves",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0345377443.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "b2f7286be085",
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528019",
-   "title": "Boo's big achoo!",
-   "image_url": "",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=500673",
+   "title": "Theo of Golden",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.comdata:image/jpeg;base64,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",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "da23b8919736",
+   "id": "e6809f309290",
+   "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=495571",
+   "title": "All creatures great & small",
+   "image_url": "https://spearfish.blackhills.bywatersolutions.comdata:image/jpeg;base64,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",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "35181604cd2b",
+   "_first_seen": "2026-12-15"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532290",
+   "title": "The Hunt: A True Story of Resurrection and Retribution in the West",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668060620.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "51a91403d35c",
+   "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=369960",
+   "title": "The only good Indians",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1982136456.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "ba06414dd17c",
    "_first_seen": "2026-12-17"
   },
   {
@@ -579,15 +634,37 @@
    "_first_seen": "2026-12-16"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=500673",
-   "title": "Theo of Golden",
-   "image_url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-image.pl?biblionumber=500673",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=524948",
+   "title": "A married little Christmas",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1538780046.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "e6809f309290",
-   "_first_seen": "2026-12-18"
+   "id": "afc9237399b6",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528019",
+   "title": "Boo's big achoo!",
+   "image_url": "",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "da23b8919736",
+   "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=33180",
+   "title": "The journey of Crazy Horse",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0670033553.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "3f921ba7bc97",
+   "_first_seen": "2026-12-19"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526441",
@@ -601,345 +678,268 @@
    "_first_seen": "2026-12-17"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=497373",
-   "title": "How to sound smart at parties",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0744090946.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=13982",
+   "title": "Second chance",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0842321942.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "c07e74e7e4cc",
-   "_first_seen": "2026-12-18"
+   "id": "8681269db8ef",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=484301",
-   "title": "We burn daylight",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0399590129.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=454294",
+   "title": "You Are Here",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1640095438.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "fbf2d4ac4596",
-   "_first_seen": "2026-12-17"
+   "id": "004c80e66cdd",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=131741",
-   "title": "Women who run with the wolves",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0345377443.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=29276",
+   "title": "The killing hour",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0553802526.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "b2f7286be085",
-   "_first_seen": "2026-12-18"
+   "id": "34e63a493275",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=524179",
-   "title": "Regime change",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668067242.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=9445",
+   "title": "Clay boy",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0688144098.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "ea7a953791b9",
-   "_first_seen": "2026-12-18"
+   "id": "50a5925bdd95",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=98924",
-   "title": "Loki's wolves",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/031620496X.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=148084",
+   "title": "The lion, the witch, and the wardrobe",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0060234814.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "eb3802b3c521",
-   "_first_seen": "2026-12-18"
+   "id": "60409845a4e8",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=200344",
-   "title": "15th affair",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316407070.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=151883",
+   "title": "The alibi man",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0553802011.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "7e8cb2598962",
-   "_first_seen": "2026-12-18"
+   "id": "b0db05e4f0f9",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=81401",
-   "title": "The stone angel",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0226469360.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=70041",
+   "title": "Brisingr, or, The seven promises of Eragon Shadeslayer and Saphira Bjartskular",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0375826726.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "0f9899a859aa",
-   "_first_seen": "2026-12-18"
+   "id": "1128dee76726",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=147750",
-   "title": "Star wars, episode III.",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0345428838.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=416171",
+   "title": "Franklin rides a bike",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0590693336.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "aaa31df69c00",
-   "_first_seen": "2026-12-18"
+   "id": "0bfce6ff525a",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=393191",
-   "title": "Track of a killer",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=94026",
+   "title": "No, David!",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0590930028.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "cafa5169002c",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=290080",
+   "title": "The woman in cabin 10",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1501132938.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "c605a52361db",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=228523",
+   "title": "Jethro Byrd, fairy child",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0763617725.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "6e68806a575e",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=35373",
+   "title": "Minnie and Moo",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0060005068.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "fc6208626204",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=45647",
+   "title": "Amelia Bedelia under construction",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0060843446.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "350dabfdac15",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=227733",
+   "title": "Sunset Pass",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "c4ef91476d80",
-   "_first_seen": "2026-12-18"
+   "id": "4591df392a78",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=131952",
-   "title": "The three little wolves and the big bad pig",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0689505698.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=363757",
+   "title": "The five wishes of Mr. Murray McBride",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1684330408.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "ecbf5426fb5c",
-   "_first_seen": "2026-12-18"
+   "id": "fcf211b7caa2",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=224255",
-   "title": "The Dark Horse",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0670020877.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532753",
+   "title": "Bug ego",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1974768554.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "9ae9f8ecde7e",
-   "_first_seen": "2026-12-18"
+   "id": "ee1b4f106cab",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=333976",
-   "title": "Good tidings",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/148125720X.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532471",
+   "title": "Around the wheel of the year",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1797217216.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "810d3636dfd2",
-   "_first_seen": "2026-12-18"
+   "id": "948f462c465a",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=495149",
-   "title": "The manor of dreams",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668051729.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=86083",
+   "title": "I wanna iguana",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0399237178.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "c07bdee91c8f",
-   "_first_seen": "2026-12-18"
+   "id": "b72d772c998d",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=478093",
-   "title": "The ministry of time",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1668045141.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "13d3dc883c1a",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=411948",
-   "title": "One Step Too Far",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593185412.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "569a23b1dc7a",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=94992",
-   "title": "Paris",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0385535309.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "ed179588b44b",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=229845",
-   "title": "Digging for dinosaurs",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778714837.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "2222941a5b98",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=514224",
-   "title": "Firefox moon",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/125037264X.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "2e48680fb385",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=225991",
-   "title": "My ballet class",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0688802532.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "04fb2dd217c6",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532326",
-   "title": "Knight Owl's little Christmas",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0316587508.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "68c52ec303a9",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532345",
-   "title": "Organic chemistry for babies",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1492671169.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "f02307188b28",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=329180",
-   "title": "Backyard bugs",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0553521055.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "4b19fa279654",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=530633",
-   "title": "The first flame",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0374393141.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "8af3d0c9f705",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532054",
-   "title": "The trusted",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=528548",
+   "title": "Pocket Peaches",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "e88834e717e7",
-   "_first_seen": "2026-12-18"
+   "id": "60b1d634d4c6",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532711",
-   "title": "Cat + Crazy, Volume 6.",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1506747132.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "9dc4c47674e8",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=446485",
-   "title": "Peekaboo Rex!",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1665928409.01.LZZZZZZZ.jpg",
-   "record_type": "library_book",
-   "source_label": "Grace Balloch Memorial Library",
-   "kind": "library_book",
-   "source": "spearfish_library",
-   "id": "b757a40b9c7c",
-   "_first_seen": "2026-12-18"
-  },
-  {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=531488",
-   "title": "I've got a dog!",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532860",
+   "title": "Fight",
    "image_url": "",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "d2c7259c2b6c",
-   "_first_seen": "2026-12-18"
+   "id": "012fbadeb6df",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532715",
-   "title": "The clockwork menagerie",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1774887428.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=524420",
+   "title": "He who fights with monsters.",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1638493456.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "56d638b5a619",
-   "_first_seen": "2026-12-18"
+   "id": "62978253b20a",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=529953",
-   "title": "Witches of questionable intent",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593819772.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532337",
+   "title": "There's a bear on my chair",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/153620014X.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "c2d7c68b7449",
-   "_first_seen": "2026-12-18"
+   "id": "bd5a57cdd25c",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=381076",
-   "title": "The mysteries of the universe",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1465499334.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532646",
+   "title": "The Boy & the Island",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250903149.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "1f6697edac34",
-   "_first_seen": "2026-12-18"
+   "id": "6786b104e682",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=501670",
-   "title": "Pocket Peaches at the fair",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1524878650.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532869",
+   "title": "Take cover",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1546131779.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "a59ff8c15e16",
-   "_first_seen": "2026-12-18"
+   "id": "6de1eaa9d9eb",
+   "_first_seen": "2026-12-19"
   },
   {
    "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526009",
@@ -953,26 +953,59 @@
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532485",
-   "title": "Jackalope",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1250454913.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532628",
+   "title": "Atlas of borders",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0500030499.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "bfb19e482dec",
-   "_first_seen": "2026-12-18"
+   "id": "541c45dd175d",
+   "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=428232",
-   "title": "How to say hello to a worm",
-   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0593226798.01.LZZZZZZZ.jpg",
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532697",
+   "title": "What time is given",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0764244310.01.LZZZZZZZ.jpg",
    "record_type": "library_book",
    "source_label": "Grace Balloch Memorial Library",
    "kind": "library_book",
    "source": "spearfish_library",
-   "id": "1b94a4728054",
-   "_first_seen": "2026-12-18"
+   "id": "ba5d04424a36",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=526956",
+   "title": "Destiny rising",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0778305937.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "58d895b318f2",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=532728",
+   "title": "Shiba Inu rooms",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/1974766837.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "d38ba52d0118",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://spearfish.blackhills.bywatersolutions.com/cgi-bin/koha/opac-detail.pl?biblionumber=520352",
+   "title": "The story of stories",
+   "image_url": "https://images-na.ssl-images-amazon.com/images/P/0063438690.01.LZZZZZZZ.jpg",
+   "record_type": "library_book",
+   "source_label": "Grace Balloch Memorial Library",
+   "kind": "library_book",
+   "source": "spearfish_library",
+   "id": "fb72a37d9dc7",
+   "_first_seen": "2026-12-19"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "Spearfish Chamber",
  "kind": "event",
  "url": "https://business.spearfishchamber.org/events/calendar/",
- "fetched_at": "2026-12-18T07:27:59-07:00",
- "count": 20,
+ "fetched_at": "2026-12-19T06:38:41-07:00",
+ "count": 21,
  "records": [
   {
    "url": "https://business.spearfishchamber.org/events/details/christmas-shoppers-village-12-05-2026-30897",
@@ -25,26 +25,6 @@
    "date": "2026-12-05",
    "event_category": "community",
    "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://business.spearfishchamber.org/events/details/spell-jar-bar-ornament-edition-30913",
-   "title": "Spell Jar Bar Ornament Edition",
-   "slug": "spell-jar-bar-ornament-edition",
-   "start_dt": "2026-12-17T18:30:00-07:00",
-   "end_dt": "2026-12-17T19:30:00-07:00",
-   "location": "Let's Rock Crystal Shop 344 E Colorado Blvd Unit #1 Spearfish, SD,57783",
-   "description": "??? SPELL JAR NIGHT - ORNAMENT EDITION! ??? A little magic, a little intention, and a whole lot of creativity! ?? Join us at Let's Rock Crystal Shop for a fun and magical evening as we create our very own Spell Jar Ornaments! Create a beautiful, one-of-a-kind spell jar ornament filled with your own personal intentions! You'll get to choose from a variety of herbs, crystals, and charms to create an ornament that reflects whatever energy you'd like to welcome into your life. ? Love & Self-Love ? Protection & Peace ? Abundance & Prosperity ? Healing & Harmony ? Happiness & New Beginnings ? Or any intention your heart desires! Whether you hang it on your Christmas tree, gift it to someone special, or keep it in your sacred space, your ornament will serve as a beautiful reminder of the intentions you're setting. ?? All supplies are included! Just bring yourself, your creativity, and a little holiday magic! ?? Make it. Fill it. Set your intention. Take your magic home! ?? Grab a friend and join us for a magical evening at Let's Rock Crystal Shop!",
-   "record_type": "event",
-   "source_label": "Spearfish Chamber",
-   "kind": "event",
-   "source": "spearfish_chamber",
-   "id": "194286e297f4",
-   "start": "2026-12-17T18:30:00-07:00",
-   "end": "2026-12-17T19:30:00-07:00",
-   "all_day": false,
-   "date": "2026-12-17",
-   "event_category": "community",
-   "_first_seen": "2026-11-16"
   },
   {
    "url": "https://business.spearfishchamber.org/events/details/gold-creek-choir-feat-john-nelson-friends-30914",
@@ -187,6 +167,26 @@
    "_first_seen": "2026-12-02"
   },
   {
+   "url": "https://business.spearfishchamber.org/events/details/northern-hills-republican-women-monthly-meeting-30930-30930",
+   "title": "Northern Hills Republican Women Monthly Meeting",
+   "slug": "northern-hills-republican-women-monthly-meeting",
+   "start_dt": "2027-01-05T11:30:00-07:00",
+   "end_dt": "2027-01-05T14:00:00-07:00",
+   "location": "Spearfish VFW (3102 E. Fairground Loop, Spearfish)",
+   "description": "The subject will be Limestone Mining and the future of Lawrence County with a Guest Speaker- Mike Davies.",
+   "record_type": "event",
+   "source_label": "Spearfish Chamber",
+   "kind": "event",
+   "source": "spearfish_chamber",
+   "id": "5f53fa30674e",
+   "start": "2027-01-05T11:30:00-07:00",
+   "end": "2027-01-05T14:00:00-07:00",
+   "all_day": false,
+   "date": "2027-01-05",
+   "event_category": "community",
+   "_first_seen": "2026-12-19"
+  },
+  {
    "url": "https://business.spearfishchamber.org/events/details/rotary-northern-black-hills-01-06-2027-30065",
    "title": "Rotary - Northern Black Hills",
    "slug": "rotary-northern-black-hills",
@@ -205,6 +205,26 @@
    "date": "2027-01-06",
    "event_category": "community",
    "_first_seen": "2026-12-02"
+  },
+  {
+   "url": "https://business.spearfishchamber.org/events/details/fundraising-luncheon-01-08-2027-30929",
+   "title": "Fundraising Luncheon",
+   "slug": "fundraising-luncheon",
+   "start_dt": "2027-01-08T10:30:00-07:00",
+   "end_dt": "2027-01-08T12:00:00-07:00",
+   "location": "Spearfish Senior Center 1306 N 10th St Spearfish, SD 57783",
+   "description": "The Spearfish Senior Center will be hosting their monthly fundraising Birthday Luncheon at 11:30AM on Friday, Jan 8, 2027. Meal, dessert, & coffee for $10 donation. Guest speaker Deb Tridle, Lawrence County Treasurer. Special music by Ivan Kloefkorn and Arne Koski. Roses By Zonta, and Perkins pie drawing for all Senior Center members who celebrate a birthday this month! Open to the public. The luncheon will be held at the Spearfish Senior Citizen Center at 1306 N 10th St. in Spearfish.",
+   "record_type": "event",
+   "source_label": "Spearfish Chamber",
+   "kind": "event",
+   "source": "spearfish_chamber",
+   "id": "d0be1316f70d",
+   "start": "2027-01-08T10:30:00-07:00",
+   "end": "2027-01-08T12:00:00-07:00",
+   "all_day": false,
+   "date": "2027-01-08",
+   "event_category": "community",
+   "_first_seen": "2026-12-19"
   },
   {
    "url": "https://business.spearfishchamber.org/events/details/nh-master-gardener-s-meeting-01-09-2027-14961",
