@@ -3,8 +3,8 @@
  "name": "Spearfish Chamber",
  "kind": "event",
  "url": "https://business.spearfishchamber.org/events/calendar/",
- "fetched_at": "2026-12-19T06:38:41-07:00",
- "count": 21,
+ "fetched_at": "2026-12-20T06:50:25-07:00",
+ "count": 20,
  "records": [
   {
    "url": "https://business.spearfishchamber.org/events/details/christmas-shoppers-village-12-05-2026-30897",
@@ -25,26 +25,6 @@
    "date": "2026-12-05",
    "event_category": "community",
    "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://business.spearfishchamber.org/events/details/gold-creek-choir-feat-john-nelson-friends-30914",
-   "title": "Gold Creek Choir feat. John Nelson & Friends",
-   "slug": "gold-creek-choir-feat-john-nelson-friends",
-   "start_dt": "2026-12-18T13:00:00-07:00",
-   "end_dt": "2026-12-18T14:00:00-07:00",
-   "location": "High Plains Western Heritage Center 825 Heritage Dr. Spearfish, SD 57783",
-   "description": "Join John Nelson & friends for an afternoon of lively, lighthearted folk music, and browse handcrafted gifts by local artists and craftsman at the Christmas Shoppers Village market. Free admission. Music: 1-2pm Craft Market: 9am-4pm",
-   "record_type": "event",
-   "source_label": "Spearfish Chamber",
-   "kind": "event",
-   "source": "spearfish_chamber",
-   "id": "593747153d42",
-   "start": "2026-12-18T13:00:00-07:00",
-   "end": "2026-12-18T14:00:00-07:00",
-   "all_day": false,
-   "date": "2026-12-18",
-   "event_category": "community",
-   "_first_seen": "2026-11-16"
   },
   {
    "url": "https://business.spearfishchamber.org/events/details/cookie-walk-fundraiser-12-19-2026-30917",

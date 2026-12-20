@@ -3,7 +3,7 @@
  "name": "Black Hills Pioneer",
  "kind": "job",
  "url": "https://www.bhpioneer.com/classifieds/job/",
- "fetched_at": "2026-12-18T07:27:24-07:00",
+ "fetched_at": "2026-12-20T06:50:07-07:00",
  "count": 8,
  "records": [
   {
@@ -35,17 +35,31 @@
    "_first_seen": "2026-12-16"
   },
   {
+   "url": "https://www.bhpioneer.com/classifieds/job/fulltime/bridal-stylist-wanted/ad_9542a349-97ca-53dd-8771-f015098b582b.html",
+   "title": "BRIDAL STYLIST WANTED.",
+   "slug": "bridal-stylist-wanted",
+   "category": "Full time",
+   "published": "2026-12-18T09:02:57-07:00",
+   "record_type": "job",
+   "source_label": "Black Hills Pioneer",
+   "kind": "job",
+   "source": "bhpioneer_jobs",
+   "id": "acc8f4c68584",
+   "date": "2026-12-18",
+   "_first_seen": "2026-11-01"
+  },
+  {
    "url": "https://www.bhpioneer.com/classifieds/job/fulltime/bridal-seamstress-do/ad_74d29b54-68af-52f3-9176-9a4bac52803c.html",
    "title": "BRIDAL SEAMSTRESS. DO",
    "slug": "bridal-seamstress-do",
    "category": "Full time",
-   "published": "2026-12-17T10:01:19-07:00",
+   "published": "2026-12-18T09:02:57-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "170250927345",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "_first_seen": "2026-11-01"
   },
   {
@@ -53,41 +67,27 @@
    "title": "Black Hills State University invites qualified, self-motivated HVACR Technicians to",
    "slug": "black-hills-state-university-invites-qualified-self-motivated-hvacr-technicians",
    "category": "Full time",
-   "published": "2026-12-17T10:01:19-07:00",
+   "published": "2026-12-18T09:02:57-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "0f6c17eaf045",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "_first_seen": "2026-12-07"
-  },
-  {
-   "url": "https://www.bhpioneer.com/classifieds/job/fulltime/bridal-stylist-wanted/ad_9542a349-97ca-53dd-8771-f015098b582b.html",
-   "title": "BRIDAL STYLIST WANTED.",
-   "slug": "bridal-stylist-wanted",
-   "category": "Full time",
-   "published": "2026-12-17T10:01:19-07:00",
-   "record_type": "job",
-   "source_label": "Black Hills Pioneer",
-   "kind": "job",
-   "source": "bhpioneer_jobs",
-   "id": "acc8f4c68584",
-   "date": "2026-12-17",
-   "_first_seen": "2026-11-01"
   },
   {
    "url": "https://www.bhpioneer.com/classifieds/job/parttime/job-vacancy-lead-deadwood-school-district-40-1/ad_2dbe20b2-1c94-5f31-a6fe-61ab58417d78.html",
    "title": "JOB VACANCY. LEAD-DEADWOOD SCHOOL DISTRICT 40-1.",
    "slug": "job-vacancy-lead-deadwood-school-district-40-1",
    "category": "Part time",
-   "published": "2026-12-17T10:01:19-07:00",
+   "published": "2026-12-18T09:02:57-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "ae0849a06ac0",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "_first_seen": "2026-12-17"
   },
   {
@@ -95,13 +95,13 @@
    "title": "LANTIS ENTERPRISE SEEKING",
    "slug": "lantis-enterprise-seeking",
    "category": "Full time",
-   "published": "2026-12-17T10:01:20-07:00",
+   "published": "2026-12-18T09:02:57-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "bbbbbf5697cd",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "_first_seen": "2026-11-11"
   },
   {
@@ -109,13 +109,13 @@
    "title": "HELP WANTED: Town of Newell Finance Clerk. Part-Time. The Town",
    "slug": "help-wanted-town-of-newell-finance-clerk-part-time-the-town",
    "category": "Part time",
-   "published": "2026-12-17T10:01:20-07:00",
+   "published": "2026-12-18T09:02:57-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "c5230ec4c4be",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "_first_seen": "2026-11-01"
   }
  ]
