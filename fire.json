@@ -3,10 +3,12 @@
  "name": "Fire danger & wildfires",
  "kind": "fire",
  "url": "https://www.weather.gov/unr/",
- "fetched_at": "2026-12-20T10:58:09-07:00",
+ "fetched_at": "2026-12-20T15:53:14-07:00",
  "data": {
-  "errors": [],
-  "incidents": [],
+  "errors": [
+   "incidents: HTTPError: 403 Client Error: Forbidden for url: https://inciweb.wildfire.gov/accessible-view"
+  ],
+  "incidents": null,
   "danger": {
    "issued": "345 AM MST Sun Dec 20 2026",
    "zones": [
