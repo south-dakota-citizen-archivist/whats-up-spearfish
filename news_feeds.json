@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-20T00:07:50-07:00",
- "count": 75,
+ "fetched_at": "2026-12-20T10:29:15-07:00",
+ "count": 76,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/20/midwest-is-less-red-than-maybe-we-assumed-politico-columnist-tells-south-dakotans/",
@@ -1130,6 +1130,21 @@
    "id": "5cd4db139a94",
    "date": "2026-12-19",
    "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/20/millions-bet-on-south-dakota-election-contests-in-2026-through-prediction-markets/",
+   "title": "Millions bet on South Dakota election contests in 2026 through prediction markets",
+   "slug": "south-dakota-searchlight-millions-bet-on-south-dakota-election-contests-in-2026",
+   "published": "2026-12-20",
+   "byline": "John Hult",
+   "description": "At one point on the morning before Election Day, the prediction market Kalshi listed a trading volume of $722,000 on the outcome of the U.S. Senate race in South Dakota. The trades had built up through contracts exchanged between Kalshi users betting against one another on a win for Republican incumbent Mike Rounds or independent [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "c633bdcddc5c",
+   "date": "2026-12-20",
+   "_first_seen": "2026-12-20"
   }
  ]
 }
