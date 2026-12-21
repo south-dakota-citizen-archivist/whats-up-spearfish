@@ -3,7 +3,7 @@
  "name": "Black Hills Pioneer",
  "kind": "news",
  "url": "https://www.bhpioneer.com/",
- "fetched_at": "2026-12-21T00:56:40-07:00",
+ "fetched_at": "2026-12-21T14:17:09-07:00",
  "count": 246,
  "records": [
   {
@@ -3517,21 +3517,6 @@
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://www.bhpioneer.com/local_news/bill-with-funding-to-study-three-missouri-river-pipeline-projects-heads-to-trump-s-desk/article_bd33d3e8-287e-4051-9298-60c9cc544882.html",
-   "title": "Bill with funding to study three Missouri River pipeline projects heads to Trump’s desk",
-   "slug": "black-hills-pioneer-bill-with-funding-to-study-three-missouri-river-pipeline-to",
-   "published": "2026-12-19",
-   "byline": "By Joshua Haiar Southdakotasearchlight.com",
-   "description": "Interstate 90 crosses the Missouri River with a bridge in Chamberlain.",
-   "record_type": "news",
-   "source_label": "Black Hills Pioneer",
-   "kind": "news",
-   "source": "black_hills_pioneer",
-   "id": "310dc2e641b6",
-   "date": "2026-12-19",
-   "_first_seen": "2026-12-19"
-  },
-  {
    "url": "https://www.bhpioneer.com/local_news/barn-on-highway-79-a-complete-loss-after-tractor-fire-spreads-to-structure/article_53a40a0d-17a7-4e28-868e-db0542886aad.html",
    "title": "Barn on Highway 79 a ‘complete loss’ after tractor fire spreads to structure",
    "slug": "black-hills-pioneer-barn-on-highway-79-a-complete-loss-after-tractor-fire-to",
@@ -3652,21 +3637,6 @@
    "_first_seen": "2026-12-19"
   },
   {
-   "url": "https://www.bhpioneer.com/local_news/sturgis-man-chosen-to-represent-sd-in-faces-of-us/article_8ac98a72-dad4-4db4-a7d7-8e1637ffc98b.html",
-   "title": "Sturgis man chosen to represent SD in ‘Faces of US’",
-   "slug": "black-hills-pioneer-sturgis-man-chosen-to-represent-sd-in-faces-of-us",
-   "published": "2026-12-19",
-   "byline": "By Wendy Pitlick Black Hills Pioneer",
-   "description": "Sasha Haleta, owner of Sasha’s Cycles in Sturgis, represents South Dakota in the “Faces of US” painting that commemorates America’s 250th anniversary. This photograph of Sasha Haleta, covered in mud after a ride near Bear Butte, is what artist Jim Campbell used to paint a portrait of the Sturgis biker. Courtesy photo",
-   "record_type": "news",
-   "source_label": "Black Hills Pioneer",
-   "kind": "news",
-   "source": "black_hills_pioneer",
-   "id": "78a8f0eed8a8",
-   "date": "2026-12-19",
-   "_first_seen": "2026-12-19"
-  },
-  {
    "url": "https://www.bhpioneer.com/local_news/lead-pd-reminds-residents-to-lock-vehicles/article_6263c576-b25e-4a94-9fa4-5aa443d6a5d7.html",
    "title": "Lead PD reminds residents to lock vehicles",
    "slug": "black-hills-pioneer-lead-pd-reminds-residents-to-lock-vehicles",
@@ -3693,6 +3663,36 @@
    "kind": "news",
    "source": "black_hills_pioneer",
    "id": "ea521cb80f63",
+   "date": "2026-12-19",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://www.bhpioneer.com/local_news/sturgis-man-chosen-to-represent-sd-in-faces-of-us/article_8ac98a72-dad4-4db4-a7d7-8e1637ffc98b.html",
+   "title": "Sturgis man chosen to represent SD in ‘Faces of US’",
+   "slug": "black-hills-pioneer-sturgis-man-chosen-to-represent-sd-in-faces-of-us",
+   "published": "2026-12-19",
+   "byline": "By Wendy Pitlick Black Hills Pioneer",
+   "description": "Sasha Haleta, owner of Sasha’s Cycles in Sturgis, represents South Dakota in the “Faces of US” painting that commemorates America’s 250th anniversary. This photograph of Sasha Haleta, covered in mud after a ride near Bear Butte, is what artist Jim Campbell used to paint a portrait of the Sturgis biker. Courtesy photo",
+   "record_type": "news",
+   "source_label": "Black Hills Pioneer",
+   "kind": "news",
+   "source": "black_hills_pioneer",
+   "id": "78a8f0eed8a8",
+   "date": "2026-12-19",
+   "_first_seen": "2026-12-19"
+  },
+  {
+   "url": "https://www.bhpioneer.com/local_news/bill-with-funding-to-study-three-missouri-river-pipeline-projects-heads-to-trump-s-desk/article_bd33d3e8-287e-4051-9298-60c9cc544882.html",
+   "title": "Bill with funding to study three Missouri River pipeline projects heads to Trump’s desk",
+   "slug": "black-hills-pioneer-bill-with-funding-to-study-three-missouri-river-pipeline-to",
+   "published": "2026-12-19",
+   "byline": "By Joshua Haiar Southdakotasearchlight.com",
+   "description": "Interstate 90 crosses the Missouri River with a bridge in Chamberlain.",
+   "record_type": "news",
+   "source_label": "Black Hills Pioneer",
+   "kind": "news",
+   "source": "black_hills_pioneer",
+   "id": "310dc2e641b6",
    "date": "2026-12-19",
    "_first_seen": "2026-12-19"
   }

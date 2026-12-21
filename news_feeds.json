@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-21T00:56:40-07:00",
- "count": 73,
+ "fetched_at": "2026-12-21T14:17:10-07:00",
+ "count": 74,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/21/south-dakota-cant-recruit-its-way-out-of-a-workforce-problem/",
@@ -442,21 +442,6 @@
    "_first_seen": "2026-12-03"
   },
   {
-   "url": "https://www.sdnewswatch.org/fact-brief-south-dakota-hemp-thc-drinks-gummies-ban/",
-   "title": "Fact brief: Is South Dakota banning hemp-based THC drinks and gummies?",
-   "slug": "sd-newswatch-fact-brief-is-south-dakota-banning-hemp-based-thc-drinks-and",
-   "published": "2026-12-04",
-   "byline": "Emily DeCock",
-   "description": "A farm bill \"loophole\" has allowed the products to be sold in states that have not legalized recreational marijuana.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "22a6e3323f8f",
-   "date": "2026-12-04",
-   "_first_seen": "2026-12-04"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/04/small-but-growing-number-of-south-dakota-families-choose-out-of-hospital-births/",
    "title": "Small but growing number of South Dakota families choose out-of-hospital births",
    "slug": "south-dakota-searchlight-small-but-growing-number-of-south-dakota-families-out",
@@ -498,6 +483,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "68692d345eb2",
+   "date": "2026-12-04",
+   "_first_seen": "2026-12-04"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-south-dakota-hemp-thc-drinks-gummies-ban/",
+   "title": "Fact brief: Is South Dakota banning hemp-based THC drinks and gummies?",
+   "slug": "sd-newswatch-fact-brief-is-south-dakota-banning-hemp-based-thc-drinks-and",
+   "published": "2026-12-04",
+   "byline": "Emily DeCock",
+   "description": "A farm bill \"loophole\" has allowed the products to be sold in states that have not legalized recreational marijuana.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "22a6e3323f8f",
    "date": "2026-12-04",
    "_first_seen": "2026-12-04"
   },
@@ -1100,6 +1100,21 @@
    "id": "c633bdcddc5c",
    "date": "2026-12-20",
    "_first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-sentences-suspended/",
+   "title": "What does it take to put an abuser behind bars?",
+   "slug": "sd-newswatch-what-does-it-take-to-put-an-abuser-behind-bars",
+   "published": "2026-12-21",
+   "byline": "Megan Luther",
+   "description": "South Dakota offenders repeatedly sentenced to suspended jail time for domestic violence. \"Honestly, it's embarrassing.\"",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "97e28bed869b",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-21"
   }
  ]
 }
