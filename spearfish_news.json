@@ -3,8 +3,8 @@
  "name": "City of Spearfish News Flash",
  "kind": "press_release",
  "url": "https://www.spearfish.gov/CivicAlerts.aspx",
- "fetched_at": "2026-12-20T06:50:27-07:00",
- "count": 7,
+ "fetched_at": "2026-12-21T12:59:25-07:00",
+ "count": 8,
  "records": [
   {
    "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=586",
@@ -110,6 +110,21 @@
    "id": "e3dcde81d92a",
    "date": "2026-12-08",
    "_first_seen": "2026-11-07"
+  },
+  {
+   "url": "https://www.spearfish.gov/CivicAlerts.aspx?aid=593",
+   "title": "Free Christmas Tree Drop-Off and Holiday Schedule",
+   "slug": "free-christmas-tree-drop-off-and-holiday-schedule",
+   "description": "The city is announcing the free tree drop-off sites and dates for this year, garbage pick up changes for the holiday, and upcoming closures.",
+   "published": "2026-12-21T09:47:10-07:00",
+   "start_dt": "Mon, 21 Dec 2026 09:47:10 -0700",
+   "record_type": "press_release",
+   "source_label": "City of Spearfish",
+   "kind": "press_release",
+   "source": "spearfish_news",
+   "id": "9e0d4b1c3d48",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-21"
   }
  ]
 }

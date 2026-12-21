@@ -3,7 +3,7 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-20T06:50:38-07:00",
+ "fetched_at": "2026-12-21T13:01:45-07:00",
  "count": 68,
  "records": [
   {
@@ -2087,7 +2087,7 @@
   {
    "report_no": "2026.109",
    "year": 2026,
-   "title": "ATP- Grandview Elementary",
+   "title": "ATP Grandview Elementary",
    "status": "Open",
    "category": "Petroleum",
    "material": "Diesel",
@@ -2095,7 +2095,7 @@
    "street": "3301 Grandview Dr",
    "city": "Rapid City",
    "county": "Pennington",
-   "responsible_party": "Rapid City School District 51-4",
+   "responsible_party": "Rapid City School District 51 4",
    "lat": 44.05358,
    "lon": -103.21768,
    "pdfs": [
@@ -8747,7 +8747,7 @@
   {
    "report_no": "2025.007",
    "year": 2025,
-   "title": "Semi vs Sedan - Diesel Release",
+   "title": "Semi vs Sedan Diesel Release",
    "status": "Open",
    "category": "Petroleum",
    "material": "Diesel",
@@ -8755,7 +8755,7 @@
    "street": "Highway 18, mm 41",
    "city": "Hot Springs",
    "county": "Fall River",
-   "responsible_party": "New Prime Inc.",
+   "responsible_party": "New Prime Inc",
    "lat": 43.41316,
    "lon": -103.44711,
    "pdfs": [

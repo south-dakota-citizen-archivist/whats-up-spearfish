@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-20T06:50:04-07:00",
+ "fetched_at": "2026-12-21T12:59:03-07:00",
  "count": 8,
  "records": [
   {
@@ -15,39 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-20",
-     "times": [
-      {
-       "time": "11:45",
-       "luxury": true
-      },
-      {
-       "time": "12:00",
-       "luxury": false
-      },
-      {
-       "time": "14:45",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-21",
      "times": [
@@ -168,31 +135,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-20",
-     "times": [
-      {
-       "time": "11:30",
-       "luxury": false
-      },
-      {
-       "time": "11:45",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": true
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-21",
      "times": [
       {
@@ -290,23 +232,6 @@
    "ends": "2026-12-22",
    "showtimes": [
     {
-     "date": "2026-12-20",
-     "times": [
-      {
-       "time": "11:30",
-       "luxury": false
-      },
-      {
-       "time": "14:45",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-22",
      "times": [
       {
@@ -342,23 +267,6 @@
    "runtime": 115,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-20",
-     "times": [
-      {
-       "time": "12:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-12-21",
      "times": [
@@ -471,24 +379,6 @@
    "_first_seen": "2026-12-11"
   },
   {
-   "title": "Elf",
-   "url": "https://nhcinema.com/coming-soon#Elf",
-   "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3750/elf_elf_-_one_sheet__standard.jpg",
-   "rating": "PG",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "a54yC1etmVc",
-   "synopsis": "A human baby raised as an elf. A city where no one remembers the true meaning of Christmas. Will Ferrell (Old School) stars as Buddy, a human raised in the North Pole to be an elf. After wreaking havoc in the elf community due to his size, Buddy heads to New York City to find his place in the world, and track down his father. But life in the big city is not all sugarplums and candy canes. His father is a \"Scrooge\" and his eight-year-old stepbrother doesn't believe in Santa. Even the snowmen aren't friendly in New York. In fact, they don't even speak. Worst of all, everyone has forgotten the true meaning of Christmas, and it's up to Buddy and his simple elf ways to win over his family, realize his destiny and, ultimately, save Christmas for New York and the world.",
-   "slug": "elf",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "c810aa024dd5",
-   "_first_seen": "2026-12-07"
-  },
-  {
    "title": "Jumanji: Open World",
    "url": "https://nhcinema.com/coming-soon#Jumanji%3A%20Open%20World",
    "status": "soon",
@@ -523,6 +413,24 @@
    "source": "nhcinema",
    "id": "9024a3df386a",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "title": "Mr. Irrelevant",
+   "url": "https://nhcinema.com/coming-soon#Mr.%20Irrelevant",
+   "status": "soon",
+   "image_url": "https://nhcinema.com/images/movies/3752/mr._irrelevant_mr._irrelevant_-_one_sheet__standard.jpg",
+   "rating": "PG-13",
+   "runtime": null,
+   "no_passes": false,
+   "trailer": "JekP9UleNaQ",
+   "synopsis": "Mr. Irrelevant is the inspiring true story of John Tuggle (David Corenswet), the last player selected in the last round of the 1983 NFL draft by the New York Giants. A true underdog, Tuggle defied expectations on the field and off for his then first-year head coach, Bill Parcells (Michael Shannon), his newfound love (Isabel May), and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+   "slug": "mr-irrelevant",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "2e6a896b0fe0",
+   "_first_seen": "2026-12-21"
   }
  ]
 }
