@@ -3,8 +3,8 @@
  "name": "Black Hills National Forest",
  "kind": "press_release",
  "url": "https://www.fs.usda.gov/r02/blackhills/newsroom/releases",
- "fetched_at": "2026-12-21T12:58:51-07:00",
- "count": 3,
+ "fetched_at": "2026-12-22T12:37:47-07:00",
+ "count": 4,
  "records": [
   {
    "url": "https://www.fs.usda.gov/r02/blackhills/newsroom/releases/stage-1-fire-restrictions-rescinded-black-hills-national-forest",
@@ -47,6 +47,20 @@
    "id": "09b4721c7e82",
    "date": "2026-11-16",
    "_first_seen": "2026-11-16"
+  },
+  {
+   "url": "https://www.fs.usda.gov/r02/blackhills/newsroom/releases/black-hills-national-forest-prepares-motorized-trail-permit-sales",
+   "title": "Black Hills National Forest Prepares for Motorized Trail Permit Sales in 2027",
+   "slug": "bhnf-release-black-hills-national-forest-prepares-for-motorized-trail-permit-in",
+   "published": "2026-12-21",
+   "description": "(Custer, SD, December 21, 2026) - The 2027 motorized trail permits will go on sale at the ranger district offices and local vendor locations by…",
+   "record_type": "press_release",
+   "source_label": "Black Hills National Forest",
+   "kind": "press_release",
+   "source": "bhnf",
+   "id": "2b94b633aada",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-22"
   }
  ]
 }

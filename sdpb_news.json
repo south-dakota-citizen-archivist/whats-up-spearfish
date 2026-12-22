@@ -3,8 +3,8 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-21T12:59:18-07:00",
- "count": 66,
+ "fetched_at": "2026-12-22T12:38:20-07:00",
+ "count": 71,
  "records": [
   {
    "url": "https://www.sdpb.org/business-economics/2026-11-22/clear-lake-weapons-maker-asks-state-to-continue-allowing-open-burning-detonation-of-hazardous-material-in-the-open-air",
@@ -1047,6 +1047,38 @@
    "_first_seen": "2026-12-20"
   },
   {
+   "url": "https://www.sdpb.org/politics/2026-12-21/farmers-pleased-to-see-farm-bill-on-presidents-desk-for-first-time-in-eight-years",
+   "title": "Farmers pleased to see Farm Bill on president's desk for first time in eight years",
+   "slug": "sdpb-farmers-pleased-to-see-farm-bill-on-president-s-desk-for-first-time-in",
+   "published": "2026-12-21",
+   "byline": "By Jackson Dircks",
+   "description": "The Farm Bill locks in safety net measures farmers say offer more stability. Corn farmers like the bill requiring more ethanol use, and cattle ranchers are cheering new supermarket labels saying where beef comes from.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/99/8c/2772a27d4b5cbf77d548772a652e/untitled-design-49.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "d4bce9fc03c6",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.sdpb.org/arts-life/2026-12-21/redlin-or-rodin-author-explores-the-inheritance-of-rural-art-and-scenery",
+   "title": "Redlin or Rodin? Author explores the inheritance of rural art and scenery",
+   "slug": "sdpb-redlin-or-rodin-author-explores-the-inheritance-of-rural-art-and-scenery",
+   "published": "2026-12-21",
+   "byline": "By Lori Walsh",
+   "description": "Before Christopher Vondracek had ever toured an art gallery, he had seen a Terry Redlin print hanging in his local Dairy Queen. His latest book questions the \"rural easel\" and how art both mirrors and obscures Midwestern life.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/b9/59/74fd94e944339ac5cdfd19d4fc0c/vondy.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "7942fc59a569",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-22"
+  },
+  {
    "url": "https://www.sdpb.org/business-economics/2026-12-21/jackley-company-buying-ai-chatbot-agrees-to-safety-protections",
    "title": "Jackley: Company buying AI chatbot agrees to safety protections",
    "slug": "sdpb-jackley-company-buying-ai-chatbot-agrees-to-safety-protections",
@@ -1061,6 +1093,54 @@
    "id": "2ca8e65e9c47",
    "date": "2026-12-21",
    "_first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://www.sdpb.org/business-economics/2026-12-22/rapid-city-council-approves-interim-ordinance-regulating-data-centers",
+   "title": "Rapid City Council approves interim ordinance regulating data centers",
+   "slug": "sdpb-rapid-city-council-approves-interim-ordinance-regulating-data-centers",
+   "published": "2026-12-22",
+   "byline": "By SDPB News Staff",
+   "description": "The Rapid City Council approved temporary rules laying down the groundwork for data center regulations in the city.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/6f/d6/26b1968b47ee87fcd718ea53b0dd/bac00fed25-rapid-city-hall.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "1e7dc632b53c",
+   "date": "2026-12-22",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.sdpb.org/education/2026-12-22/south-dakota-receives-federal-wavier-for-new-title-i-paraprofessional-requirements",
+   "title": "South Dakota receives federal wavier for new Title I paraprofessional requirements",
+   "slug": "sdpb-south-dakota-receives-federal-wavier-for-new-title-i-paraprofessional",
+   "published": "2026-12-22",
+   "byline": "By SDPB News Staff",
+   "description": "The South Dakota Department of Education is receiving federal approval to expand alternative pathways for paraprofessional qualifications.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/54/b3/3f9f80784f36997334504a332e1d/classroom-stock-image.png",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "ea12d85e08f1",
+   "date": "2026-12-22",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.sdpb.org/arts-life/2026-12-22/applications-for-south-dakota-arts-council-grants-now-open",
+   "title": "Applications for South Dakota Arts Council grants now open",
+   "slug": "sdpb-applications-for-south-dakota-arts-council-grants-now-open",
+   "published": "2026-12-22",
+   "byline": "By SDPB News Staff",
+   "description": "Artists and organizations looking for arts grants for fiscal year 2028 can now submit applications.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/3d/3a/2117dc1546e1baee994d5a0f47b9/untitled-4.png",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "9ac5de70cc59",
+   "date": "2026-12-22",
+   "_first_seen": "2026-12-22"
   }
  ]
 }

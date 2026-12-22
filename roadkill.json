@@ -3,7 +3,7 @@
  "name": "Wildlife carcass pickups",
  "kind": "stats",
  "url": "https://dot.sd.gov/",
- "fetched_at": "2026-12-21T13:00:24-07:00",
+ "fetched_at": "2026-12-22T12:39:53-07:00",
  "data": {
   "layer": "https://services1.arcgis.com/PwrabBhZHUggYYSp/ArcGIS/rest/services/service_45cc7abd52f846ce8ad10dba811a5535/FeatureServer/0",
   "bbox": {
@@ -13,6 +13,186 @@
    "ymax": 44.8
   },
   "records": [
+   {
+    "objectid": 76626,
+    "globalid": "303444c6-dbdd-4a0f-bbd7-305a79334fc4",
+    "date": "2026-12-22",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.522286,
+    "lon": -103.893403,
+    "date_raw": "2026-12-22T12:00:00-07:00",
+    "created": "2026-12-22T12:10:18-07:00",
+    "creator": "",
+    "edited": "2026-12-22T12:10:18-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19364,
+      "name": "Picture1-20261222-191000.jpg",
+      "type": "image/jpeg",
+      "size": 173044,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 76624,
+    "globalid": "4531ee6c-67ac-41bb-b4d0-3390fcc6313f",
+    "date": "2026-12-22",
+    "species": "White-tailed Deer",
+    "sex": "Female",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.477682,
+    "lon": -103.816595,
+    "date_raw": "2026-12-22T12:00:00-07:00",
+    "created": "2026-12-22T11:43:14-07:00",
+    "creator": "",
+    "edited": "2026-12-22T11:43:14-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19362,
+      "name": "Picture1-20261222-184256.jpg",
+      "type": "image/jpeg",
+      "size": 202277,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 76621,
+    "globalid": "86def406-b648-44d1-bfc5-2a04e71e5c7d",
+    "date": "2026-12-22",
+    "species": "White-tailed Deer",
+    "sex": "Female",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.460348,
+    "lon": -103.61827,
+    "date_raw": "2026-12-22T12:00:00-07:00",
+    "created": "2026-12-22T11:26:47-07:00",
+    "creator": "",
+    "edited": "2026-12-22T11:26:47-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19359,
+      "name": "Picture1-20261222-182625.jpg",
+      "type": "image/jpeg",
+      "size": 191655,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 76619,
+    "globalid": "3ed38115-b02f-4563-931f-6a897fbb5465",
+    "date": "2026-12-22",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.445943,
+    "lon": -103.59222,
+    "date_raw": "2026-12-22T12:00:00-07:00",
+    "created": "2026-12-22T11:20:30-07:00",
+    "creator": "",
+    "edited": "2026-12-22T11:20:30-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19357,
+      "name": "Picture1-20261222-182013.jpg",
+      "type": "image/jpeg",
+      "size": 164956,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 76618,
+    "globalid": "536c889c-ab9f-40fa-8555-c35240f65c73",
+    "date": "2026-12-22",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.423608,
+    "lon": -103.549086,
+    "date_raw": "2026-12-22T12:00:00-07:00",
+    "created": "2026-12-22T11:09:16-07:00",
+    "creator": "",
+    "edited": "2026-12-22T11:09:16-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19356,
+      "name": "Picture1-20261222-180901.jpg",
+      "type": "image/jpeg",
+      "size": 169768,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 76615,
+    "globalid": "3306e479-e7fb-483d-a38c-065a03fdd432",
+    "date": "2026-12-22",
+    "species": "Mule Deer",
+    "sex": "Female",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.117978,
+    "lon": -103.038517,
+    "date_raw": "2026-12-22T12:00:00-07:00",
+    "created": "2026-12-22T10:12:39-07:00",
+    "creator": "",
+    "edited": "2026-12-22T10:12:39-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19353,
+      "name": "Picture1-20261222-171224.jpg",
+      "type": "image/jpeg",
+      "size": 165235,
+      "keywords": "Picture1"
+     }
+    ]
+   },
    {
     "objectid": 76482,
     "globalid": "02230811-aa80-4f62-bbb0-76cb5468b2f6",
@@ -7355,18 +7535,18 @@
     "parentglobalid": "",
     "photos": [
      {
-      "id": 17657,
-      "name": "Picture2-20261127-215859.jpg",
-      "type": "image/jpeg",
-      "size": 50719,
-      "keywords": "Picture2"
-     },
-     {
       "id": 17656,
       "name": "Picture1-20261127-215853.jpg",
       "type": "image/jpeg",
       "size": 54384,
       "keywords": "Picture1"
+     },
+     {
+      "id": 17657,
+      "name": "Picture2-20261127-215859.jpg",
+      "type": "image/jpeg",
+      "size": 50719,
+      "keywords": "Picture2"
      }
     ]
    },

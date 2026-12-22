@@ -3,8 +3,8 @@
  "name": "City of Spearfish",
  "kind": "document",
  "url": "https://spearfishsd.portal.civicclerk.com/",
- "fetched_at": "2026-12-21T12:59:25-07:00",
- "count": 81,
+ "fetched_at": "2026-12-22T12:38:26-07:00",
+ "count": 82,
  "records": [
   {
    "event_id": 2195,
@@ -7515,9 +7515,262 @@
    "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
    "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2166",
    "has_media": true,
-   "media_url": "",
-   "media_page": "",
-   "chapters": [],
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/85f0783092.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2166/media",
+   "chapters": [
+    {
+     "id": 7063,
+     "t": 222,
+     "title": "1. Call to Order",
+     "sub": false
+    },
+    {
+     "id": 7064,
+     "t": 228,
+     "title": "2. Roll Call",
+     "sub": false
+    },
+    {
+     "id": 7065,
+     "t": 242,
+     "title": "3. Invocation",
+     "sub": false
+    },
+    {
+     "id": 7066,
+     "t": 248,
+     "title": "3.A. Grace Fellowship",
+     "sub": true
+    },
+    {
+     "id": 7067,
+     "t": 390,
+     "title": "4. Pledge of Allegiance",
+     "sub": false
+    },
+    {
+     "id": 7068,
+     "t": 413,
+     "title": "5. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7069,
+     "t": 492,
+     "title": "6. Public Comment -",
+     "sub": false
+    },
+    {
+     "id": 7070,
+     "t": 624,
+     "title": "7. Declaration of Any Potential Conflicts of Interest",
+     "sub": false
+    },
+    {
+     "id": 7071,
+     "t": 631,
+     "title": "8. Consent Agenda",
+     "sub": false
+    },
+    {
+     "id": 7072,
+     "t": 637,
+     "title": "8.A. Approve the minutes of the December 2, 2026, City Council study session.",
+     "sub": true
+    },
+    {
+     "id": 7073,
+     "t": 637,
+     "title": "8.B. Approve the minutes of the December 7, 2026, City Council regular session.",
+     "sub": true
+    },
+    {
+     "id": 7074,
+     "t": 639,
+     "title": "8.C. Approve the Treasurer's report dated November 30, 2026.",
+     "sub": true
+    },
+    {
+     "id": 7075,
+     "t": 651,
+     "title": "9. Added and Adjusted Wages",
+     "sub": false
+    },
+    {
+     "id": 7076,
+     "t": 656,
+     "title": "9.A. Approve the following wage additions and adjustments as budgeted. Regular Position Budgeted Position Wage Planner IYes (2027)$33.95Assistant Public Works Director Yes (2027 PW reorganization) $69.48Accounting Specialist Yes (2027) $33.13",
+     "sub": true
+    },
+    {
+     "id": 7077,
+     "t": 1445,
+     "title": "10. City Administrator",
+     "sub": false
+    },
+    {
+     "id": 7078,
+     "t": 1458,
+     "title": "10.A. Transfer ownership and stewardship of the Fassbender Photographic Collection to the City of Deadwood.",
+     "sub": true
+    },
+    {
+     "id": 7079,
+     "t": 2998,
+     "title": "11. Community Development",
+     "sub": false
+    },
+    {
+     "id": 7080,
+     "t": 3005,
+     "title": "11.A. Approve a special exception to § 154.023 Infrastructure Completion Prior to Recording Final Plat for Legacy Ranch Estates.",
+     "sub": true
+    },
+    {
+     "id": 7081,
+     "t": 3388,
+     "title": "12. Finance",
+     "sub": false
+    },
+    {
+     "id": 7082,
+     "t": 3391,
+     "title": "12.A. Approve the transfer of $204,000 of general Contingency budget authority to:General Fund - Fire - Wages$60,000General Fund - Electrical - Wages$10,000General Fund - Electrical - Electrical Repairs$6,000General Fund - Rec Center - Credit Card Fees$34,000General Fund - Rec Center - Repair of Structures$40,000Wildland Fire Fund - Fire - Volunteer Wages$4,000Fire Capital Fund - Fire - Buildings and Structures$50,000",
+     "sub": true
+    },
+    {
+     "id": 7083,
+     "t": 3500,
+     "title": "12.B. Approve an interfund advance from the General Fund to the Hotel Business Improvement District fund for $20,000 to be reversed January 2, 2027.",
+     "sub": true
+    },
+    {
+     "id": 7084,
+     "t": 3619,
+     "title": "12.C. Transfer $326,389.45 from Second Penny Sales Tax Fund back to General Fund.",
+     "sub": true
+    },
+    {
+     "id": 7085,
+     "t": 3690,
+     "title": "12.D. Approve a $200,000 abatement for 2026 property taxes payable in 2027 for property located at 240 E. Michigan Street under the Disabled Veteran Exemption §10-4-40.",
+     "sub": true
+    },
+    {
+     "id": 7086,
+     "t": 3761,
+     "title": "12.E. Approve a $200,000 abatement for 2026 property taxes payable in 2027 for property located at 289 Centauri Ave. under the Disabled Veteran Exemption §10-4-40.",
+     "sub": true
+    },
+    {
+     "id": 7087,
+     "t": 3804,
+     "title": "13. Parks and Recreation",
+     "sub": false
+    },
+    {
+     "id": 7088,
+     "t": 3805,
+     "title": "13.A. Approve Forebay Trails System Final Design.",
+     "sub": true
+    },
+    {
+     "id": 7089,
+     "t": 702,
+     "title": "13.B. Approve long-term lease agreement with Northern Hills Chinook.",
+     "sub": true
+    },
+    {
+     "id": 7090,
+     "t": 4147,
+     "title": "14. Public Works",
+     "sub": false
+    },
+    {
+     "id": 7091,
+     "t": 4150,
+     "title": "14.A. Approve the Final Under/Over Change Order #4 for the Colorado Blvd Chip Seal project with a net decrease of $66,351.39 and revising the Overall Completion Date to October 23,2026.",
+     "sub": true
+    },
+    {
+     "id": 7092,
+     "t": 4620,
+     "title": "14.A.1. Approve the Certificate of Final Completion and Acceptance dated October 23rd, 2026 as the start of the one (1) year warranty.",
+     "sub": true
+    },
+    {
+     "id": 7093,
+     "t": 4765,
+     "title": "14.B. Approve Change Order #2 for the Wyoming Court and Yellowstone Place Drainage Project with a net decrease of $1,722.90.",
+     "sub": true
+    },
+    {
+     "id": 7094,
+     "t": 4996,
+     "title": "15. Approve the Bills",
+     "sub": false
+    },
+    {
+     "id": 7095,
+     "t": 4999,
+     "title": "15.A. Approve the Bill List dated December 21, 2026.",
+     "sub": true
+    },
+    {
+     "id": 7096,
+     "t": 5052,
+     "title": "15.B. Approve the Interim Bill List dated December 9, 2026.",
+     "sub": true
+    },
+    {
+     "id": 7097,
+     "t": 5101,
+     "title": "16. Mayor and Council Discussion",
+     "sub": false
+    },
+    {
+     "id": 7098,
+     "t": 5110,
+     "title": "16.A. Appoint Megan Lipp to the Library Board of Trustees for a 3-year term, to begin January 1, 2027 and end December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7099,
+     "t": 5157,
+     "title": "16.B. Appoint Michaela Madrid to the Art in Public Places Advisory Board to fill an open position with a term ending December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7100,
+     "t": 5239,
+     "title": "16.C. Re-appoint Sheleen Bauer to the Library Board of Trustees for a 3-year term, beginning January 1, 2027 and ending December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7101,
+     "t": 5266,
+     "title": "17. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7102,
+     "t": 5401,
+     "title": "18. Executive Session",
+     "sub": false
+    },
+    {
+     "id": 7103,
+     "t": 5401,
+     "title": "18.A. Hold an executive session for the purpose of consulting with legal counsel about proposed or pending litigation pursuant to SDCL 1-25-2(3).",
+     "sub": true
+    },
+    {
+     "id": 7104,
+     "t": 5468,
+     "title": "19. Adjournment",
+     "sub": false
+    }
+   ],
    "join_url": "https://us02web.zoom.us/j/87988270766",
    "record_type": "document",
    "source_label": "City of Spearfish",
@@ -7531,6 +7784,284 @@
    "published": "2026-12-21T17:30:00-07:00",
    "date": "2026-12-21",
    "_first_seen": "2026-12-19"
+  },
+  {
+   "event_id": 2166,
+   "event_name": "City Council Meeting",
+   "category": "City Council",
+   "start_dt": "2026-12-21T17:30:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2166",
+   "has_media": true,
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/85f0783092.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2166/media",
+   "chapters": [
+    {
+     "id": 7063,
+     "t": 222,
+     "title": "1. Call to Order",
+     "sub": false
+    },
+    {
+     "id": 7064,
+     "t": 228,
+     "title": "2. Roll Call",
+     "sub": false
+    },
+    {
+     "id": 7065,
+     "t": 242,
+     "title": "3. Invocation",
+     "sub": false
+    },
+    {
+     "id": 7066,
+     "t": 248,
+     "title": "3.A. Grace Fellowship",
+     "sub": true
+    },
+    {
+     "id": 7067,
+     "t": 390,
+     "title": "4. Pledge of Allegiance",
+     "sub": false
+    },
+    {
+     "id": 7068,
+     "t": 413,
+     "title": "5. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7069,
+     "t": 492,
+     "title": "6. Public Comment -",
+     "sub": false
+    },
+    {
+     "id": 7070,
+     "t": 624,
+     "title": "7. Declaration of Any Potential Conflicts of Interest",
+     "sub": false
+    },
+    {
+     "id": 7071,
+     "t": 631,
+     "title": "8. Consent Agenda",
+     "sub": false
+    },
+    {
+     "id": 7072,
+     "t": 637,
+     "title": "8.A. Approve the minutes of the December 2, 2026, City Council study session.",
+     "sub": true
+    },
+    {
+     "id": 7073,
+     "t": 637,
+     "title": "8.B. Approve the minutes of the December 7, 2026, City Council regular session.",
+     "sub": true
+    },
+    {
+     "id": 7074,
+     "t": 639,
+     "title": "8.C. Approve the Treasurer's report dated November 30, 2026.",
+     "sub": true
+    },
+    {
+     "id": 7075,
+     "t": 651,
+     "title": "9. Added and Adjusted Wages",
+     "sub": false
+    },
+    {
+     "id": 7076,
+     "t": 656,
+     "title": "9.A. Approve the following wage additions and adjustments as budgeted. Regular Position Budgeted Position Wage Planner IYes (2027)$33.95Assistant Public Works Director Yes (2027 PW reorganization) $69.48Accounting Specialist Yes (2027) $33.13",
+     "sub": true
+    },
+    {
+     "id": 7077,
+     "t": 1445,
+     "title": "10. City Administrator",
+     "sub": false
+    },
+    {
+     "id": 7078,
+     "t": 1458,
+     "title": "10.A. Transfer ownership and stewardship of the Fassbender Photographic Collection to the City of Deadwood.",
+     "sub": true
+    },
+    {
+     "id": 7079,
+     "t": 2998,
+     "title": "11. Community Development",
+     "sub": false
+    },
+    {
+     "id": 7080,
+     "t": 3005,
+     "title": "11.A. Approve a special exception to § 154.023 Infrastructure Completion Prior to Recording Final Plat for Legacy Ranch Estates.",
+     "sub": true
+    },
+    {
+     "id": 7081,
+     "t": 3388,
+     "title": "12. Finance",
+     "sub": false
+    },
+    {
+     "id": 7082,
+     "t": 3391,
+     "title": "12.A. Approve the transfer of $204,000 of general Contingency budget authority to:General Fund - Fire - Wages$60,000General Fund - Electrical - Wages$10,000General Fund - Electrical - Electrical Repairs$6,000General Fund - Rec Center - Credit Card Fees$34,000General Fund - Rec Center - Repair of Structures$40,000Wildland Fire Fund - Fire - Volunteer Wages$4,000Fire Capital Fund - Fire - Buildings and Structures$50,000",
+     "sub": true
+    },
+    {
+     "id": 7083,
+     "t": 3500,
+     "title": "12.B. Approve an interfund advance from the General Fund to the Hotel Business Improvement District fund for $20,000 to be reversed January 2, 2027.",
+     "sub": true
+    },
+    {
+     "id": 7084,
+     "t": 3619,
+     "title": "12.C. Transfer $326,389.45 from Second Penny Sales Tax Fund back to General Fund.",
+     "sub": true
+    },
+    {
+     "id": 7085,
+     "t": 3690,
+     "title": "12.D. Approve a $200,000 abatement for 2026 property taxes payable in 2027 for property located at 240 E. Michigan Street under the Disabled Veteran Exemption §10-4-40.",
+     "sub": true
+    },
+    {
+     "id": 7086,
+     "t": 3761,
+     "title": "12.E. Approve a $200,000 abatement for 2026 property taxes payable in 2027 for property located at 289 Centauri Ave. under the Disabled Veteran Exemption §10-4-40.",
+     "sub": true
+    },
+    {
+     "id": 7087,
+     "t": 3804,
+     "title": "13. Parks and Recreation",
+     "sub": false
+    },
+    {
+     "id": 7088,
+     "t": 3805,
+     "title": "13.A. Approve Forebay Trails System Final Design.",
+     "sub": true
+    },
+    {
+     "id": 7089,
+     "t": 702,
+     "title": "13.B. Approve long-term lease agreement with Northern Hills Chinook.",
+     "sub": true
+    },
+    {
+     "id": 7090,
+     "t": 4147,
+     "title": "14. Public Works",
+     "sub": false
+    },
+    {
+     "id": 7091,
+     "t": 4150,
+     "title": "14.A. Approve the Final Under/Over Change Order #4 for the Colorado Blvd Chip Seal project with a net decrease of $66,351.39 and revising the Overall Completion Date to October 23,2026.",
+     "sub": true
+    },
+    {
+     "id": 7092,
+     "t": 4620,
+     "title": "14.A.1. Approve the Certificate of Final Completion and Acceptance dated October 23rd, 2026 as the start of the one (1) year warranty.",
+     "sub": true
+    },
+    {
+     "id": 7093,
+     "t": 4765,
+     "title": "14.B. Approve Change Order #2 for the Wyoming Court and Yellowstone Place Drainage Project with a net decrease of $1,722.90.",
+     "sub": true
+    },
+    {
+     "id": 7094,
+     "t": 4996,
+     "title": "15. Approve the Bills",
+     "sub": false
+    },
+    {
+     "id": 7095,
+     "t": 4999,
+     "title": "15.A. Approve the Bill List dated December 21, 2026.",
+     "sub": true
+    },
+    {
+     "id": 7096,
+     "t": 5052,
+     "title": "15.B. Approve the Interim Bill List dated December 9, 2026.",
+     "sub": true
+    },
+    {
+     "id": 7097,
+     "t": 5101,
+     "title": "16. Mayor and Council Discussion",
+     "sub": false
+    },
+    {
+     "id": 7098,
+     "t": 5110,
+     "title": "16.A. Appoint Megan Lipp to the Library Board of Trustees for a 3-year term, to begin January 1, 2027 and end December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7099,
+     "t": 5157,
+     "title": "16.B. Appoint Michaela Madrid to the Art in Public Places Advisory Board to fill an open position with a term ending December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7100,
+     "t": 5239,
+     "title": "16.C. Re-appoint Sheleen Bauer to the Library Board of Trustees for a 3-year term, beginning January 1, 2027 and ending December 31, 2029.",
+     "sub": true
+    },
+    {
+     "id": 7101,
+     "t": 5266,
+     "title": "17. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7102,
+     "t": 5401,
+     "title": "18. Executive Session",
+     "sub": false
+    },
+    {
+     "id": 7103,
+     "t": 5401,
+     "title": "18.A. Hold an executive session for the purpose of consulting with legal counsel about proposed or pending litigation pursuant to SDCL 1-25-2(3).",
+     "sub": true
+    },
+    {
+     "id": 7104,
+     "t": 5468,
+     "title": "19. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "https://us02web.zoom.us/j/87988270766",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/2166/files/agenda-packet/12077",
+   "title": "Updated City Council Regular Session Packet for 12/21/2026",
+   "doc_type": "Agenda Packet",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2166/files/agenda-packet/12077",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "5e916e2abccb",
+   "published": "2026-12-21T17:30:00-07:00",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-22"
   },
   {
    "event_id": 2166,

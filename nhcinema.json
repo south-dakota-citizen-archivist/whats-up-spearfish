@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-21T12:59:03-07:00",
+ "fetched_at": "2026-12-22T12:38:02-07:00",
  "count": 8,
  "records": [
   {
@@ -15,31 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-21",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-22",
      "times": [
@@ -108,6 +83,122 @@
       {
        "time": "18:15",
        "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "times": [
+      {
+       "time": "11:45",
+       "luxury": false
+      },
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "14:45",
+       "luxury": true
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "times": [
+      {
+       "time": "11:45",
+       "luxury": false
+      },
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": true
       }
      ]
     }
@@ -135,23 +226,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-21",
-     "times": [
-      {
-       "time": "14:45",
-       "luxury": true
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-22",
      "times": [
       {
@@ -202,6 +276,74 @@
       },
       {
        "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "times": [
+      {
+       "time": "11:45",
+       "luxury": false
+      },
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "times": [
+      {
+       "time": "11:45",
+       "luxury": true
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "times": [
+      {
+       "time": "14:45",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
        "luxury": false
       }
      ]
@@ -268,15 +410,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-21",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-22",
      "times": [
       {
@@ -330,6 +463,38 @@
    "_first_seen": "2026-12-07"
   },
   {
+   "title": "A Christmas Story",
+   "url": "https://nhcinema.com/view/a-christmas-story",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3751/a_christmas_story_a_christmas_story_-_portrait_one_sheet__standard.jpg",
+   "rating": "PG",
+   "runtime": null,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-26",
+     "times": [
+      {
+       "time": "10:00",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Comedy, Family",
+   "starring": "Melinda Dillon, Peter Billingsley, Zack Ward, Darren McGavin, Scott Schwartz, R.D. Robb",
+   "director": "Bob Clark",
+   "synopsis": "Deliciously warped and winsome boyhood memories of Christmas are told by a typical American man revisiting his native Indiana during the 1940s. Among other childish pursuits, his overriding obsession to finally own a genuine Red Ryder BB gun consumes his feverish imagination. Based on Jean Shepherd's novel, 'In God We Trust, All Others Pay Cash.'",
+   "trailer": "cfjEZ88NHBw",
+   "slug": "a-christmas-story",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "f13c92a7b38a",
+   "_first_seen": "2026-12-22"
+  },
+  {
    "title": "The Angry Birds Movie 3",
    "url": "https://nhcinema.com/view/the-angry-birds-movie-3",
    "status": "now",
@@ -363,6 +528,87 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-25",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Family",
@@ -379,58 +625,263 @@
    "_first_seen": "2026-12-11"
   },
   {
-   "title": "Jumanji: Open World",
-   "url": "https://nhcinema.com/coming-soon#Jumanji%3A%20Open%20World",
-   "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3746/jumanji_open_world_jumanji_open_world_-_one_sheet_1400x2100__standard.jpg",
-   "rating": "PG-13",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "nIw1O3zvOfE",
-   "synopsis": "This Christmas, Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan are reunited in Jumanji: Open World, the hilarious final installment of the globally beloved action-adventure trilogy. Our heroes have escaped the perilous jungles of Jumanji before, but this time Jumanji breaks free of its console, unleashing its chaos into our world.",
-   "slug": "jumanji-open-world",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "bd9137606cdf",
-   "_first_seen": "2026-11-23"
-  },
-  {
-   "title": "A Christmas Story",
-   "url": "https://nhcinema.com/coming-soon#A%20Christmas%20Story",
-   "status": "soon",
-   "image_url": "https://nhcinema.com/images/movies/3751/a_christmas_story_a_christmas_story_-_portrait_one_sheet__standard.jpg",
-   "rating": "PG",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "cfjEZ88NHBw",
-   "synopsis": "Deliciously warped and winsome boyhood memories of Christmas are told by a typical American man revisiting his native Indiana during the 1940s. Among other childish pursuits, his overriding obsession to finally own a genuine Red Ryder BB gun consumes his feverish imagination. Based on Jean Shepherd's novel, 'In God We Trust, All Others Pay Cash.'",
-   "slug": "a-christmas-story",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "9024a3df386a",
-   "_first_seen": "2026-12-07"
-  },
-  {
    "title": "Mr. Irrelevant",
-   "url": "https://nhcinema.com/coming-soon#Mr.%20Irrelevant",
-   "status": "soon",
+   "url": "https://nhcinema.com/view/mr-irrelevant",
+   "status": "now",
    "image_url": "https://nhcinema.com/images/movies/3752/mr._irrelevant_mr._irrelevant_-_one_sheet__standard.jpg",
    "rating": "PG-13",
-   "runtime": null,
-   "no_passes": false,
-   "trailer": "JekP9UleNaQ",
+   "runtime": 125,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-25",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "genre": "Drama",
+   "starring": "David Corenswet, Michael Shannon, Isabel May",
+   "director": "Jonathan Levine",
    "synopsis": "Mr. Irrelevant is the inspiring true story of John Tuggle (David Corenswet), the last player selected in the last round of the 1983 NFL draft by the New York Giants. A true underdog, Tuggle defied expectations on the field and off for his then first-year head coach, Bill Parcells (Michael Shannon), his newfound love (Isabel May), and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
+   "trailer": "JekP9UleNaQ",
    "slug": "mr-irrelevant",
    "record_type": "movie",
    "source_label": "Northern Hills Cinema",
    "kind": "movie",
    "source": "nhcinema",
-   "id": "2e6a896b0fe0",
-   "_first_seen": "2026-12-21"
+   "id": "aa90b64e69c9",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "title": "Jumanji: Open World",
+   "url": "https://nhcinema.com/view/jumanji-open-world",
+   "status": "now",
+   "image_url": "https://nhcinema.com/images/movies/3746/jumanji_open_world_jumanji_open_world_-_one_sheet_1400x2100__standard.jpg",
+   "rating": "PG-13",
+   "runtime": 121,
+   "no_passes": true,
+   "showtimes": [
+    {
+     "date": "2026-12-25",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": true
+      },
+      {
+       "time": "21:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": true
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    }
+   ],
+   "starring": "Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan, Alex Wolff, Madison Iseman, Morgan Turner, Ser'Darius William Blain",
+   "director": "Jake Kasdan",
+   "synopsis": "This Christmas, Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan are reunited in Jumanji: Open World, the hilarious final installment of the globally beloved action-adventure trilogy. Our heroes have escaped the perilous jungles of Jumanji before, but this time Jumanji breaks free of its console, unleashing its chaos into our world.",
+   "trailer": "nIw1O3zvOfE",
+   "slug": "jumanji-open-world",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "0b4195187910",
+   "_first_seen": "2026-12-22"
   }
  ]
 }
