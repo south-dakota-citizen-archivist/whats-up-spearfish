@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-21T14:17:10-07:00",
- "count": 74,
+ "fetched_at": "2026-12-21T20:33:22-07:00",
+ "count": 76,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/21/south-dakota-cant-recruit-its-way-out-of-a-workforce-problem/",
@@ -1113,6 +1113,36 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "97e28bed869b",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/21/south-dakota-rethinks-economic-development-as-its-labor-force-plummets/",
+   "title": "South Dakota rethinks economic development as its labor force plummets",
+   "slug": "south-dakota-searchlight-south-dakota-rethinks-economic-development-as-its-labor",
+   "published": "2026-12-21",
+   "byline": "Joshua Haiar",
+   "description": "Economic development professionals have been trying for years to retain and recruit more workers for South Dakota’s available jobs, but sobering statistics have led some of them to shift their philosophy. South Dakota’s labor force — the number of people working or looking for work — declined by about 11,000 people over the last 12 [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "14db507a4eee",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/21/workforce-leaders-say-better-prison-education-could-help-south-dakotas-labor-shortage/",
+   "title": "Workforce leaders say better prison education could help South Dakota’s labor shortage",
+   "slug": "south-dakota-searchlight-workforce-leaders-say-better-prison-education-could",
+   "published": "2026-12-21",
+   "byline": "Makenzie Huber",
+   "description": "South Dakota could help fill jobs by improving rehabilitation and education in prison, interim Department of Labor and Regulation Secretary Kendra Ringstmeyer told a state board last week. The state has one of the tightest labor markets in the country and its pool of workers is shrinking. “When you look at pools of people to [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "7d3368ed1a5c",
    "date": "2026-12-21",
    "_first_seen": "2026-12-21"
   }

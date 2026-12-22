@@ -3,8 +3,8 @@
  "name": "Sundance Times",
  "kind": "news",
  "url": "https://www.sundancetimes.com",
- "fetched_at": "2026-12-21T14:18:07-07:00",
- "count": 105,
+ "fetched_at": "2026-12-21T20:34:35-07:00",
+ "count": 108,
  "records": [
   {
    "url": "https://www.sundancetimes.com/story/2026/11/26/news/road-fix-will-resolve-decades-old-error/13434.html",
@@ -1580,6 +1580,51 @@
    "id": "e93fe806d646",
    "date": "2026-12-17",
    "_first_seen": "2026-12-16"
+  },
+  {
+   "url": "https://www.sundancetimes.com/story/2026/12/17/minutes/ccnrd/13542.html",
+   "title": "CCNRD",
+   "slug": "sundance-times-ccnrd",
+   "published": "2026-12-17",
+   "byline": "",
+   "description": "Crook County Natural Resource District (CCNRD) November 10th, 2026, Regular Board Meeting Minutes 12:00 pm Sundance USDA Service Center Attendance: CCNRD Board of Supervisors: Wayne Garman, Lily Altaffer, Wanda Burget, Casey Devish. CCNRD Employees: Sarah Anderson, Justice Miller. Guests: Tim Kellogg, Campbell County NRCS District Conservationist, Jeanne Whalen, Clint Rising, Anna Lambert, Jim...",
+   "record_type": "news",
+   "source_label": "Sundance Times",
+   "kind": "news",
+   "source": "sundance_times",
+   "id": "8cb5a38f374a",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://www.sundancetimes.com/story/2026/12/17/minutes/cclupandzc/13543.html",
+   "title": "CCLUP&ZC",
+   "slug": "sundance-times-cclup-zc",
+   "published": "2026-12-17",
+   "byline": "",
+   "description": "CROOK COUNTY LAND USE PLANNING & ZONING COMMISSION MINUTES AT THE COURTHOUSE IN SUNDANCE, CROOK COUNTY, WYOMING Tuesday, October 13, 2026 7:00 p.m. Present were Chairman Tony Barton, Vice Chairman Morgan Ellsbury, Member Ralph Goodson, Member Mary Yemington, and Member Dustin Buckmiller (Teams). Guests included County Attorney DaNece Day, Evan Cross, Sandra Cross, Charlie Schoenewald, Linda...",
+   "record_type": "news",
+   "source_label": "Sundance Times",
+   "kind": "news",
+   "source": "sundance_times",
+   "id": "c4f983524431",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-21"
+  },
+  {
+   "url": "https://www.sundancetimes.com/story/2026/12/17/minutes/cclupandzc/13544.html",
+   "title": "CCLUP&ZC",
+   "slug": "sundance-times-cclup-zc",
+   "published": "2026-12-17",
+   "byline": "",
+   "description": "CROOK COUNTY LAND USE PLANNING & ZONING COMMISSION MINUTES AT THE COURTHOUSE IN SUNDANCE, CROOK COUNTY, WYOMING Monday, December 7, 2026 7:00 p.m. Present were Chairman Tony Barton, Vice Chairman Morgan Ellsbury, Member Ralph Goodson, and Member Mary Yemington. Guests included County Attorney DaNece Day, Callie Hilty, Matt Lambert, and Anna Lambert. Member Ralph Goodson asked to amend the...",
+   "record_type": "news",
+   "source_label": "Sundance Times",
+   "kind": "news",
+   "source": "sundance_times",
+   "id": "bc02fb7a5190",
+   "date": "2026-12-17",
+   "_first_seen": "2026-12-21"
   }
  ]
 }
