@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-22T05:09:41-07:00",
- "count": 150,
+ "fetched_at": "2026-12-22T13:02:51-07:00",
+ "count": 155,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/crime-courts/article_025fb77b-b621-4e00-9252-83d6b57c1f41.html",
@@ -2255,6 +2255,81 @@
    "id": "7b0217b88818",
    "date": "2026-12-18",
    "_first_seen": "2026-12-18"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_d2fc24b7-4e75-58da-bfe1-ad8e84bf6290.html",
+   "title": "Phyllis D. Grote",
+   "slug": "rapid-city-journal-phyllis-d-grote",
+   "published": "2026-12-21",
+   "byline": "",
+   "description": "June 30, 1925 - December 16, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "a27947a400bb",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_a7be2f88-6f8f-40b0-9867-fa15325115f5.html",
+   "title": "City adjusts services, schedules for Christmas, New Year’s holidays",
+   "slug": "rapid-city-journal-city-adjusts-services-schedules-for-christmas-new-years",
+   "published": "2026-12-21",
+   "byline": "Journal staff",
+   "description": "The City of Rapid City is reminding the public that it will be adjusting it’s schedules, services and operations for the holiday periods covering Christmas Eve, Christmas Day and New Year’s Day.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "2438ef9914a1",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_e6222141-88c7-4559-b41a-f73ef69eaa7e.html",
+   "title": "Man injured in Rapid City shooting, 18-year-old arrested",
+   "slug": "rapid-city-journal-man-injured-in-rapid-city-shooting-18-year-old-arrested",
+   "published": "2026-12-21",
+   "byline": "Journal staff",
+   "description": "An 18-year-old was arrested after a shooting in Rapid City on Friday, Dec. 18.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "545841858654",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/government-politics/article_de755324-3a13-4491-8f73-0367bd462157.html",
+   "title": "Mayor tries to instill calm as Rapid City Council meeting devolves into yelling",
+   "slug": "rapid-city-journal-mayor-tries-to-instill-calm-as-rapid-city-council-meeting",
+   "published": "2026-12-22",
+   "byline": "SHALOM BAER GEE<br>Journal staff",
+   "description": "Just four days before Christmas, despite the glistening tree in the lobby, all was far from calm at Rapid City Hall.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "c5454389b473",
+   "date": "2026-12-22",
+   "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/government-politics/article_6ea459ff-08cc-4e05-9c5b-5698be97edc0.html",
+   "title": "Council solidifies interim data center ordinance amendments during heated meeting",
+   "slug": "rapid-city-journal-council-solidifies-interim-data-center-ordinance-amendments",
+   "published": "2026-12-22",
+   "byline": "SHALOM BAER GEE<br>Journal staff",
+   "description": "After an extremely heated Rapid City Council meeting that led to the mayor calling two different recesses to calm the room, the council voted to pass the second reading of interim amendments to the city's data center ordinance, shooting down a six-month moratorium.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "890f12ae4bce",
+   "date": "2026-12-22",
+   "_first_seen": "2026-12-22"
   }
  ]
 }
