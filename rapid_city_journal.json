@@ -3,24 +3,9 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-22T19:57:46-07:00",
- "count": 155,
+ "fetched_at": "2026-12-23T04:52:20-07:00",
+ "count": 154,
  "records": [
-  {
-   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_025fb77b-b621-4e00-9252-83d6b57c1f41.html",
-   "title": "FBI continues investigation after hoax bomb threat at Rapid City mall",
-   "slug": "rapid-city-journal-fbi-continues-investigation-after-hoax-bomb-threat-at-rapid",
-   "published": "2026-11-22",
-   "byline": "Journal staff",
-   "description": "After a surge of hoax bomb threats across South Dakota in the past several weeks, the Rapid City Police Department investigated their very own when a threat was called in Saturday, Nov. 21 at Uptown Rapid, previously known as the Rushmore Mall.",
-   "record_type": "news",
-   "source_label": "Rapid City Journal",
-   "kind": "news",
-   "source": "rapid_city_journal",
-   "id": "a55ec6a5fe21",
-   "date": "2026-11-22",
-   "_first_seen": "2026-11-23"
-  },
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_03a23643-f246-5774-838e-042d93ba7687.html",
    "title": "Diana Dorothy Nelson",

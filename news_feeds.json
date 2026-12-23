@@ -3,24 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-22T19:57:47-07:00",
+ "fetched_at": "2026-12-23T04:52:19-07:00",
  "count": 78,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/22/trumps-plan-sparked-anger-but-beef-imports-had-already-been-rising-as-us-cattle-numbers-fell/",
-   "title": "Trump’s plan sparked anger, but beef imports had already been rising as US cattle numbers fell",
-   "slug": "south-dakota-searchlight-trumps-plan-sparked-anger-but-beef-imports-had-already",
-   "published": "2026-11-22",
-   "byline": "Joshua Haiar",
-   "description": "President Donald Trump has angered ranchers by allowing more foreign beef into the country, but the United States was importing beef before he began his second stay in the White House.  In 2024, during the final year of President Joe Biden’s administration, U.S. beef imports reached a then-record 4.64 billion pounds, and they’ve continued to [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "94de1fb80c9c",
-   "date": "2026-11-22",
-   "_first_seen": "2026-11-22"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/23/states-high-court-combines-administration-of-two-judicial-circuits-but-holds-off-on-full-merger/",
    "title": "State’s high court combines administration of two judicial circuits but holds off on full merger",
@@ -562,21 +547,6 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-resources/",
-   "title": "Domestic violence: What to know",
-   "slug": "sd-newswatch-domestic-violence-what-to-know",
-   "published": "2026-12-07",
-   "byline": "Megan Luther",
-   "description": "Information and resources on how to navigate South Dakota's criminal justice system",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "f5880d2dcc5d",
-   "date": "2026-12-07",
-   "_first_seen": "2026-12-07"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/07/the-new-sd-legislature-may-feel-more-kindly-toward-large-data-centers-that-should-concern-us/",
    "title": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should concern us.",
    "slug": "south-dakota-searchlight-commentary-the-new-sd-legislature-may-feel-more-kindly",
@@ -588,6 +558,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "09f6cba478f3",
+   "date": "2026-12-07",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-resources/",
+   "title": "Domestic violence: What to know",
+   "slug": "sd-newswatch-domestic-violence-what-to-know",
+   "published": "2026-12-07",
+   "byline": "Megan Luther",
+   "description": "Information and resources on how to navigate South Dakota's criminal justice system",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "f5880d2dcc5d",
    "date": "2026-12-07",
    "_first_seen": "2026-12-07"
   },
@@ -1175,6 +1160,21 @@
    "id": "53e2366d7a09",
    "date": "2026-12-22",
    "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-local-governments-data-centers/",
+   "title": "Local South Dakota governments debate data centers",
+   "slug": "sd-newswatch-local-south-dakota-governments-debate-data-centers",
+   "published": "2026-12-23",
+   "byline": "Emily DeCock",
+   "description": "After heated debate and 2 mayoral timeouts, Rapid City's council passed interim rules until a permanent ordinance can be developed, striking down the possibility of a six-month moratorium.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "8da2cc07a645",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-23"
   }
  ]
 }
