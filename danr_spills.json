@@ -3,7 +3,7 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-22T12:40:03-07:00",
+ "fetched_at": "2026-12-23T12:17:46-07:00",
  "count": 68,
  "records": [
   {
@@ -2197,7 +2197,7 @@
    "report_no": "2026.087",
    "year": 2026,
    "title": "SURF Transformer Oil Leak",
-   "status": "Open",
+   "status": "Closed",
    "category": "Oil",
    "material": "Transformer oil Non-PCB",
    "spill_source": "Transformer",
@@ -2210,7 +2210,7 @@
    "pdfs": [
     {
      "url": "https://danr.sd.gov/spillimages/2026/2026.087.pdf",
-     "size": 4002244
+     "size": 4263744
     }
    ],
    "url": "https://danr.sd.gov/spillimages/2026/2026.087.pdf",
@@ -2229,7 +2229,7 @@
         "Fixed Facility"
        ],
        "medium": [
-        "Within Facilities Only"
+        "Land"
        ],
        "cause": [
         "Equipment Failure"
@@ -2281,11 +2281,6 @@
       {
        "form": "follow-up",
        "amount": "Approximately 40 gallons",
-       "page": 3,
-       "method": "ocr"
-      },
-      {
-       "form": "follow-up",
        "page": 4,
        "method": "ocr"
       }
@@ -2314,7 +2309,7 @@
     ],
     "cause_description": "Leak in Transformer",
     "medium": [
-     "Within Facilities Only"
+     "Land"
     ],
     "waterway_affected": "n/a",
     "reported_by": "Bonita Goode",
@@ -2330,7 +2325,7 @@
     "amount": "Approximately 40 gallons",
     "read_from": "ocr",
     "pdf": "https://danr.sd.gov/spillimages/2026/2026.087.pdf",
-    "page": 3
+    "page": 4
    },
    "kind": "spill",
    "record_type": "spill",

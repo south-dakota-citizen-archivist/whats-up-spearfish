@@ -3,25 +3,9 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-22T12:38:20-07:00",
- "count": 71,
+ "fetched_at": "2026-12-23T12:17:21-07:00",
+ "count": 72,
  "records": [
-  {
-   "url": "https://www.sdpb.org/business-economics/2026-11-22/clear-lake-weapons-maker-asks-state-to-continue-allowing-open-burning-detonation-of-hazardous-material-in-the-open-air",
-   "title": "Clear Lake weapons maker asks state to continue allowing open burning, detonation of hazardous material in the open air",
-   "slug": "sdpb-clear-lake-weapons-maker-asks-state-to-continue-allowing-open-burning-of-in",
-   "published": "2026-11-22",
-   "byline": "By Lori Walsh",
-   "description": "The window for public comment for Tech Ord's open burn/open detonation permit renewal is open until Nov. 28.",
-   "image_url": "https://static.npr.production.npr.brightspot.cloud/2f/b9/93f27e48450888e24abf3e8fed33/tech-ord-gov-rhoden.jpg",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "4324cb4c40ba",
-   "date": "2026-11-22",
-   "_first_seen": "2026-11-22"
-  },
   {
    "url": "https://www.sdpb.org/politics/2026-11-23/baaja-critics-raise-tribal-sovereignty-concerns-as-bill-advances-in-washington",
    "title": "BAAJA critics raise tribal sovereignty concerns as bill advances in Washington",
@@ -1141,6 +1125,38 @@
    "id": "9ac5de70cc59",
    "date": "2026-12-22",
    "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://www.sdpb.org/environment/2026-12-23/motorized-trail-permits-for-black-hills-national-forest-to-increase-in-2027",
+   "title": "Motorized trail permits for Black Hills National Forest to increase in 2027",
+   "slug": "sdpb-motorized-trail-permits-for-black-hills-national-forest-to-increase-in-2027",
+   "published": "2026-12-23",
+   "byline": "By SDPB News Staff",
+   "description": "The cost of motorized trail permits for the Black Hills National Forest is going up next year.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/b7/ac/51f54c784cd7b2b7039d30f73b00/black-hills-of-south-dakota.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "c84bd7ae9876",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://www.sdpb.org/arts-life/2026-12-23/iditarod-musher-visits-vermillion-public-library",
+   "title": "Iditarod musher visits Vermillion Public Library",
+   "slug": "sdpb-iditarod-musher-visits-vermillion-public-library",
+   "published": "2026-12-23",
+   "byline": "By Justin Bergh",
+   "description": "Karen Land, a two-time Iditarod finisher, brought her sled and Alaskan Husky, Sophia, to the Vermillion Public Library.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/1f/4f/18665aba4ed2b7c602ede6b321f3/karenland.png",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "fb473fb37446",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-23"
   }
  ]
 }

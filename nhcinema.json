@@ -3,8 +3,8 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-22T12:38:02-07:00",
- "count": 8,
+ "fetched_at": "2026-12-23T12:17:08-07:00",
+ "count": 7,
  "records": [
   {
    "title": "Avengers: Doomsday",
@@ -15,27 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-22",
-     "times": [
-      {
-       "time": "14:45",
-       "luxury": true
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-23",
      "times": [
@@ -199,6 +178,27 @@
       {
        "time": "18:30",
        "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
       }
      ]
     }
@@ -226,27 +226,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-22",
-     "times": [
-      {
-       "time": "14:45",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-23",
      "times": [
       {
@@ -347,6 +326,19 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2026-12-29",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": true
+      }
+     ]
     }
    ],
    "genre": "Drama, Sci-Fi",
@@ -363,44 +355,6 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "url": "https://nhcinema.com/view/the-hunger-games-sunrise-on-the-reaping",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3734/the_hunger_games_sunrise_on_the_reaping_hunger_games_-_one_sheet__standard.jpg",
-   "rating": "PG-13",
-   "runtime": 158,
-   "no_passes": false,
-   "note": "Ends Tuesday 12/22",
-   "ends": "2026-12-22",
-   "showtimes": [
-    {
-     "date": "2026-12-22",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    }
-   ],
-   "genre": "Action, Drama",
-   "starring": "Ralph Fiennes, Jesse Plemons, Glenn Close, Kieran Culkin, Elle Fanning, Maya Hawke, Mckenna Grace, Kelvin Harrison Jr., Whitney",
-   "director": "Francis Lawrence",
-   "synopsis": "THE HUNGER GAMES: SUNRISE ON THE REAPING will revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "trailer": "lYXtL5TreOE",
-   "slug": "the-hunger-games-sunrise-on-the-reaping",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "71276e8780af",
-   "_first_seen": "2026-11-16"
-  },
-  {
    "title": "Zero A.D.: The Birth of Christ",
    "url": "https://nhcinema.com/view/zero-a.d-the-birth-of-christ",
    "status": "now",
@@ -409,19 +363,6 @@
    "runtime": 115,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-22",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-23",
      "times": [
