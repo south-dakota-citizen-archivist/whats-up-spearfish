@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-23T12:43:11-07:00",
- "count": 78,
+ "fetched_at": "2026-12-23T16:52:07-07:00",
+ "count": 79,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/23/states-high-court-combines-administration-of-two-judicial-circuits-but-holds-off-on-full-merger/",
@@ -1173,6 +1173,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "8da2cc07a645",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/23/number-of-kids-on-probation-in-south-dakota-reaches-low-point-since-2015-reforms/",
+   "title": "Number of kids on probation in South Dakota reaches low point since 2015 reforms",
+   "slug": "south-dakota-searchlight-number-of-kids-on-probation-in-south-dakota-reaches-low",
+   "published": "2026-12-23",
+   "byline": "John Hult",
+   "description": "There are fewer kids on probation in South Dakota — and fewer kids breaking the rules while on probation — than there have been since lawmakers passed a sweeping juvenile justice overhaul in 2015. At the same time, however, the number of kids committed to Department of Corrections custody hit its highest level since 2020. [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "ca2a8ca2d6fe",
    "date": "2026-12-23",
    "_first_seen": "2026-12-23"
   }
