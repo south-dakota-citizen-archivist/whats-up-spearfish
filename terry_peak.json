@@ -3,7 +3,7 @@
  "name": "Terry Peak Ski Area",
  "kind": "stats",
  "url": "https://terrypeak.com/trails-lifts",
- "fetched_at": "2026-12-24T12:13:29-07:00",
+ "fetched_at": "2026-12-24T16:47:51-07:00",
  "data": {
   "lifts": [
    {
@@ -23,7 +23,7 @@
    },
    {
     "name": "Kussy Express",
-    "open": false,
+    "open": true,
     "type": "high-speed quad"
    },
    {
@@ -67,7 +67,9 @@
     "name": "Millsite",
     "open": false,
     "difficulty": "beginner",
-    "conditions": []
+    "conditions": [
+     "snowmaking"
+    ]
    },
    {
     "name": "Gold Run",
@@ -111,10 +113,10 @@
    },
    {
     "name": "Kussy",
-    "open": false,
+    "open": true,
     "difficulty": "intermediate",
     "conditions": [
-     "snowmaking"
+     "groomed"
     ]
    },
    {
@@ -145,7 +147,9 @@
     "name": "Empress",
     "open": false,
     "difficulty": "intermediate",
-    "conditions": []
+    "conditions": [
+     "snowmaking"
+    ]
    },
    {
     "name": "The Falls",
@@ -203,10 +207,10 @@
    },
    {
     "name": "Ben Hur",
-    "open": false,
+    "open": true,
     "difficulty": "advanced",
     "conditions": [
-     "snowmaking"
+     "groomed"
     ]
    },
    {
