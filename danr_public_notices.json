@@ -3,8 +3,8 @@
  "name": "SD DANR public notices (West River)",
  "kind": "notice",
  "url": "https://danr.sd.gov/public/default.aspx",
- "fetched_at": "2026-12-23T12:17:07-07:00",
- "count": 6,
+ "fetched_at": "2026-12-24T10:28:49-07:00",
+ "count": 7,
  "records": [
   {
    "notice_type": "Air Quality Permit",
@@ -211,6 +211,36 @@
    "published": "2027-01-11",
    "date": "2027-01-11",
    "_first_seen": "2026-12-11"
+  },
+  {
+   "notice_type": "Waste Management — Solid Waste",
+   "deadline": "1/23/2027",
+   "comment_url": "",
+   "name": "Medical Waste Transport, Inc.",
+   "description": "Initial permit application to begin operation of a Type III Medical Waste Trailer to Trailer Transfer Station Facility located within City Limits of Rapid City.",
+   "location": "Rapid City, SD",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/Press/docs/publicnotices/wastemanagementnotices/MWT - RC Public Notice.pdf"
+    },
+    {
+     "label": "Draft Permit",
+     "url": "https://danr.sd.gov/Press/docs/publicnotices/wastemanagementnotices/DRAFT_Medical_Waste_Transport_26_MEDW_Trailer_IP.pdf"
+    }
+   ],
+   "title": "Medical Waste Transport, Inc.",
+   "url": "https://danr.sd.gov/Press/docs/publicnotices/wastemanagementnotices/MWT - RC Public Notice.pdf",
+   "deadline_iso": "2027-01-23",
+   "notice_key": "Waste Management — Solid Waste||Medical Waste Transport, Inc.|Rapid City, SD",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "3e163174f510",
+   "published": "2027-01-23",
+   "date": "2027-01-23",
+   "_first_seen": "2026-12-24"
   }
  ]
 }

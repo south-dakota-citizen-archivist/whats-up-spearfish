@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-23T12:16:52-07:00",
+ "fetched_at": "2026-12-24T10:28:33-07:00",
  "count": 17,
  "records": [
   {
@@ -228,21 +228,21 @@
    "_first_seen": "2026-12-15"
   },
   {
-   "url": "https://untappd.com/b/spearfish-brewing-termes-beer/2493166",
-   "title": "Termes Beer",
-   "slug": "termes-beer",
+   "url": "https://untappd.com/b/north-coast-brewing-company-blue-star/6477",
+   "title": "Blue Star",
+   "slug": "blue-star",
    "category": "Wheat Beer - American Pale Wheat",
-   "abv": "5.7%",
-   "ibu": "",
-   "brewery": "Spearfish Brewing",
-   "rating": "3.58",
-   "image_url": "https://labels.untappd.com/2493166",
+   "abv": "4.5%",
+   "ibu": "17",
+   "brewery": "North Coast Brewing Company",
+   "rating": "3.45",
+   "image_url": "https://labels.untappd.com/6477",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "0fd0f2dd3221",
-   "_first_seen": "2026-12-07"
+   "id": "e669a80bc0ca",
+   "_first_seen": "2026-12-24"
   },
   {
    "url": "https://untappd.com/b/central-waters-brewing-company-mudpuppy-porter/7189",
