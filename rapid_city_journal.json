@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-24T00:54:56-07:00",
- "count": 154,
+ "fetched_at": "2026-12-24T12:13:28-07:00",
+ "count": 158,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/business/article_e8fface4-fb6a-4df5-9201-b5fa0d7d1a52.html",
@@ -2315,6 +2315,66 @@
    "id": "890f12ae4bce",
    "date": "2026-12-22",
    "_first_seen": "2026-12-22"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_a3dc4e5a-c4d4-5405-b787-f20be080b7ab.html",
+   "title": "Laurice Meredith Margheim",
+   "slug": "rapid-city-journal-laurice-meredith-margheim",
+   "published": "2026-12-23",
+   "byline": "",
+   "description": "February 22, 1937 - November 28, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "3f901fb0dbba",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-24"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_192ed5ba-d6af-58c7-af13-bf5ab5c9fd15.html",
+   "title": "Lisa Ogden",
+   "slug": "rapid-city-journal-lisa-ogden",
+   "published": "2026-12-23",
+   "byline": "",
+   "description": "Lisa Ogden, 65, of Hot Springs, SD, passed away December 22, 2026. Committal service 1:00 p.m., Tuesday, December 29, 2026, Evergreen Cemetery Hot Springs, SD. www.chamberlainmccolleys.com",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "0b2942622730",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-24"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_cf489d02-202d-44ef-8958-ef54902300cb.html",
+   "title": "Within 24 hours of last incident, another vehicle hits another house in Rapid Valley",
+   "slug": "rapid-city-journal-within-24-hours-of-last-incident-another-vehicle-hits-another",
+   "published": "2026-12-23",
+   "byline": "Journal staff",
+   "description": "Within 24 hours, two separate houses near each other in Rapid Valley were struck by vehicles.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "be97207afcf2",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-24"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/education/article_eef1a858-7883-47e8-afcb-2f0cccd3f1e7.html",
+   "title": "Rapid City Public Library Board names Sean Minkel permanent director",
+   "slug": "rapid-city-journal-rapid-city-public-library-board-names-sean-minkel-permanent",
+   "published": "2026-12-23",
+   "byline": "Journal staff",
+   "description": "In a special session on Tuesday, Dec. 22, the Rapid City Public Library Board of Trustees confirmed Sean Minkel as director of the Rapid City Public Library.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "c7928ca4a723",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-24"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-24T00:54:56-07:00",
- "count": 77,
+ "fetched_at": "2026-12-24T12:13:27-07:00",
+ "count": 80,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/24/south-dakotas-investments-hit-milestone-of-underperformance-but-managers-see-silver-lining/",
@@ -502,21 +502,6 @@
    "_first_seen": "2026-12-06"
   },
   {
-   "url": "https://www.sdnewswatch.org/when-domestic-violence-is-just-disorderly/",
-   "title": "When domestic violence is just disorderly",
-   "slug": "sd-newswatch-when-domestic-violence-is-just-disorderly",
-   "published": "2026-12-07",
-   "byline": "Megan Luther",
-   "description": "Three former adversaries who loved the same man seek justice in a system that might not always offer it.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "fe2ebfa73c50",
-   "date": "2026-12-07",
-   "_first_seen": "2026-12-07"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/07/the-new-sd-legislature-may-feel-more-kindly-toward-large-data-centers-that-should-concern-us/",
    "title": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should concern us.",
    "slug": "south-dakota-searchlight-commentary-the-new-sd-legislature-may-feel-more-kindly",
@@ -528,6 +513,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "09f6cba478f3",
+   "date": "2026-12-07",
+   "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/when-domestic-violence-is-just-disorderly/",
+   "title": "When domestic violence is just disorderly",
+   "slug": "sd-newswatch-when-domestic-violence-is-just-disorderly",
+   "published": "2026-12-07",
+   "byline": "Megan Luther",
+   "description": "Three former adversaries who loved the same man seek justice in a system that might not always offer it.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "fe2ebfa73c50",
    "date": "2026-12-07",
    "_first_seen": "2026-12-07"
   },
@@ -1160,6 +1160,51 @@
    "id": "ca2a8ca2d6fe",
    "date": "2026-12-23",
    "_first_seen": "2026-12-23"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-santas-norad-sleigh-reindeer-peta/",
+   "title": "Fact brief: Will Santa's NORAD sleigh go high-tech this year?",
+   "slug": "sd-newswatch-fact-brief-will-santa-s-norad-sleigh-go-high-tech-this-year",
+   "published": "2026-12-24",
+   "byline": "Emily DeCock",
+   "description": "PETA made a case for a sleigh that no longer relies on reindeer to avoid sending the wrong message to children about the treatment of animals.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "3e16c5e667fe",
+   "date": "2026-12-24",
+   "_first_seen": "2026-12-24"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/24/inflatables-make-heavy-grief-a-little-lighter-this-christmas/",
+   "title": "Commentary: Inflatables make heavy grief a little lighter this Christmas",
+   "slug": "south-dakota-searchlight-commentary-inflatables-make-heavy-grief-a-little-this",
+   "published": "2026-12-24",
+   "byline": "Mary Garrigan",
+   "description": "The late Dr. Michael Kadrmas has changed my mind about Christmas inflatables. I am not a big fan of this recent outdoor holiday decorating trend that has popped up on front lawns all across America. Everything about these outsized Santas, snowmen, toy soldiers, elves and something that might be a teddy bear or maybe a [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "6753dab19dec",
+   "date": "2026-12-24",
+   "_first_seen": "2026-12-24"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/24/podcast-not-a-fluke-democratic-lawmakers-say-about-sioux-falls-political-shift/",
+   "title": "Podcast: Not a ‘fluke,’ Democratic lawmakers say about Sioux Falls’ political shift",
+   "slug": "south-dakota-searchlight-podcast-not-a-fluke-democratic-lawmakers-say-about",
+   "published": "2026-12-24",
+   "byline": "Meghan O'Brien",
+   "description": "In November’s election, South Dakota Democrats gained seats in the state Legislature for the first time in nearly two decades. While they lost a seat in the state Senate, going from three to two, their membership doubled in the House from five to 10. All of their gains came from Sioux Falls. Last week, Republican [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "275627e25a83",
+   "date": "2026-12-24",
+   "_first_seen": "2026-12-24"
   }
  ]
 }
