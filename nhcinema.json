@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-24T10:28:46-07:00",
+ "fetched_at": "2026-12-25T10:25:33-07:00",
  "count": 7,
  "records": [
   {
@@ -15,31 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-24",
-     "times": [
-      {
-       "time": "14:45",
-       "luxury": true
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-25",
      "times": [
@@ -195,6 +170,27 @@
       {
        "time": "18:30",
        "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": true
       }
      ]
     }
@@ -222,23 +218,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-24",
-     "times": [
-      {
-       "time": "14:45",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-25",
      "times": [
       {
@@ -325,6 +304,19 @@
       {
        "time": "15:15",
        "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": true
       },
       {
        "time": "18:00",
@@ -354,21 +346,7 @@
    "rating": "PG-13",
    "runtime": 115,
    "no_passes": true,
-   "showtimes": [
-    {
-     "date": "2026-12-24",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    }
-   ],
+   "showtimes": [],
    "genre": "Action, Drama, Faith",
    "starring": "Gael García Bernal, Ben Mendelsohn, Sam Worthington, Jim Caviezel",
    "director": "Alejandro Monteverde",
@@ -423,19 +401,6 @@
    "runtime": 98,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-24",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-25",
      "times": [
@@ -526,6 +491,19 @@
       },
       {
        "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
        "luxury": false
       }
      ]
