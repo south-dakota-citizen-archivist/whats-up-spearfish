@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-25T01:09:30-07:00",
- "count": 153,
+ "fetched_at": "2026-12-25T11:58:31-07:00",
+ "count": 158,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_b002e0c9-9ddd-5301-8d36-17f306236757.html",
@@ -2287,6 +2287,21 @@
    "_first_seen": "2026-12-24"
   },
   {
+   "url": "https://rapidcityjournal.com/news/local/article_1e2fb14c-c54d-4c17-9670-f191da730629.html",
+   "title": "Anonymous donor’s gold coin brightens Christmas fundraiser, estimated worth over $3k",
+   "slug": "rapid-city-journal-anonymous-donors-gold-coin-brightens-christmas-fundraiser-3k",
+   "published": "2026-12-23",
+   "byline": "TANYA MANUS<br>Journal staff",
+   "description": "The Salvation Army West River’s annual Christmas season fundraiser was made merrier with the discovery of a 1-ounce gold coin left in a Red Kettle in Rapid City.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "99530394e3c5",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-25"
+  },
+  {
    "url": "https://rapidcityjournal.com/news/local/education/article_eef1a858-7883-47e8-afcb-2f0cccd3f1e7.html",
    "title": "Rapid City Public Library Board names Sean Minkel permanent director",
    "slug": "rapid-city-journal-rapid-city-public-library-board-names-sean-minkel-permanent",
@@ -2300,6 +2315,66 @@
    "id": "c7928ca4a723",
    "date": "2026-12-23",
    "_first_seen": "2026-12-24"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_2d1842ce-d763-4516-9bfe-d39f39e03a21.html",
+   "title": "Attorney General secures privacy and AI safety protections in Character.AI bankruptcy sale",
+   "slug": "rapid-city-journal-attorney-general-secures-privacy-and-ai-safety-protections-in",
+   "published": "2026-12-24",
+   "byline": "Journal staff",
+   "description": "Across the nation, 48 attorney generals secured significant consumer privacy and artificial intelligence safety protections as part of the bankruptcy sale of AI chatbot platform Character.AI.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "f525aad64722",
+   "date": "2026-12-24",
+   "_first_seen": "2026-12-25"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_214066fe-2984-428d-9593-54405d23229c.html",
+   "title": "Officials tackle chemical spill at South Dakota Mines",
+   "slug": "rapid-city-journal-officials-tackle-chemical-spill-at-south-dakota-mines",
+   "published": "2026-12-24",
+   "byline": "Journal staff",
+   "description": "The Rapid City Fire Department contained a hazardous chemical spill at the South Dakota School of Mines and Technology on Wednesday, Dec. 23.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "dd3df6d3ca2f",
+   "date": "2026-12-24",
+   "_first_seen": "2026-12-25"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_315bc2e1-64b5-48c4-a7b4-af5d388a0c45.html",
+   "title": "Black Hills nonprofits share their Christmas wish lists",
+   "slug": "rapid-city-journal-black-hills-nonprofits-share-their-christmas-wish-lists",
+   "published": "2026-12-24",
+   "byline": "TANYA MANUS<br>Journal staff",
+   "description": "You can give local nonprofit organizations Christmas cheer and practical gifts all year long. Every holiday season, the Rapid City Journal publishes a \"wish list\" of needs submitted by charitable nonprofit groups in the Black Hills, with the hope that the public will donate items or volunteer their time throughout the coming year.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "c8e804c06ea4",
+   "date": "2026-12-24",
+   "_first_seen": "2026-12-25"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_e0330330-0576-4c20-be99-d3608797270c.html",
+   "title": "Hometown Holiday Heroes: Volunteering ‘a joyful experience’ for local couple",
+   "slug": "rapid-city-journal-hometown-holiday-heroes-volunteering-a-joyful-experience-for",
+   "published": "2026-12-24",
+   "byline": "TANYA MANUS<br>Journal staff",
+   "description": "When Richard and Nancy Hemming retired from their service-oriented careers in community banking and teaching, their desire to help others remained. Since 2019, Feeding South Dakota is one of the organizations that’s benefitted from the Hemmings’ love of volunteering.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "61e025dd5814",
+   "date": "2026-12-24",
+   "_first_seen": "2026-12-25"
   }
  ]
 }

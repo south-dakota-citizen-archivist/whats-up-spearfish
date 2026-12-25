@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-25T01:09:31-07:00",
- "count": 76,
+ "fetched_at": "2026-12-25T11:58:30-07:00",
+ "count": 77,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/25/south-dakota-plans-start-medicaid-work-requirements-jan-1-despite-six-month-grace-period/",
@@ -487,21 +487,6 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "url": "https://www.sdnewswatch.org/south-dakota-governors-budget-address-rhoden/",
-   "title": "Governor gives optimistic budget address",
-   "slug": "sd-newswatch-governor-gives-optimistic-budget-address",
-   "published": "2026-12-08",
-   "byline": "Molly Wetsch",
-   "description": "After \"tougher budget situation\" in past years, 2028 spending plan includes 3% increase for the \"big three\" and higher education boost as revenues increase.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "0925fa6f9ea0",
-   "date": "2026-12-08",
-   "_first_seen": "2026-12-08"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/08/governor-seeks-millions-to-update-sd-drivers-license-system-and-guard-against-cyberattacks/",
    "title": "Governor seeks millions to update SD driver’s license system and guard against cyberattacks",
    "slug": "south-dakota-searchlight-governor-seeks-millions-to-update-sd-drivers-license",
@@ -530,6 +515,21 @@
    "id": "f6af7e5e97dd",
    "date": "2026-12-08",
    "_first_seen": "2026-12-07"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-governors-budget-address-rhoden/",
+   "title": "Governor gives optimistic budget address",
+   "slug": "sd-newswatch-governor-gives-optimistic-budget-address",
+   "published": "2026-12-08",
+   "byline": "Molly Wetsch",
+   "description": "After \"tougher budget situation\" in past years, 2028 spending plan includes 3% increase for the \"big three\" and higher education boost as revenues increase.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "0925fa6f9ea0",
+   "date": "2026-12-08",
+   "_first_seen": "2026-12-08"
   },
   {
    "url": "https://www.sdnewswatch.org/south-dakota-domestic-vioence-1-in-4-conviction/",
@@ -1145,6 +1145,21 @@
    "id": "275627e25a83",
    "date": "2026-12-24",
    "_first_seen": "2026-12-24"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/christmas-tree-capitol-rotunda-pierre/",
+   "title": "Christmas at the Capitol sparkles under newly restored rotunda",
+   "slug": "sd-newswatch-christmas-at-the-capitol-sparkles-under-newly-restored-rotunda",
+   "published": "2026-12-25",
+   "byline": "Molly Wetsch",
+   "description": "See photos of the nearly 100 trees decorating the South Dakota State Capitol and hear from the organizers.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "cb27bcdd26fd",
+   "date": "2026-12-25",
+   "_first_seen": "2026-12-25"
   }
  ]
 }
