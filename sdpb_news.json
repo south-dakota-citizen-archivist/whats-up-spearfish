@@ -3,25 +3,9 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-25T10:25:49-07:00",
- "count": 66,
+ "fetched_at": "2026-12-26T07:29:30-07:00",
+ "count": 65,
  "records": [
-  {
-   "url": "https://www.sdpb.org/business-economics/2026-11-25/retailer-survey-suggests-strong-holiday-shopping-outlook-in-south-dakota",
-   "title": "Retailer survey suggests strong holiday shopping outlook in South Dakota",
-   "slug": "sdpb-retailer-survey-suggests-strong-holiday-shopping-outlook-in-south-dakota",
-   "published": "2026-11-25",
-   "byline": "By C.J. Keene",
-   "description": "Black Friday nears and presents will be under the tree in no time. Perhaps surprisingly, a survey of state retailers found businessowners are optimistic despite inflation concerns that have dogged the economy in the last year.",
-   "image_url": "https://npr-brightspot.s3.amazonaws.com/ad/01/176a99b246cdbb40bf571c6dc28f/trucks-1.jpeg",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "c3ee52bb890c",
-   "date": "2026-11-25",
-   "_first_seen": "2026-11-25"
-  },
   {
    "url": "https://www.sdpb.org/crime-courts/2026-11-27/state-supreme-court-rejects-improper-search-first-amendment-appeal-in-mcfate-case",
    "title": "State Supreme Court rejects improper search, First Amendment appeal in McFate case",

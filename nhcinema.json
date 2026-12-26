@@ -3,8 +3,8 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-25T10:25:33-07:00",
- "count": 7,
+ "fetched_at": "2026-12-26T07:29:15-07:00",
+ "count": 6,
  "records": [
   {
    "title": "Avengers: Doomsday",
@@ -15,35 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-25",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": true
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-26",
      "times": [
@@ -218,23 +189,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-25",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-26",
      "times": [
       {
@@ -339,28 +293,6 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "title": "Zero A.D.: The Birth of Christ",
-   "url": "https://nhcinema.com/view/zero-a.d-the-birth-of-christ",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3741/zero_a.d._the_birth_of_christ_zero_ad_-_one_sheet__standard.jpg",
-   "rating": "PG-13",
-   "runtime": 115,
-   "no_passes": true,
-   "showtimes": [],
-   "genre": "Action, Drama, Faith",
-   "starring": "Gael García Bernal, Ben Mendelsohn, Sam Worthington, Jim Caviezel",
-   "director": "Alejandro Monteverde",
-   "synopsis": "An empire in decay. A ruler consumed by fear. A star rising over Bethlehem. When Christ is born, Herod’s terror erupts into the slaughter of the innocents, and Mary must protect the child promised to save the world. As violence spreads and hope flickers, the true battle begins—not for a throne, but for the soul of mankind.",
-   "trailer": "lRF1Etsd4wo",
-   "slug": "zero-a-d-the-birth-of-christ",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "b18bf3c479ab",
-   "_first_seen": "2026-12-07"
-  },
-  {
    "title": "A Christmas Story",
    "url": "https://nhcinema.com/view/a-christmas-story",
    "status": "now",
@@ -401,23 +333,6 @@
    "runtime": 98,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-25",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-26",
      "times": [
@@ -532,23 +447,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-25",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-26",
      "times": [
       {
@@ -661,23 +559,6 @@
    "runtime": 121,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-25",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": true
-      },
-      {
-       "time": "21:45",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-26",
      "times": [
