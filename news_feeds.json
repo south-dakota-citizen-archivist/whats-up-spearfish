@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-26T00:50:25-07:00",
- "count": 72,
+ "fetched_at": "2026-12-26T10:49:55-07:00",
+ "count": 73,
  "records": [
   {
    "url": "https://www.sdnewswatch.org/fact-brief-measles-elimination-status/",
@@ -1085,6 +1085,21 @@
    "id": "cb27bcdd26fd",
    "date": "2026-12-25",
    "_first_seen": "2026-12-25"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/26/while-saying-he-was-close-to-first-johnson-neglects-to-mention-he-was-also-close-to-last/",
+   "title": "Commentary: While saying he was close to first, Johnson neglects to mention he was also close to last",
+   "slug": "south-dakota-searchlight-commentary-while-saying-he-was-close-to-first-johnson",
+   "published": "2026-12-26",
+   "byline": "Dana Hess",
+   "description": "When talking about their failed political campaigns, politicians usually resort to one of two tactics: attempt to rewrite history or gloss over the details of what happened. From his remarks on a South Dakota Searchlight podcast, it’s apparent that Dusty Johnson has chosen Door No. 2. In his glossy retelling, a third-place finish in a [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "ccad87c34ead",
+   "date": "2026-12-26",
+   "_first_seen": "2026-12-26"
   }
  ]
 }
