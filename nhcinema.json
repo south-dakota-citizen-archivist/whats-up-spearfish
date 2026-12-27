@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-26T07:29:15-07:00",
+ "fetched_at": "2026-12-27T04:29:12-07:00",
  "count": 6,
  "records": [
   {
@@ -15,43 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-26",
-     "times": [
-      {
-       "time": "11:45",
-       "luxury": false
-      },
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "14:45",
-       "luxury": true
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-12-27",
      "times": [
@@ -189,27 +152,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-26",
-     "times": [
-      {
-       "time": "11:45",
-       "luxury": false
-      },
-      {
-       "time": "14:45",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": true
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-27",
      "times": [
       {
@@ -300,17 +242,7 @@
    "rating": "PG",
    "runtime": null,
    "no_passes": true,
-   "showtimes": [
-    {
-     "date": "2026-12-26",
-     "times": [
-      {
-       "time": "10:00",
-       "luxury": false
-      }
-     ]
-    }
-   ],
+   "showtimes": [],
    "genre": "Comedy, Family",
    "starring": "Melinda Dillon, Peter Billingsley, Zack Ward, Darren McGavin, Scott Schwartz, R.D. Robb",
    "director": "Bob Clark",
@@ -333,27 +265,6 @@
    "runtime": 98,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-26",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:45",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-27",
      "times": [
@@ -447,27 +358,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-26",
-     "times": [
-      {
-       "time": "12:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-27",
      "times": [
       {
@@ -559,27 +449,6 @@
    "runtime": 121,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-26",
-     "times": [
-      {
-       "time": "12:00",
-       "luxury": true
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-27",
      "times": [

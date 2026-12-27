@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-26T07:29:04-07:00",
+ "fetched_at": "2026-12-27T04:29:01-07:00",
  "count": 17,
  "records": [
   {
@@ -58,21 +58,21 @@
    "_first_seen": "2026-12-22"
   },
   {
-   "url": "https://untappd.com/b/north-coast-brewing-company-scrimshaw/4170",
-   "title": "Scrimshaw",
-   "slug": "scrimshaw",
+   "url": "https://untappd.com/b/sawyer-brewing-co-pils/6523641",
+   "title": "PILS",
+   "slug": "pils",
    "category": "Pilsner - German",
-   "abv": "4.5%",
-   "ibu": "22",
-   "brewery": "North Coast Brewing Company",
-   "rating": "3.55",
-   "image_url": "https://labels.untappd.com/4170",
+   "abv": "5.6%",
+   "ibu": "",
+   "brewery": "Sawyer Brewing Co",
+   "rating": "3.74",
+   "image_url": "https://labels.untappd.com/6523641",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "47492c6dabe6",
-   "_first_seen": "2026-12-18"
+   "id": "ff03dc590cec",
+   "_first_seen": "2026-12-27"
   },
   {
    "url": "https://untappd.com/b/kros-strain-brewing-inflatable-snowman/4617515",
@@ -160,21 +160,21 @@
    "_first_seen": "2026-11-19"
   },
   {
-   "url": "https://untappd.com/b/sawyer-brewing-co-citra-science/5920938",
-   "title": "Citra Science",
-   "slug": "citra-science",
-   "category": "Pale Ale - American",
-   "abv": "5.5%",
-   "ibu": "",
-   "brewery": "Sawyer Brewing Co",
-   "rating": "3.82",
-   "image_url": "https://labels.untappd.com/5920938",
+   "url": "https://untappd.com/b/lost-cabin-beer-co-jackalope-hunter/2826391",
+   "title": "Jackalope Hunter",
+   "slug": "jackalope-hunter",
+   "category": "Pale Ale - New England / Hazy",
+   "abv": "5.7%",
+   "ibu": "61",
+   "brewery": "Lost Cabin Beer Co.",
+   "rating": "3.95",
+   "image_url": "https://labels.untappd.com/2826391",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "1441fd8dbf37",
-   "_first_seen": "2026-12-17"
+   "id": "670445aeebfb",
+   "_first_seen": "2026-12-27"
   },
   {
    "url": "https://untappd.com/b/schilling-cider-polar-plunge/6053337",

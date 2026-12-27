@@ -3,7 +3,7 @@
  "name": "Leone's Creamery",
  "kind": "flavor",
  "url": "https://leonescreamery.com/flavors",
- "fetched_at": "2026-12-26T07:29:09-07:00",
+ "fetched_at": "2026-12-27T04:29:06-07:00",
  "count": 8,
  "records": [
   {
@@ -25,6 +25,42 @@
    "_first_seen": "2026-12-05"
   },
   {
+   "url": "https://leonescreamery.com/flavor-detail/winter-cocoa",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/IMG_7099-494-1798317006.jpg",
+   "title": "Winter Cocoa",
+   "slug": "winter-cocoa",
+   "record_type": "flavor",
+   "source_label": "Leone's Creamery",
+   "gluten_free": true,
+   "contains": [
+    "Eggs",
+    "Dairy"
+   ],
+   "description": "Cocoa ice cream with hints of marshmallow and nutmeg, and mini chocolate chips and mallows riddled throughout!",
+   "kind": "flavor",
+   "source": "leones_creamery",
+   "id": "dce9d0ffcd2a",
+   "_first_seen": "2026-12-20"
+  },
+  {
+   "url": "https://leonescreamery.com/flavor-detail/cranberry-orange",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/F7011F41-0164-4EC1-BBC0-131B700C8DEE-224-1671729425.jpg",
+   "title": "Cranberry Orange",
+   "slug": "cranberry-orange",
+   "record_type": "flavor",
+   "source_label": "Leone's Creamery",
+   "gluten_free": true,
+   "contains": [
+    "Eggs",
+    "Dairy"
+   ],
+   "description": "The ultimate seasonal fruity flavor! Bursting with fresh oranges and cranberries, this creamy scoop is the perfect blend of sweet and tart (and sooo pretty, too).",
+   "kind": "flavor",
+   "source": "leones_creamery",
+   "id": "ee458a506276",
+   "_first_seen": "2026-11-28"
+  },
+  {
    "url": "https://leonescreamery.com/flavor-detail/frosted-sugar-cookie",
    "image_url": "https://leonescreamery.com/images/uploads/cropped/A277A651-57F2-47C6-B375-44C5A41D9C73-227-1532539687.jpg",
    "title": "Frosted Sugar Cookie",
@@ -44,10 +80,10 @@
    "_first_seen": "2026-12-11"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/winter-cocoa",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/IMG_7099-494-1797536838.jpg",
-   "title": "Winter Cocoa",
-   "slug": "winter-cocoa",
+   "url": "https://leonescreamery.com/flavor-detail/mayan-hot-chocolate",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/92542EFF-F6FA-4343-BFAB-271E2A5ECF33-198-1528419972.jpg",
+   "title": "Mayan Hot Chocolate",
+   "slug": "mayan-hot-chocolate",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
    "gluten_free": true,
@@ -55,47 +91,11 @@
     "Eggs",
     "Dairy"
    ],
-   "description": "Cocoa ice cream with hints of marshmallow and nutmeg, and mini chocolate chips and mallows riddled throughout!",
+   "description": "With hints of cayenne and cinnamon, this rich ice cream is ultra-chocolaty and delicious...with a kick!",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "dce9d0ffcd2a",
-   "_first_seen": "2026-12-20"
-  },
-  {
-   "url": "https://leonescreamery.com/flavor-detail/eggnog",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/911FE855-729B-4F0C-AB34-F82E2518345F-228-1575857000.jpg",
-   "title": "Eggnog",
-   "slug": "eggnog",
-   "record_type": "flavor",
-   "source_label": "Leone's Creamery",
-   "gluten_free": true,
-   "contains": [
-    "Milk",
-    "Egg"
-   ],
-   "description": "Our ice cream version of that nostalgic holiday drink! Made with real eggnog and notes of rum and nutmeg - enjoy a scoop (or more) to get into that holiday spirit!",
-   "kind": "flavor",
-   "source": "leones_creamery",
-   "id": "2497547e8a56",
-   "_first_seen": "2026-12-16"
-  },
-  {
-   "url": "https://leonescreamery.com/flavor-detail/cranberry-orange",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/F7011F41-0164-4EC1-BBC0-131B700C8DEE-224-1671729425.jpg",
-   "title": "Cranberry Orange",
-   "slug": "cranberry-orange",
-   "record_type": "flavor",
-   "source_label": "Leone's Creamery",
-   "gluten_free": true,
-   "contains": [
-    "Eggs",
-    "Dairy"
-   ],
-   "description": "The ultimate seasonal fruity flavor! Bursting with fresh oranges and cranberries, this creamy scoop is the perfect blend of sweet and tart (and sooo pretty, too).",
-   "kind": "flavor",
-   "source": "leones_creamery",
-   "id": "ee458a506276",
-   "_first_seen": "2026-11-28"
+   "id": "5840159926e9",
+   "_first_seen": "2026-12-27"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/nutcracker",
@@ -120,23 +120,23 @@
    "_first_seen": "2026-12-09"
   },
   {
-   "url": "https://leonescreamery.com/flavor-detail/peppermint-bark",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/797EAFD4-1D8B-473E-B3E0-C2C854F0012F-226-1532539624.jpg",
-   "title": "Peppermint Bark",
-   "slug": "peppermint-bark",
+   "url": "https://leonescreamery.com/flavor-detail/blackbird-espresso",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/A0627A33-B5E0-41B2-8930-E03B2776F68A-183-1527447778.jpg",
+   "title": "Oak Roaster’s Espresso",
+   "slug": "oak-roasters-espresso",
    "record_type": "flavor",
    "source_label": "Leone's Creamery",
    "gluten_free": true,
    "contains": [
     "Dairy",
     "Eggs",
-    "Soy lecithin"
+    "Caffeine"
    ],
-   "description": "A holiday favorite - our cool peppermint ice cream is studded with house-made white chocolate peppermint bark pieces!",
+   "description": "Made with our favorite locally roasted espresso beans, this ice cream is our favorite way to stay caffeinated!",
    "kind": "flavor",
    "source": "leones_creamery",
-   "id": "c3424fa00ff3",
-   "_first_seen": "2026-11-30"
+   "id": "69b1cfc996cc",
+   "_first_seen": "2026-12-27"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/vegan-coconut-tart-cherry",
