@@ -3,24 +3,9 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-26T18:57:09-07:00",
- "count": 153,
+ "fetched_at": "2026-12-27T11:36:59-07:00",
+ "count": 154,
  "records": [
-  {
-   "url": "https://rapidcityjournal.com/news/local/article_5067e7d9-4c63-4b22-94f9-0c7d9e08ac26.html",
-   "title": "Rapid City reports vacancies on a third of citizens committees",
-   "slug": "rapid-city-journal-rapid-city-reports-vacancies-on-a-third-of-citizens",
-   "published": "2026-11-26",
-   "byline": "Journal staff",
-   "description": "From library policy to building codes, the City of Rapid City is looking for a few good neighbors to fill seats on eight of its 25 advisory boards before the end of the year.",
-   "record_type": "news",
-   "source_label": "Rapid City Journal",
-   "kind": "news",
-   "source": "rapid_city_journal",
-   "id": "16cb1b15080e",
-   "date": "2026-11-26",
-   "_first_seen": "2026-11-27"
-  },
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_7c8be4a7-d43d-50c4-98a3-1a7f22f98a61.html",
    "title": "Troy Barnhart",
@@ -2300,6 +2285,36 @@
    "id": "e8c3c63e0931",
    "date": "2026-12-25",
    "_first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/community/article_59d15d68-192b-559a-8e51-41b2479f2455.html",
+   "title": "Pennington County Drug Court to hold graduation Dec. 30",
+   "slug": "rapid-city-journal-pennington-county-drug-court-to-hold-graduation-dec-30",
+   "published": "2026-12-26",
+   "byline": "South Dakota Unified Judicial System",
+   "description": "December is Impaired Driving Prevention Month, and in recognition, Pennington County Drug Court invites the public to help recognize participants who have successfully completed all phases and requirements of the treatment court program. A graduation ceremony will be held on Wednesday, Dec. 30, 2026, at 3 p.m. MST at the Pennington County Courthouse, 315 St. Joseph St., Rapid City.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "83695abc3fae",
+   "date": "2026-12-26",
+   "_first_seen": "2026-12-27"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_b9858cde-efbc-42a2-a5ec-e29ac1cc04ea.html",
+   "title": "South Dakota Supreme Court affirms aggravated assault conviction",
+   "slug": "rapid-city-journal-south-dakota-supreme-court-affirms-aggravated-assault",
+   "published": "2026-12-26",
+   "byline": "MADISON WILLIS<br>Journal staff",
+   "description": "The South Dakota Supreme Court affirmed the domestic aggravated assault conviction of a Blackhawk man.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "781956a9b46c",
+   "date": "2026-12-26",
+   "_first_seen": "2026-12-27"
   }
  ]
 }

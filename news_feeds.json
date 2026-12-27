@@ -3,24 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-26T18:57:08-07:00",
+ "fetched_at": "2026-12-27T11:36:59-07:00",
  "count": 73,
  "records": [
-  {
-   "url": "https://www.sdnewswatch.org/fact-brief-measles-elimination-status/",
-   "title": "Fact brief: Has the US officially lost its measles elimination status?",
-   "slug": "sd-newswatch-fact-brief-has-the-us-officially-lost-its-measles-elimination",
-   "published": "2026-11-26",
-   "byline": "Molly Wetsch",
-   "description": "Cases in South Dakota are lower this year than they were last year. But what about nationwide?",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "2d3176b197ba",
-   "date": "2026-11-26",
-   "_first_seen": "2026-11-26"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/27/podcast-christmas-takes-over-the-south-dakota-capitol/",
    "title": "Podcast: Christmas takes over the South Dakota Capitol",
@@ -1100,6 +1085,21 @@
    "id": "ccad87c34ead",
    "date": "2026-12-26",
    "_first_seen": "2026-12-26"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/27/politics-prison-construction-and-a-presidential-visit-south-dakota-searchlights-images-of-2026/",
+   "title": "Politics, prison construction and a presidential visit: South Dakota Searchlight’s images of 2026",
+   "slug": "south-dakota-searchlight-politics-prison-construction-and-a-presidential-visit",
+   "published": "2026-12-27",
+   "byline": "South Dakota Searchlight staff",
+   "description": "In 2026, South Dakota Searchlight&#8217;s journalists photographed a legislative session, three statewide elections (a primary, a runoff and a general election), a presidential visit, the groundbreaking for a new prison, the unveiling of a statue of former Gov. Kristi Noem, and more. Scroll down for some of Searchlight&#8217;s most newsworthy and striking images of 2026.",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "b50576c087e3",
+   "date": "2026-12-27",
+   "_first_seen": "2026-12-27"
   }
  ]
 }
