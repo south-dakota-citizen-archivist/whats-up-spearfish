@@ -3,8 +3,8 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-27T11:14:17-07:00",
- "count": 6,
+ "fetched_at": "2026-12-28T14:12:20-07:00",
+ "count": 9,
  "records": [
   {
    "title": "Avengers: Doomsday",
@@ -15,35 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-27",
-     "times": [
-      {
-       "time": "11:45",
-       "luxury": false
-      },
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": true
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-28",
      "times": [
@@ -124,6 +95,61 @@
       },
       {
        "time": "18:30",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": true
+      },
+      {
+       "time": "20:45",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
        "luxury": true
       }
      ]
@@ -152,23 +178,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-27",
-     "times": [
-      {
-       "time": "11:45",
-       "luxury": true
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-28",
      "times": [
       {
@@ -219,6 +228,61 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": true
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Drama, Sci-Fi",
@@ -235,28 +299,6 @@
    "_first_seen": "2026-12-07"
   },
   {
-   "title": "A Christmas Story",
-   "url": "https://nhcinema.com/view/a-christmas-story",
-   "status": "now",
-   "image_url": "https://nhcinema.com/images/movies/3751/a_christmas_story_a_christmas_story_-_portrait_one_sheet__standard.jpg",
-   "rating": "PG",
-   "runtime": null,
-   "no_passes": true,
-   "showtimes": [],
-   "genre": "Comedy, Family",
-   "starring": "Melinda Dillon, Peter Billingsley, Zack Ward, Darren McGavin, Scott Schwartz, R.D. Robb",
-   "director": "Bob Clark",
-   "synopsis": "Deliciously warped and winsome boyhood memories of Christmas are told by a typical American man revisiting his native Indiana during the 1940s. Among other childish pursuits, his overriding obsession to finally own a genuine Red Ryder BB gun consumes his feverish imagination. Based on Jean Shepherd's novel, 'In God We Trust, All Others Pay Cash.'",
-   "trailer": "cfjEZ88NHBw",
-   "slug": "a-christmas-story",
-   "record_type": "movie",
-   "source_label": "Northern Hills Cinema",
-   "kind": "movie",
-   "source": "nhcinema",
-   "id": "f13c92a7b38a",
-   "_first_seen": "2026-12-22"
-  },
-  {
    "title": "The Angry Birds Movie 3",
    "url": "https://nhcinema.com/view/the-angry-birds-movie-3",
    "status": "now",
@@ -265,23 +307,6 @@
    "runtime": 98,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-27",
-     "times": [
-      {
-       "time": "12:15",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-28",
      "times": [
@@ -333,6 +358,61 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "times": [
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Family",
@@ -357,23 +437,6 @@
    "runtime": 125,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-27",
-     "times": [
-      {
-       "time": "12:00",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-28",
      "times": [
@@ -419,6 +482,61 @@
       {
        "time": "15:00",
        "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": true
       },
       {
        "time": "18:15",
@@ -450,23 +568,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-27",
-     "times": [
-      {
-       "time": "12:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": true
-      }
-     ]
-    },
-    {
      "date": "2026-12-28",
      "times": [
       {
@@ -517,6 +618,101 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": true
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": false
+      },
+      {
+       "time": "21:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "times": [
+      {
+       "time": "12:15",
+       "luxury": false
+      },
+      {
+       "time": "12:30",
+       "luxury": false
+      },
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:15",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      },
+      {
+       "time": "21:00",
+       "luxury": false
+      },
+      {
+       "time": "21:15",
+       "luxury": true
+      }
+     ]
+    },
+    {
+     "date": "2027-01-03",
+     "times": [
+      {
+       "time": "12:00",
+       "luxury": false
+      },
+      {
+       "time": "12:30",
+       "luxury": true
+      },
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "starring": "Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan, Alex Wolff, Madison Iseman, Morgan Turner, Ser'Darius William Blain",
@@ -530,6 +726,78 @@
    "source": "nhcinema",
    "id": "0b4195187910",
    "_first_seen": "2026-12-22"
+  },
+  {
+   "title": "The Beekeeper 2",
+   "url": "https://nhcinema.com/coming-soon#The%20Beekeeper%202",
+   "status": "soon",
+   "image_url": "https://nhcinema.com/images/movies/3753/the_beekeeper_2_one_sheet_2_2764x4096__standard.jpg",
+   "rating": "R",
+   "runtime": null,
+   "no_passes": false,
+   "trailer": "5HK3wimDxBI",
+   "synopsis": "Jason Statham is back as Adam Clay in The Beekeeper 2. Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+   "slug": "the-beekeeper-2",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "600ec774dbbb",
+   "_first_seen": "2026-12-28"
+  },
+  {
+   "title": "Children of Blood and Bone",
+   "url": "https://nhcinema.com/coming-soon#Children%20of%20Blood%20and%20Bone",
+   "status": "soon",
+   "image_url": "https://nhcinema.com/images/movies/3754/children_of_blood_and_bone_one_sheet_2__standard.jpg",
+   "rating": "PG-13",
+   "runtime": null,
+   "no_passes": false,
+   "trailer": "a20LtkPALYM",
+   "synopsis": "In the epic fantasy world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule. Directed by Gina Prince-Bythewood, CHILDREN OF BLOOD AND BONE features a stellar cast including Thuso Mbedu, Damson Idris, Amandla Stenberg, Tosin Cole, featuring Academy Award® nominee Cynthia Erivo, Lashana Lynch, Zackary Momoh, Richard Mofe-Damijo, Academy Award® nominee Chiwetel Ejiofor, Academy Award® winner Regina King, with Idris Elba and Academy Award® winner Viola Davis.",
+   "slug": "children-of-blood-and-bone",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "5451e839b96f",
+   "_first_seen": "2026-12-28"
+  },
+  {
+   "title": "Fing!",
+   "url": "https://nhcinema.com/coming-soon#Fing%21",
+   "status": "soon",
+   "image_url": "https://nhcinema.com/images/movies/3755/fing_fing_-_one_sheet__standard.jpg",
+   "rating": "PG",
+   "runtime": null,
+   "no_passes": false,
+   "trailer": "_WJ7rBaAC_Y",
+   "synopsis": "Myrtle Meek loves a challenge, and nothing captures her imagination like the mysterious Fing. Determined to prove the creature exists, she convinces her parents to help track one down. Their search leads to a rare jungle discovery that soon becomes the most unexpected member of the family. But when the Fing attracts the attention of a scheming wildlife park owner, Myrtle’s curiosity turns into a rescue mission, and she discovers what she is really willing to fight for.",
+   "slug": "fing",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "1e8c67acc745",
+   "_first_seen": "2026-12-28"
+  },
+  {
+   "title": "River",
+   "url": "https://nhcinema.com/coming-soon#River",
+   "status": "soon",
+   "image_url": "https://nhcinema.com/images/movies/3756/river_one_sheet__standard.jpg",
+   "rating": "R",
+   "runtime": null,
+   "no_passes": false,
+   "trailer": "KsIH4VIRoB4",
+   "synopsis": "The sun is down. The boat is dead. There's no cell service. And there's someone standing, staring, from both shores. Written and directed by Joshua Giuliano, RIVER stars Jane Levy (Evil Dead), Jessica Rothe (Happy Death Day) and Max Mattern (Devil in Disguise: John Wayne Gacy) as three estranged siblings who reunite in their hometown after the death of their father. As they set out to scatter his ashes at his favorite spot on a remote river, the trip devolves into a waking nightmare. Dane DiLiegro (Prey) also stars in the film. Currently with a 94% critics rating on Rotten Tomatoes, RIVER was acquired by Universal Pictures and Blumhouse Atomic Monster following an electrifying launch at Midnight Madness at the Toronto International Film Festival. This release establishes a meaningful, new collaboration between Universal Pictures, Blumhouse Atomic Monster, Independent Film Company and Shudder, bringing them together for the expanded theatrical release of Joshua Giuliano's debut feature. Universal Pictures, Blumhouse Atomic Monster and Independent Film Company present RIVER, a Shudder Original Production, in association with Upgrade. RIVER is produced by Spooky Pictures' Steven Schneider and Eat the Cat's Nick Antosca and Alex Hedlund. The film is executive produced by Allegheny Image Factory's Jeffrey Tinnell and Robert Tinnell, Upgrade's Matt Brodlie and Jonathan Kier, Ben Ross and Blumhouse Atomic Monster's Jason Blum.",
+   "slug": "river",
+   "record_type": "movie",
+   "source_label": "Northern Hills Cinema",
+   "kind": "movie",
+   "source": "nhcinema",
+   "id": "65909777fc9b",
+   "_first_seen": "2026-12-28"
   }
  ]
 }

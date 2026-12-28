@@ -3,25 +3,9 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-27T11:14:34-07:00",
- "count": 65,
+ "fetched_at": "2026-12-28T14:12:34-07:00",
+ "count": 66,
  "records": [
-  {
-   "url": "https://www.sdpb.org/crime-courts/2026-11-27/state-supreme-court-rejects-improper-search-first-amendment-appeal-in-mcfate-case",
-   "title": "State Supreme Court rejects improper search, First Amendment appeal in McFate case",
-   "slug": "sdpb-state-supreme-court-rejects-improper-search-first-amendment-appeal-in-case",
-   "published": "2026-11-27",
-   "byline": "By C.J. Keene",
-   "description": "The South Dakota Supreme Court case of State V. McFate confirmed a lower court decision over threatening a law enforcement officer and drug charges. Ultimately, the high court rejected McFate’s First Amendment and improper seizure of evidence claims.",
-   "image_url": "https://npr-brightspot.s3.amazonaws.com/c3/2e/68c6ba3741e1a7f9df1500607881/sdnet-thumbnail-ujs.png",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "30d77b6fd044",
-   "date": "2026-11-27",
-   "_first_seen": "2026-11-27"
-  },
   {
    "url": "https://www.sdpb.org/politics/2026-11-30/rhoden-appoints-new-interim-secretary-for-state-department-of-tribal-relations",
    "title": "Rhoden appoints new interim secretary for state Department of Tribal Relations",
@@ -1015,6 +999,22 @@
    "_first_seen": "2026-12-22"
   },
   {
+   "url": "https://www.sdpb.org/arts-life/2026-12-23/iditarod-musher-visits-vermillion-public-library",
+   "title": "Iditarod musher visits Vermillion Public Library",
+   "slug": "sdpb-iditarod-musher-visits-vermillion-public-library",
+   "published": "2026-12-23",
+   "byline": "By Justin Bergh",
+   "description": "Karen Land, a two-time Iditarod finisher, brought her sled and Alaskan Husky, Sophia, to the Vermillion Public Library.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/1f/4f/18665aba4ed2b7c602ede6b321f3/karenland.png",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "fb473fb37446",
+   "date": "2026-12-23",
+   "_first_seen": "2026-12-23"
+  },
+  {
    "url": "https://www.sdpb.org/environment/2026-12-23/motorized-trail-permits-for-black-hills-national-forest-to-increase-in-2027",
    "title": "Motorized trail permits for Black Hills National Forest to increase in 2027",
    "slug": "sdpb-motorized-trail-permits-for-black-hills-national-forest-to-increase-in-2027",
@@ -1031,20 +1031,36 @@
    "_first_seen": "2026-12-23"
   },
   {
-   "url": "https://www.sdpb.org/arts-life/2026-12-23/iditarod-musher-visits-vermillion-public-library",
-   "title": "Iditarod musher visits Vermillion Public Library",
-   "slug": "sdpb-iditarod-musher-visits-vermillion-public-library",
-   "published": "2026-12-23",
-   "byline": "By Justin Bergh",
-   "description": "Karen Land, a two-time Iditarod finisher, brought her sled and Alaskan Husky, Sophia, to the Vermillion Public Library.",
-   "image_url": "https://static.npr.production.npr.brightspot.cloud/1f/4f/18665aba4ed2b7c602ede6b321f3/karenland.png",
+   "url": "https://www.sdpb.org/business-economics/2026-12-28/states-honey-industry-could-see-renewed-buzz-under-farm-bill-provision-advocates-say",
+   "title": "State's honey industry could see renewed buzz under Farm Bill provision, advocates say",
+   "slug": "sdpb-state-s-honey-industry-could-see-renewed-buzz-under-farm-bill-provision-say",
+   "published": "2026-12-28",
+   "byline": "By Jackson Dircks",
+   "description": "South Dakota beekeepers say new provisions in the 2026 Farm Bill targeting adulterated honey could help reverse years of declining production and revitalize one of the nation’s largest honey-producing states.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/legacy/prod/filer_public/kusd-bento-live-pbs/Learn/DakotaPathways/Dakota%20Pathways%20New%202020/Teacher%20Page/East%20River%20West%20River%20/6d2ec5de7a_bee.jpg",
    "record_type": "news",
    "source_label": "SDPB",
    "kind": "news",
    "source": "sdpb_news",
-   "id": "fb473fb37446",
-   "date": "2026-12-23",
-   "_first_seen": "2026-12-23"
+   "id": "41bbd41ba4ea",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://www.sdpb.org/politics/2026-12-28/majority-leader-sen-john-thune-reacts-to-us-strikes-in-cuba",
+   "title": "Majority leader Sen. John Thune reacts to US strikes in Cuba",
+   "slug": "sdpb-majority-leader-sen-john-thune-reacts-to-us-strikes-in-cuba",
+   "published": "2026-12-28",
+   "byline": "By C.J. Keene",
+   "description": "In a Monday press conference, President Trump states the target of the attack and the weapons therein were quote “completely destroyed,” but conceded there was no sign of an imminent attack.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/04/b5/d9e8af7647ceb149b6ed33876803/john-thune.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "6db8fefae550",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-28"
   }
  ]
 }

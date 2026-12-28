@@ -3,7 +3,7 @@
  "name": "Native plants of the Black Hills",
  "kind": "plant",
  "url": "https://www.inaturalist.org/places/black-hills-national-forest-us",
- "fetched_at": "2026-12-27T11:14:36-07:00",
+ "fetched_at": "2026-12-28T14:12:40-07:00",
  "count": 399,
  "records": [
   {
@@ -3429,7 +3429,7 @@
    "scientific_name": "Senecio integerrimus",
    "summary": "Senecio integerrimus is a species of flowering plant in the aster family known by the common names lambstongue ragwort and tall western groundsel. It is native to western and central North America, where it grows in grassland, forest, and other habitat.",
    "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79067964/medium.jpg",
-   "photo_credit": "(c) Michael Kauffmann, some rights reserved (CC BY-ND), uploaded by Michael Kauffmann",
+   "photo_credit": "(c) Michael Kauffmann, some rights reserved (CC BY), uploaded by Michael Kauffmann",
    "url": "https://www.inaturalist.org/taxa/79047",
    "wikipedia_url": "https://en.wikipedia.org/wiki/Senecio integerrimus",
    "sightings": 5,
@@ -4044,7 +4044,7 @@
    "photo_credit": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
    "url": "https://www.inaturalist.org/taxa/119828",
    "wikipedia_url": "https://en.wikipedia.org/wiki/Aralia nudicaulis",
-   "sightings": 163,
+   "sightings": 165,
    "kind": "plant",
    "record_type": "plant",
    "source": "native_plants_spotlight",
