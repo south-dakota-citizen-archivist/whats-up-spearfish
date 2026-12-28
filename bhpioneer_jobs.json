@@ -3,8 +3,8 @@
  "name": "Black Hills Pioneer",
  "kind": "job",
  "url": "https://www.bhpioneer.com/classifieds/job/",
- "fetched_at": "2026-12-27T11:14:02-07:00",
- "count": 5,
+ "fetched_at": "2026-12-28T15:57:25-07:00",
+ "count": 7,
  "records": [
   {
    "url": "https://www.bhpioneer.com/classifieds/job/black-hills-pioneer-ad-rep-position/pdfdisplayad_17ffe613-0a16-4395-b5ac-56a83f1c2c4e.html",
@@ -21,17 +21,31 @@
    "_first_seen": "2026-12-07"
   },
   {
+   "url": "https://www.bhpioneer.com/classifieds/job/friends-of-sdpb/pdfdisplayad_617b3432-8d63-4443-8131-2bcb9e931928.html",
+   "title": "Friends of SDPB",
+   "slug": "friends-of-sdpb",
+   "category": "",
+   "published": "2026-12-28T00:00:00-07:00",
+   "record_type": "job",
+   "source_label": "Black Hills Pioneer",
+   "kind": "job",
+   "source": "bhpioneer_jobs",
+   "id": "a22b009c6512",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-28"
+  },
+  {
    "url": "https://www.bhpioneer.com/classifieds/job/fulltime/bridal-stylist-wanted/ad_9542a349-97ca-53dd-8771-f015098b582b.html",
    "title": "BRIDAL STYLIST WANTED.",
    "slug": "bridal-stylist-wanted",
    "category": "Full time",
-   "published": "2026-12-23T09:02:09-07:00",
+   "published": "2026-12-28T09:02:09-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "acc8f4c68584",
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "_first_seen": "2026-11-01"
   },
   {
@@ -39,13 +53,13 @@
    "title": "BRIDAL SEAMSTRESS. DO",
    "slug": "bridal-seamstress-do",
    "category": "Full time",
-   "published": "2026-12-23T09:02:09-07:00",
+   "published": "2026-12-28T09:02:09-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "170250927345",
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "_first_seen": "2026-11-01"
   },
   {
@@ -53,13 +67,13 @@
    "title": "HELP WANTED: Town of Newell Finance Clerk. Part-Time. The Town",
    "slug": "help-wanted-town-of-newell-finance-clerk-part-time-the-town",
    "category": "Part time",
-   "published": "2026-12-23T09:02:09-07:00",
+   "published": "2026-12-28T09:02:10-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "c5230ec4c4be",
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "_first_seen": "2026-11-01"
   },
   {
@@ -67,14 +81,28 @@
    "title": "JOB VACANCY. LEAD-DEADWOOD SCHOOL DISTRICT 40-1.",
    "slug": "job-vacancy-lead-deadwood-school-district-40-1",
    "category": "Part time",
-   "published": "2026-12-23T09:02:10-07:00",
+   "published": "2026-12-28T09:02:10-07:00",
    "record_type": "job",
    "source_label": "Black Hills Pioneer",
    "kind": "job",
    "source": "bhpioneer_jobs",
    "id": "ae0849a06ac0",
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://www.bhpioneer.com/classifieds/job/lodge-at-deadwood/pdfdisplayad_12a363f5-aac4-4750-8dcd-204c94e6f041.html",
+   "title": "Lodge at Deadwood",
+   "slug": "lodge-at-deadwood",
+   "category": "",
+   "published": "2026-12-28T11:55:46-07:00",
+   "record_type": "job",
+   "source_label": "Black Hills Pioneer",
+   "kind": "job",
+   "source": "bhpioneer_jobs",
+   "id": "9fa47395376b",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-28"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-28T01:52:47-07:00",
- "count": 71,
+ "fetched_at": "2026-12-28T15:57:24-07:00",
+ "count": 72,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/28/some-advice-for-south-dakota-legislators-before-their-next-session/",
@@ -412,21 +412,6 @@
    "_first_seen": "2026-12-08"
   },
   {
-   "url": "https://www.sdnewswatch.org/south-dakota-domestic-vioence-1-in-4-conviction/",
-   "title": "About 1 in 4 SD cases ends with a domestic violence conviction",
-   "slug": "sd-newswatch-about-1-in-4-sd-cases-ends-with-a-domestic-violence-conviction",
-   "published": "2026-12-09",
-   "byline": "Megan Luther",
-   "description": "Why cases are routinely dismissed, victims often decline to participate and the 'CSI effect.'",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "cb1695f1e38a",
-   "date": "2026-12-09",
-   "_first_seen": "2026-12-09"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/09/social-media-settlement-spending-ideas-will-initially-be-heard-in-closed-lawmaker-meetings/",
    "title": "Social media settlement spending ideas will initially be heard in closed lawmaker meetings",
    "slug": "south-dakota-searchlight-social-media-settlement-spending-ideas-will-initially",
@@ -468,6 +453,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "44296e54d411",
+   "date": "2026-12-09",
+   "_first_seen": "2026-12-09"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-vioence-1-in-4-conviction/",
+   "title": "About 1 in 4 SD cases ends with a domestic violence conviction",
+   "slug": "sd-newswatch-about-1-in-4-sd-cases-ends-with-a-domestic-violence-conviction",
+   "published": "2026-12-09",
+   "byline": "Megan Luther",
+   "description": "Why cases are routinely dismissed, victims often decline to participate and the 'CSI effect.'",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "cb1695f1e38a",
    "date": "2026-12-09",
    "_first_seen": "2026-12-09"
   },
@@ -1070,6 +1070,21 @@
    "id": "b50576c087e3",
    "date": "2026-12-27",
    "_first_seen": "2026-12-27"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-solutions/",
+   "title": "Solutions to address domestic violence",
+   "slug": "sd-newswatch-solutions-to-address-domestic-violence",
+   "published": "2026-12-28",
+   "byline": "Megan Luther",
+   "description": "What other states are doing to curb intimate partner violence.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "0e3f21dd5b1c",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-28"
   }
  ]
 }

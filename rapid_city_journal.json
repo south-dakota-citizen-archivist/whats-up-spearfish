@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-28T01:52:47-07:00",
- "count": 137,
+ "fetched_at": "2026-12-28T15:57:23-07:00",
+ "count": 138,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/article_1d79a410-2197-4f98-813e-878d3f497748.html",
@@ -2060,6 +2060,21 @@
    "id": "781956a9b46c",
    "date": "2026-12-26",
    "_first_seen": "2026-12-27"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_81ba253d-0b1c-46e9-ae33-b4e13345a6f1.html",
+   "title": "Homeowners advised to take Christmas trees to disposal sites, landfill",
+   "slug": "rapid-city-journal-homeowners-advised-to-take-christmas-trees-to-disposal-sites",
+   "published": "2026-12-27",
+   "byline": "Journal staff",
+   "description": "Depending on the tradition and routine, homeowners may be looking to discard the Christmas tree the day after the holiday. Others may hold on to the tree for days or weeks. Rapid City’s Solid Waste Division offers helpful hints on what to do with the tree.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "d7ffc35dfda4",
+   "date": "2026-12-27",
+   "_first_seen": "2026-12-28"
   }
  ]
 }
