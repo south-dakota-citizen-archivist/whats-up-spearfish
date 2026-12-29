@@ -3,8 +3,8 @@
  "name": "Black Hills National Forest projects",
  "kind": "project",
  "url": "https://www.fs.usda.gov/r02/blackhills/projects",
- "fetched_at": "2026-12-28T14:12:04-07:00",
- "count": 19,
+ "fetched_at": "2026-12-29T13:27:02-07:00",
+ "count": 17,
  "records": [
   {
    "project_id": "291093",
@@ -136,28 +136,6 @@
    "source": "bhnf_projects",
    "source_label": "Black Hills National Forest projects",
    "id": "ae0fdbb49ca5",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "project_id": "347923",
-   "title": "Hill West LLC FLPMA Special Use Permit Project (Bird Lode)",
-   "url": "https://www.fs.usda.gov/r02/blackhills/projects/347923",
-   "status": "Unknown",
-   "district": "Mystic Ranger District",
-   "purpose": "Land Ownership Management|Road Management|Special Use Management",
-   "description": "The proposed action is to issue both a Forest FLPMA Road Use Permit and a Private FLPMA Road Use Permit authorizing access across NFS lands.",
-   "milestones": [],
-   "comment_period_date": null,
-   "comment_period_sort": "9999-99",
-   "location_summary": "",
-   "counties": [],
-   "contact": {},
-   "last_updated": "",
-   "kind": "project",
-   "record_type": "project",
-   "source": "bhnf_projects",
-   "source_label": "Black Hills National Forest projects",
-   "id": "d67f2aeb0e3c",
    "_first_seen": "2026-11-01"
   },
   {
@@ -312,28 +290,6 @@
    "source": "bhnf_projects",
    "source_label": "Black Hills National Forest projects",
    "id": "1b08ae1ce212",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "project_id": "347922",
-   "title": "Rattlesnake Randy Placer Mine Excavation Project",
-   "url": "https://www.fs.usda.gov/r02/blackhills/projects/347922",
-   "status": "Unknown",
-   "district": "Mystic Ranger District",
-   "purpose": "Minerals And Geology|Recreation Management|Special Use Management",
-   "description": "Rattlesnake Randy (John Randall Nelson) is requesting authorization to conduct small-scale placer mining activities on National Forest System (NFS) lands under a Plan of Operations. Proposed activities include excavation to bedrock. No milling, processing, structures, or permanent facilities.",
-   "milestones": [],
-   "comment_period_date": null,
-   "comment_period_sort": "9999-99",
-   "location_summary": "",
-   "counties": [],
-   "contact": {},
-   "last_updated": "",
-   "kind": "project",
-   "record_type": "project",
-   "source": "bhnf_projects",
-   "source_label": "Black Hills National Forest projects",
-   "id": "2f9676e384d9",
    "_first_seen": "2026-11-01"
   },
   {

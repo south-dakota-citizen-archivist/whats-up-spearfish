@@ -3,9 +3,26 @@
  "name": "Redwater Kitchen",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-28T14:12:25-07:00",
+ "fetched_at": "2026-12-29T13:27:20-07:00",
  "count": 12,
  "records": [
+  {
+   "url": "https://untappd.com/b/dakota-point-brewing-long-trek-ipa/3792761",
+   "title": "Long Trek IPA",
+   "slug": "long-trek-ipa",
+   "category": "IPA - American",
+   "abv": "6.9%",
+   "ibu": "69",
+   "brewery": "Dakota Point Brewing",
+   "rating": "3.82",
+   "image_url": "https://labels.untappd.com/3792761",
+   "record_type": "beer",
+   "source_label": "Redwater Kitchen",
+   "kind": "beer",
+   "source": "redwater_kitchen",
+   "id": "a26640fdb605",
+   "_first_seen": "2026-12-29"
+  },
   {
    "url": "https://untappd.com/b/lupulin-brewing-company-nilla-porter/6422695",
    "title": "'Nilla Porter",
@@ -174,23 +191,6 @@
    "kind": "beer",
    "source": "redwater_kitchen",
    "id": "a80f4400b56e",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "url": "https://untappd.com/b/heavy-riff-brewing-company-runnin-riot/3675477",
-   "title": "Runnin' Riot",
-   "slug": "runnin-riot",
-   "category": "IPA - American",
-   "abv": "6.4%",
-   "ibu": "55",
-   "brewery": "Heavy Riff Brewing Company",
-   "rating": "3.69",
-   "image_url": "https://labels.untappd.com/3675477",
-   "record_type": "beer",
-   "source_label": "Redwater Kitchen",
-   "kind": "beer",
-   "source": "redwater_kitchen",
-   "id": "5669284b0b16",
    "_first_seen": "2026-11-01"
   },
   {

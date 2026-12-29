@@ -3,7 +3,7 @@
  "name": "Wildlife carcass pickups",
  "kind": "stats",
  "url": "https://dot.sd.gov/",
- "fetched_at": "2026-12-28T14:13:37-07:00",
+ "fetched_at": "2026-12-29T13:28:31-07:00",
  "data": {
   "layer": "https://services1.arcgis.com/PwrabBhZHUggYYSp/ArcGIS/rest/services/service_45cc7abd52f846ce8ad10dba811a5535/FeatureServer/0",
   "bbox": {
@@ -13,6 +13,66 @@
    "ymax": 44.8
   },
   "records": [
+   {
+    "objectid": 76879,
+    "globalid": "2987d26b-a776-4876-93af-b9772b5cd6c0",
+    "date": "2026-12-29",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.5239,
+    "lon": -103.934511,
+    "date_raw": "2026-12-29T12:00:00-07:00",
+    "created": "2026-12-29T13:12:02-07:00",
+    "creator": "",
+    "edited": "2026-12-29T13:12:02-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19617,
+      "name": "Picture1-20261229-201148.jpg",
+      "type": "image/jpeg",
+      "size": 166961,
+      "keywords": "Picture1"
+     }
+    ]
+   },
+   {
+    "objectid": 76877,
+    "globalid": "6aca3d17-2275-4295-a498-efcf9c1203bb",
+    "date": "2026-12-29",
+    "species": "White-tailed Deer",
+    "sex": "Male",
+    "present": "Yes",
+    "highway": "I90",
+    "highway_raw": "I90",
+    "comments": "",
+    "contractor": "Tony Hanig",
+    "pcn": "I-90 Rapid City Region",
+    "lat": 44.465554,
+    "lon": -103.629257,
+    "date_raw": "2026-12-29T12:00:00-07:00",
+    "created": "2026-12-29T12:47:36-07:00",
+    "creator": "",
+    "edited": "2026-12-29T12:47:36-07:00",
+    "editor": "",
+    "parentglobalid": "",
+    "photos": [
+     {
+      "id": 19615,
+      "name": "Picture1-20261229-194721.jpg",
+      "type": "image/jpeg",
+      "size": 166238,
+      "keywords": "Picture1"
+     }
+    ]
+   },
    {
     "objectid": 76815,
     "globalid": "5e969a7a-a7b6-4392-9e78-73451ab7ac32",

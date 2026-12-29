@@ -3,7 +3,7 @@
  "name": "Leone's Creamery",
  "kind": "flavor",
  "url": "https://leonescreamery.com/flavors",
- "fetched_at": "2026-12-28T14:12:13-07:00",
+ "fetched_at": "2026-12-29T13:27:11-07:00",
  "count": 8,
  "records": [
   {
@@ -43,6 +43,26 @@
    "_first_seen": "2026-12-20"
   },
   {
+   "url": "https://leonescreamery.com/flavor-detail/double-cookies-and-sweet-cream",
+   "image_url": "https://leonescreamery.com/images/uploads/cropped/185AA9DF-E0EF-4A0E-AFFE-2EC4056FC6A7-241-1535656412.jpg",
+   "title": "Double Cookies and Sweet Cream",
+   "slug": "double-cookies-and-sweet-cream",
+   "record_type": "flavor",
+   "source_label": "Leone's Creamery",
+   "gluten_free": false,
+   "contains": [
+    "Eggs",
+    "Dairy",
+    "Gluten",
+    "Soy lecithin"
+   ],
+   "description": "A spin on the classic cookies 'n cream! We start with our Sweet Cream and throw in Oreos AND our housemade chocolate chip cookies. It's a crowd pleaser, guaranteed.",
+   "kind": "flavor",
+   "source": "leones_creamery",
+   "id": "d362fb2ac653",
+   "_first_seen": "2026-12-29"
+  },
+  {
    "url": "https://leonescreamery.com/flavor-detail/cranberry-orange",
    "image_url": "https://leonescreamery.com/images/uploads/cropped/F7011F41-0164-4EC1-BBC0-131B700C8DEE-224-1671729425.jpg",
    "title": "Cranberry Orange",
@@ -59,25 +79,6 @@
    "source": "leones_creamery",
    "id": "ee458a506276",
    "_first_seen": "2026-11-28"
-  },
-  {
-   "url": "https://leonescreamery.com/flavor-detail/frosted-sugar-cookie",
-   "image_url": "https://leonescreamery.com/images/uploads/cropped/A277A651-57F2-47C6-B375-44C5A41D9C73-227-1532539687.jpg",
-   "title": "Frosted Sugar Cookie",
-   "slug": "frosted-sugar-cookie",
-   "record_type": "flavor",
-   "source_label": "Leone's Creamery",
-   "gluten_free": false,
-   "contains": [
-    "Eggs",
-    "Dairy",
-    "Gluten"
-   ],
-   "description": "This holiday favorite is only available near Christmas (or Christmas in July!). A vanilla-almond ice cream full of buttercream frosted sugar cookies.",
-   "kind": "flavor",
-   "source": "leones_creamery",
-   "id": "b730e6672840",
-   "_first_seen": "2026-12-11"
   },
   {
    "url": "https://leonescreamery.com/flavor-detail/mayan-hot-chocolate",

@@ -3,8 +3,8 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-28T14:12:34-07:00",
- "count": 66,
+ "fetched_at": "2026-12-29T13:27:36-07:00",
+ "count": 68,
  "records": [
   {
    "url": "https://www.sdpb.org/politics/2026-11-30/rhoden-appoints-new-interim-secretary-for-state-department-of-tribal-relations",
@@ -1031,6 +1031,22 @@
    "_first_seen": "2026-12-23"
   },
   {
+   "url": "https://www.sdpb.org/politics/2026-12-28/majority-leader-sen-john-thune-reacts-to-us-strikes-in-cuba",
+   "title": "Sens. Thune, Rounds react to US strikes in Cuba",
+   "slug": "sdpb-sens-thune-rounds-react-to-us-strikes-in-cuba",
+   "published": "2026-12-28",
+   "byline": "By C.J. Keene",
+   "description": "In a Monday press conference, President Trump states the target of the attack and the weapons therein were quote “completely destroyed,” but conceded there was no sign of an imminent attack.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/42/ef/de00450344e2be8d677bc8b282c4/youtube.png",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "6db8fefae550",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-28"
+  },
+  {
    "url": "https://www.sdpb.org/business-economics/2026-12-28/states-honey-industry-could-see-renewed-buzz-under-farm-bill-provision-advocates-say",
    "title": "State's honey industry could see renewed buzz under Farm Bill provision, advocates say",
    "slug": "sdpb-state-s-honey-industry-could-see-renewed-buzz-under-farm-bill-provision-say",
@@ -1047,20 +1063,36 @@
    "_first_seen": "2026-12-28"
   },
   {
-   "url": "https://www.sdpb.org/politics/2026-12-28/majority-leader-sen-john-thune-reacts-to-us-strikes-in-cuba",
-   "title": "Majority leader Sen. John Thune reacts to US strikes in Cuba",
-   "slug": "sdpb-majority-leader-sen-john-thune-reacts-to-us-strikes-in-cuba",
-   "published": "2026-12-28",
-   "byline": "By C.J. Keene",
-   "description": "In a Monday press conference, President Trump states the target of the attack and the weapons therein were quote “completely destroyed,” but conceded there was no sign of an imminent attack.",
-   "image_url": "https://npr-brightspot.s3.amazonaws.com/04/b5/d9e8af7647ceb149b6ed33876803/john-thune.jpg",
+   "url": "https://www.sdpb.org/news/business-economics/2026-12-29/major-gift-to-feeding-sd-helps-budget-shortfall-but-more-needed-to-keep-pace-with-costs-ceo-says",
+   "title": "Major gift to Feeding SD helps budget shortfall, but more needed to keep pace with costs, CEO says",
+   "slug": "sdpb-major-gift-to-feeding-sd-helps-budget-shortfall-but-more-needed-to-keep-ceo",
+   "published": "2026-12-29",
+   "byline": "By Jackson Dircks",
+   "description": "Feeding South Dakota will receive $4.2 million from MacKenzie Scott’s $1 billion gift to Feeding America as the nonprofit faces rising food insecurity and ongoing funding shortfalls.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/ec/29/3916d6b04cdeb4b65099f42695e9/0a21ebbcc1-feeding-south-dakota.jpg",
    "record_type": "news",
    "source_label": "SDPB",
    "kind": "news",
    "source": "sdpb_news",
-   "id": "6db8fefae550",
-   "date": "2026-12-28",
-   "_first_seen": "2026-12-28"
+   "id": "b69e0bdef03d",
+   "date": "2026-12-29",
+   "_first_seen": "2026-12-29"
+  },
+  {
+   "url": "https://www.sdpb.org/crime-courts/2026-12-29/state-supreme-court-upholds-attempted-murder-charge-despite-mistrial-argument",
+   "title": "State Supreme Court upholds attempted murder charge despite mistrial argument",
+   "slug": "sdpb-state-supreme-court-upholds-attempted-murder-charge-despite-mistrial",
+   "published": "2026-12-29",
+   "byline": "By C.J. Keene",
+   "description": "The state Supreme Court affirms a lower court ruling on an attempted first-degree murder that took place in the State Penitentiary. The question of this appeal orbited phone calls, and a motion for a mistrial.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/72/ae/5516378141288c2a8833d175b440/5cfe67db8f-supreme-court-sdpb.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "4ef7f36b375a",
+   "date": "2026-12-29",
+   "_first_seen": "2026-12-29"
   }
  ]
 }

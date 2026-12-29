@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-28T14:12:08-07:00",
+ "fetched_at": "2026-12-29T13:27:05-07:00",
  "count": 17,
  "records": [
   {
@@ -24,21 +24,21 @@
    "_first_seen": "2026-12-22"
   },
   {
-   "url": "https://untappd.com/b/odell-brewing-co-ipa/28",
-   "title": "IPA",
-   "slug": "ipa",
+   "url": "https://untappd.com/b/surly-brewing-company-furious/7808",
+   "title": "Furious",
+   "slug": "furious",
    "category": "IPA - American",
-   "abv": "7%",
-   "ibu": "60",
-   "brewery": "Odell Brewing Co.",
+   "abv": "6.7%",
+   "ibu": "100",
+   "brewery": "Surly Brewing Company",
    "rating": "3.84",
-   "image_url": "https://labels.untappd.com/28",
+   "image_url": "https://labels.untappd.com/7808",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "fc54f898b940",
-   "_first_seen": "2026-12-09"
+   "id": "c8449156bbef",
+   "_first_seen": "2026-12-29"
   },
   {
    "url": "https://untappd.com/b/odell-brewing-co-90-shilling/208",
@@ -75,21 +75,21 @@
    "_first_seen": "2026-12-27"
   },
   {
-   "url": "https://untappd.com/b/kros-strain-brewing-inflatable-snowman/4617515",
-   "title": "Inflatable Snowman",
-   "slug": "inflatable-snowman",
-   "category": "Lager - Helles",
-   "abv": "4.8%",
+   "url": "https://untappd.com/b/outer-range-brewing-co-apres-all-day/4697898",
+   "title": "Après All Day",
+   "slug": "apres-all-day",
+   "category": "Lager - American",
+   "abv": "4.5%",
    "ibu": "",
-   "brewery": "Kros Strain Brewing",
-   "rating": "3.7",
-   "image_url": "https://labels.untappd.com/4617515",
+   "brewery": "Outer Range Brewing Co.",
+   "rating": "3.65",
+   "image_url": "https://labels.untappd.com/4697898",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "959b092f1fef",
-   "_first_seen": "2026-12-09"
+   "id": "eb710cdf92b7",
+   "_first_seen": "2026-12-29"
   },
   {
    "url": "https://untappd.com/b/golden-road-brewing-mango-cart/1919131",
@@ -184,7 +184,7 @@
    "abv": "6.5%",
    "ibu": "",
    "brewery": "Schilling Cider",
-   "rating": "3.92",
+   "rating": "3.91",
    "image_url": "https://labels.untappd.com/6053337",
    "record_type": "beer",
    "source_label": "Killian's",
@@ -279,21 +279,21 @@
    "_first_seen": "2026-11-21"
   },
   {
-   "url": "https://untappd.com/b/anderson-valley-brewing-company-barney-flats-oatmeal-stout/8821",
-   "title": "Barney Flats Oatmeal Stout (Nitro)",
-   "slug": "barney-flats-oatmeal-stout-nitro",
-   "category": "Stout - Oatmeal",
-   "abv": "5.7%",
-   "ibu": "14",
-   "brewery": "Anderson Valley Brewing Company",
-   "rating": "3.62",
-   "image_url": "https://labels.untappd.com/8821",
+   "url": "https://untappd.com/b/north-coast-brewing-company-old-rasputin/30855",
+   "title": "Old Rasputin",
+   "slug": "old-rasputin",
+   "category": "Stout - Russian Imperial",
+   "abv": "9%",
+   "ibu": "75",
+   "brewery": "North Coast Brewing Company",
+   "rating": "4",
+   "image_url": "https://labels.untappd.com/30855",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "2e8a8dd54616",
-   "_first_seen": "2026-12-15"
+   "id": "eaef4f0e66c3",
+   "_first_seen": "2026-12-29"
   }
  ]
 }

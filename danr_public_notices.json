@@ -3,8 +3,8 @@
  "name": "SD DANR public notices (West River)",
  "kind": "notice",
  "url": "https://danr.sd.gov/public/default.aspx",
- "fetched_at": "2026-12-28T14:12:24-07:00",
- "count": 7,
+ "fetched_at": "2026-12-29T13:27:22-07:00",
+ "count": 5,
  "records": [
   {
    "notice_type": "Air Quality Permit",
@@ -39,150 +39,6 @@
    "_first_seen": "2026-12-10"
   },
   {
-   "notice_type": "Water Rights",
-   "deadline": "12/21/2026",
-   "comment_url": "",
-   "application_no": "2054-1",
-   "name": "Bighorn L & R Ranch LLC, c/o Les Lindskov, Spearfish SD",
-   "location": "Lawrence",
-   "water_source": "Madison Aquifer",
-   "use_type": "Domestic & Water Distribution System",
-   "links": [
-    {
-     "label": "Public Notice",
-     "url": "https://danr.sd.gov/wrimage/pub/2054-1_app.pdf"
-    },
-    {
-     "label": "Appl.",
-     "url": "https://danr.sd.gov/wrimage/pub/2054-1_apl.pdf"
-    },
-    {
-     "label": "Recom. Action",
-     "url": "https://danr.sd.gov/wrimage/pub/2054-1_rec.pdf"
-    }
-   ],
-   "title": "Bighorn L & R Ranch LLC, c/o Les Lindskov, Spearfish SD",
-   "url": "https://danr.sd.gov/wrimage/pub/2054-1_app.pdf",
-   "deadline_iso": "2026-12-21",
-   "notice_key": "Water Rights|2054-1|Bighorn L & R Ranch LLC, c/o Les Lindskov, Spearfish SD|Lawrence",
-   "kind": "notice",
-   "record_type": "notice",
-   "source": "danr_public_notices",
-   "source_label": "SD DANR public notices (West River)",
-   "id": "268e903c7461",
-   "published": "2026-12-21",
-   "date": "2026-12-21",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "notice_type": "Water Rights",
-   "deadline": "12/21/2026",
-   "comment_url": "",
-   "application_no": "2916-2",
-   "name": "City of Rapid City, Brandon Quiett, Rapid City SD",
-   "location": "Pennington",
-   "water_source": "Madison Aquifer",
-   "use_type": "Municipal",
-   "links": [
-    {
-     "label": "Public Notice",
-     "url": "https://danr.sd.gov/wrimage/pub/2916-2_app.pdf"
-    },
-    {
-     "label": "Appl.",
-     "url": "https://danr.sd.gov/wrimage/pub/2916-2_apl.pdf"
-    },
-    {
-     "label": "Recom. Action",
-     "url": "https://danr.sd.gov/wrimage/pub/2916-2_rec.pdf"
-    }
-   ],
-   "title": "City of Rapid City, Brandon Quiett, Rapid City SD",
-   "url": "https://danr.sd.gov/wrimage/pub/2916-2_app.pdf",
-   "deadline_iso": "2026-12-21",
-   "notice_key": "Water Rights|2916-2|City of Rapid City, Brandon Quiett, Rapid City SD|Pennington",
-   "kind": "notice",
-   "record_type": "notice",
-   "source": "danr_public_notices",
-   "source_label": "SD DANR public notices (West River)",
-   "id": "dbc0a0d61e68",
-   "published": "2026-12-21",
-   "date": "2026-12-21",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "notice_type": "Water Rights",
-   "deadline": "12/21/2026",
-   "comment_url": "",
-   "application_no": "2917-2",
-   "name": "City of Rapid City, c/o Brandon Quiett, Rapid City SD",
-   "location": "Pennington",
-   "water_source": "Madison Aquifer",
-   "use_type": "Municipal",
-   "links": [
-    {
-     "label": "Public Notice",
-     "url": "https://danr.sd.gov/wrimage/pub/2917-2_app.pdf"
-    },
-    {
-     "label": "Appl.",
-     "url": "https://danr.sd.gov/wrimage/pub/2917-2_apl.pdf"
-    },
-    {
-     "label": "Recom. Action",
-     "url": "https://danr.sd.gov/wrimage/pub/2917-2_rec.pdf"
-    }
-   ],
-   "title": "City of Rapid City, c/o Brandon Quiett, Rapid City SD",
-   "url": "https://danr.sd.gov/wrimage/pub/2917-2_app.pdf",
-   "deadline_iso": "2026-12-21",
-   "notice_key": "Water Rights|2917-2|City of Rapid City, c/o Brandon Quiett, Rapid City SD|Pennington",
-   "kind": "notice",
-   "record_type": "notice",
-   "source": "danr_public_notices",
-   "source_label": "SD DANR public notices (West River)",
-   "id": "53d39b3fcd19",
-   "published": "2026-12-21",
-   "date": "2026-12-21",
-   "_first_seen": "2026-12-07"
-  },
-  {
-   "notice_type": "Water Rights",
-   "deadline": "12/21/2026",
-   "comment_url": "",
-   "application_no": "2058-1",
-   "name": "Wharf Resources, c/o Jasmine McCauley, Lead SD",
-   "location": "Lawrence",
-   "water_source": "Flat Bottom Creek",
-   "use_type": "Industrial",
-   "links": [
-    {
-     "label": "Public Notice",
-     "url": "https://danr.sd.gov/wrimage/pub/2058-1_app.pdf"
-    },
-    {
-     "label": "Appl.",
-     "url": "https://danr.sd.gov/wrimage/pub/2058-1_apl.pdf"
-    },
-    {
-     "label": "Recom. Action",
-     "url": "https://danr.sd.gov/wrimage/pub/2058-1_rec.pdf"
-    }
-   ],
-   "title": "Wharf Resources, c/o Jasmine McCauley, Lead SD",
-   "url": "https://danr.sd.gov/wrimage/pub/2058-1_app.pdf",
-   "deadline_iso": "2026-12-21",
-   "notice_key": "Water Rights|2058-1|Wharf Resources, c/o Jasmine McCauley, Lead SD|Lawrence",
-   "kind": "notice",
-   "record_type": "notice",
-   "source": "danr_public_notices",
-   "source_label": "SD DANR public notices (West River)",
-   "id": "7946cbb60cdd",
-   "published": "2026-12-21",
-   "date": "2026-12-21",
-   "_first_seen": "2026-12-07"
-  },
-  {
    "notice_type": "Waste Management — Solid Waste",
    "deadline": "1/11/2027",
    "comment_url": "",
@@ -211,6 +67,78 @@
    "published": "2027-01-11",
    "date": "2027-01-11",
    "_first_seen": "2026-12-11"
+  },
+  {
+   "notice_type": "Water Rights",
+   "deadline": "01/11/2027",
+   "comment_url": "",
+   "application_no": "2057-1",
+   "name": "McEwen Ranch Homeowners Association, Inc., Troy Barry, Piedmont SD",
+   "location": "Meade",
+   "water_source": "Inyan Kara Aquifer",
+   "use_type": "DOM/WDS",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/wrimage/pub/2057-1_app.pdf"
+    },
+    {
+     "label": "Appl.",
+     "url": "https://danr.sd.gov/wrimage/pub/2057-1_apl.pdf"
+    },
+    {
+     "label": "Recom. Action",
+     "url": "https://danr.sd.gov/wrimage/pub/2057-1_rec.pdf"
+    }
+   ],
+   "title": "McEwen Ranch Homeowners Association, Inc., Troy Barry, Piedmont SD",
+   "url": "https://danr.sd.gov/wrimage/pub/2057-1_app.pdf",
+   "deadline_iso": "2027-01-11",
+   "notice_key": "Water Rights|2057-1|McEwen Ranch Homeowners Association, Inc., Troy Barry, Piedmont SD|Meade",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "f0fd0137641b",
+   "published": "2027-01-11",
+   "date": "2027-01-11",
+   "_first_seen": "2026-12-29"
+  },
+  {
+   "notice_type": "Water Rights",
+   "deadline": "01/11/2027",
+   "comment_url": "",
+   "application_no": "2923-2",
+   "name": "Victory Investment Properties, c/o Jason Barber, Neenah WI",
+   "location": "Custer",
+   "water_source": "Crystaline Rock aquifer",
+   "use_type": "Commercial (glampground)",
+   "links": [
+    {
+     "label": "Public Notice",
+     "url": "https://danr.sd.gov/wrimage/pub/2923-2_app.pdf"
+    },
+    {
+     "label": "Appl.",
+     "url": "https://danr.sd.gov/wrimage/pub/2923-2_apl.pdf"
+    },
+    {
+     "label": "Recom. Action",
+     "url": "https://danr.sd.gov/wrimage/pub/2923-2_rec.pdf"
+    }
+   ],
+   "title": "Victory Investment Properties, c/o Jason Barber, Neenah WI",
+   "url": "https://danr.sd.gov/wrimage/pub/2923-2_app.pdf",
+   "deadline_iso": "2027-01-11",
+   "notice_key": "Water Rights|2923-2|Victory Investment Properties, c/o Jason Barber, Neenah WI|Custer",
+   "kind": "notice",
+   "record_type": "notice",
+   "source": "danr_public_notices",
+   "source_label": "SD DANR public notices (West River)",
+   "id": "96ece2bbd01a",
+   "published": "2027-01-11",
+   "date": "2027-01-11",
+   "_first_seen": "2026-12-29"
   },
   {
    "notice_type": "Waste Management — Solid Waste",

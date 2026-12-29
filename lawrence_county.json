@@ -3,8 +3,8 @@
  "name": "Lawrence County Agenda Center",
  "kind": "document",
  "url": "https://www.lawrence.sd.us/AgendaCenter",
- "fetched_at": "2026-12-28T14:12:09-07:00",
- "count": 10,
+ "fetched_at": "2026-12-29T13:27:06-07:00",
+ "count": 11,
  "records": [
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1358",
@@ -148,6 +148,26 @@
    "id": "324851b96260",
    "date": "2026-12-22",
    "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1379",
+   "title": "Lawrence County Planning & Zoning Regular Meeting Info - January 7, 2027",
+   "meeting_date": "January 7, 2027",
+   "published": "2027-01-07",
+   "updated_note": "",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "start_time": "13:30",
+   "join_url": "https://meet.goto.com/lawrencecountypz",
+   "dial_in": {
+    "phone": "1-646-749-3122",
+    "code": "973-687-509"
+   },
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "58347c24632f",
+   "date": "2027-01-07",
+   "_first_seen": "2026-12-29"
   }
  ]
 }

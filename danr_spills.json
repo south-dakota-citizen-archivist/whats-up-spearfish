@@ -3,7 +3,7 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-28T14:12:54-07:00",
+ "fetched_at": "2026-12-29T13:27:52-07:00",
  "count": 68,
  "records": [
   {
@@ -6557,12 +6557,12 @@
    "title": "ATP | Wall DOT Shop",
    "status": "Open",
    "category": "Petroleum",
-   "material": "Diesel, gasoline",
+   "material": "Diesel | gasoline",
    "spill_source": "Underground tank",
    "street": "18995 235th Avenue",
    "city": "Wall",
    "county": "Pennington",
-   "responsible_party": "SD Department of Transportation",
+   "responsible_party": "South Dakota Department of Transportation",
    "lat": 43.9918,
    "lon": -102.25776,
    "pdfs": [

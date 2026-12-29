@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-28T14:12:20-07:00",
+ "fetched_at": "2026-12-29T13:27:15-07:00",
  "count": 9,
  "records": [
   {
@@ -15,27 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-28",
-     "times": [
-      {
-       "time": "14:45",
-       "luxury": false
-      },
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2026-12-29",
      "times": [
@@ -153,6 +132,19 @@
        "luxury": true
       }
      ]
+    },
+    {
+     "date": "2027-01-04",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Adventure, Fantasy, Sci-Fi",
@@ -177,19 +169,6 @@
    "runtime": 150,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-28",
-     "times": [
-      {
-       "time": "14:45",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-29",
      "times": [
@@ -280,6 +259,19 @@
       },
       {
        "time": "18:00",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
        "luxury": false
       }
      ]
@@ -308,19 +300,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-28",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2026-12-29",
      "times": [
       {
@@ -413,6 +392,19 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2027-01-04",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Family",
@@ -437,19 +429,6 @@
    "runtime": 125,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-28",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-29",
      "times": [
@@ -543,6 +522,19 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2027-01-04",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Drama",
@@ -567,19 +559,6 @@
    "runtime": 121,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-28",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": true
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2026-12-29",
      "times": [
@@ -711,6 +690,27 @@
       {
        "time": "18:30",
        "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": true
       }
      ]
     }
