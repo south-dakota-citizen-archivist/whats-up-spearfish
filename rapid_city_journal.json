@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-28T21:26:10-07:00",
- "count": 138,
+ "fetched_at": "2026-12-29T06:08:36-07:00",
+ "count": 143,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/article_1d79a410-2197-4f98-813e-878d3f497748.html",
@@ -1627,6 +1627,21 @@
    "_first_seen": "2026-12-18"
   },
   {
+   "url": "https://rapidcityjournal.com/news/community/article_59d15d68-192b-559a-8e51-41b2479f2455.html",
+   "title": "Pennington County Drug Court to hold graduation Dec. 30",
+   "slug": "rapid-city-journal-pennington-county-drug-court-to-hold-graduation-dec-30",
+   "published": "2026-12-21",
+   "byline": "South Dakota Unified Judicial System",
+   "description": "PIERRE, S.D.—December is Impaired Driving Prevention Month, and in recognition, Pennington County Drug Court invites the public to help recognize participants who have successfully completed all phases and requirements of the treatment court program. A graduation ceremony will be held on Wednesday, Dec. 30, 2026, at 3 p.m. MST at the Pennington County Courthouse, 315 St. Joseph St., Rapid City.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "83695abc3fae",
+   "date": "2026-12-21",
+   "_first_seen": "2026-12-27"
+  },
+  {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_d2fc24b7-4e75-58da-bfe1-ad8e84bf6290.html",
    "title": "Phyllis D. Grote",
    "slug": "rapid-city-journal-phyllis-d-grote",
@@ -2032,21 +2047,6 @@
    "_first_seen": "2026-12-26"
   },
   {
-   "url": "https://rapidcityjournal.com/news/community/article_59d15d68-192b-559a-8e51-41b2479f2455.html",
-   "title": "Pennington County Drug Court to hold graduation Dec. 30",
-   "slug": "rapid-city-journal-pennington-county-drug-court-to-hold-graduation-dec-30",
-   "published": "2026-12-26",
-   "byline": "South Dakota Unified Judicial System",
-   "description": "December is Impaired Driving Prevention Month, and in recognition, Pennington County Drug Court invites the public to help recognize participants who have successfully completed all phases and requirements of the treatment court program. A graduation ceremony will be held on Wednesday, Dec. 30, 2026, at 3 p.m. MST at the Pennington County Courthouse, 315 St. Joseph St., Rapid City.",
-   "record_type": "news",
-   "source_label": "Rapid City Journal",
-   "kind": "news",
-   "source": "rapid_city_journal",
-   "id": "83695abc3fae",
-   "date": "2026-12-26",
-   "_first_seen": "2026-12-27"
-  },
-  {
    "url": "https://rapidcityjournal.com/news/local/crime-courts/article_b9858cde-efbc-42a2-a5ec-e29ac1cc04ea.html",
    "title": "South Dakota Supreme Court affirms aggravated assault conviction",
    "slug": "rapid-city-journal-south-dakota-supreme-court-affirms-aggravated-assault",
@@ -2075,6 +2075,81 @@
    "id": "d7ffc35dfda4",
    "date": "2026-12-27",
    "_first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_49e79b2f-6677-5122-83d0-3c015b6cdcdc.html",
+   "title": "Arnold \"Jerry\" Heggestad",
+   "slug": "rapid-city-journal-arnold-jerry-heggestad",
+   "published": "2026-12-28",
+   "byline": "",
+   "description": "February 15, 1937 - December 21, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "2e4b4c1cd058",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-29"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_79a0ec7c-2c86-511d-a14d-30f6c212f71a.html",
+   "title": "Van Simpfenderfer",
+   "slug": "rapid-city-journal-van-simpfenderfer",
+   "published": "2026-12-28",
+   "byline": "",
+   "description": "Age 78. US Army. Died December 23, 2026. Visitation: 4 to 6 p.m. Wednesday, December 30, at Rush Funeral Chapel, Wall. Funeral: 10 a.m. Thursday, December 31, at First Lutheran Church, Wall. Burial: 1:30 p.m. Thursday, Black Hills National Cemetery.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "b024c7e102b2",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-29"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_856089ff-970f-5fe9-bbe7-bac426ca5ad9.html",
+   "title": "Marlow Dennis Johnson",
+   "slug": "rapid-city-journal-marlow-dennis-johnson",
+   "published": "2026-12-28",
+   "byline": "",
+   "description": "Marlow Dennis Johnson, 91, of Rapid City, S.D., passed away on Tuesday, December 22, 2026. Graveside service to follow at a later date. Arrangements by Kirk Funeral Home.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "30eb0c986b76",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-29"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_dadaa41e-05aa-5afb-b64e-0adfd5298113.html",
+   "title": "Violet M. Stoltz",
+   "slug": "rapid-city-journal-violet-m-stoltz",
+   "published": "2026-12-28",
+   "byline": "",
+   "description": "December 24, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "ec20c71cc313",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-29"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/crime-courts/article_c13487e9-de9c-4608-80fa-3c9a248b31cf.html",
+   "title": "Teenager arrested for brandishing gun in October out on bond 5 days before robbery arrest",
+   "slug": "rapid-city-journal-teenager-arrested-for-brandishing-gun-in-october-out-on-bond",
+   "published": "2026-12-28",
+   "byline": "SHALOM BAER GEE<br>Journal staff",
+   "description": "An 18-year-old Rapid City man was arrested on a robbery allegation just five days after he was let out on bond on an aggravated assault case stemming from an incident involving a rifle.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "f860192b278f",
+   "date": "2026-12-28",
+   "_first_seen": "2026-12-29"
   }
  ]
 }

@@ -3,24 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-28T21:26:09-07:00",
+ "fetched_at": "2026-12-29T06:08:35-07:00",
  "count": 72,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/28/some-advice-for-south-dakota-legislators-before-their-next-session/",
-   "title": "Commentary: Some advice for South Dakota legislators before their next session",
-   "slug": "south-dakota-searchlight-commentary-some-advice-for-south-dakota-legislators",
-   "published": "2026-11-28",
-   "byline": "Dana Hess",
-   "description": "The next session of the South Dakota Legislature starts on Jan. 12. Between now and the start of the session, lawmakers will need to think about what they want to accomplish. This state’s Legislature doesn’t typically have much extra money available. That’s too bad, because there is plenty that needs funding. Now that South Dakota [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "4c8b871eea0b",
-   "date": "2026-11-28",
-   "_first_seen": "2026-11-28"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/11/29/qa-law-enforcement-must-always-remember-who-it-works-for-says-retiring-sheriff-lauded-as-legend/",
    "title": "Q&A: Law enforcement must always remember who it works for, says retiring sheriff lauded as ‘legend’",
@@ -487,21 +472,6 @@
    "_first_seen": "2026-12-10"
   },
   {
-   "url": "https://www.sdnewswatch.org/fact-brief-south-dakota-homeschool-enrollment-pandemic/",
-   "title": "Fact brief: Did homeschool enrollment double since the pandemic?",
-   "slug": "sd-newswatch-fact-brief-did-homeschool-enrollment-double-since-the-pandemic",
-   "published": "2026-12-10",
-   "byline": "Emily DeCock",
-   "description": "Alternative instruction trends in the state contribute to decreasing public school enrollment.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "eb99dd9abde1",
-   "date": "2026-12-10",
-   "_first_seen": "2026-12-10"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/10/board-advances-policy-requiring-inclusion-of-ai-in-south-dakota-university-degree-programs/",
    "title": "Board advances policy requiring inclusion of AI in South Dakota university degree programs",
    "slug": "south-dakota-searchlight-board-advances-policy-requiring-inclusion-of-ai-in",
@@ -515,6 +485,21 @@
    "id": "178a15b26bdd",
    "date": "2026-12-10",
    "_first_seen": "2026-12-11"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-south-dakota-homeschool-enrollment-pandemic/",
+   "title": "Fact brief: Did homeschool enrollment double since the pandemic?",
+   "slug": "sd-newswatch-fact-brief-did-homeschool-enrollment-double-since-the-pandemic",
+   "published": "2026-12-10",
+   "byline": "Emily DeCock",
+   "description": "Alternative instruction trends in the state contribute to decreasing public school enrollment.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "eb99dd9abde1",
+   "date": "2026-12-10",
+   "_first_seen": "2026-12-10"
   },
   {
    "url": "https://www.sdnewswatch.org/housing-federal-funds-tribal-communities-martin/",
@@ -1085,6 +1070,21 @@
    "id": "0e3f21dd5b1c",
    "date": "2026-12-28",
    "_first_seen": "2026-12-28"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-rent-prices-south-dakota-increase/",
+   "title": "Fact brief: Did rent prices in South Dakota increase by 18% from 2023-2025?",
+   "slug": "sd-newswatch-fact-brief-did-rent-prices-in-south-dakota-increase-by-18-from-2023",
+   "published": "2026-12-29",
+   "byline": "Molly Wetsch",
+   "description": "A fact brief on whether median rent prices have increased in South Dakota, according to the U.S. Census Bureau.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "03854f0b2a8e",
+   "date": "2026-12-29",
+   "_first_seen": "2026-12-29"
   }
  ]
 }
