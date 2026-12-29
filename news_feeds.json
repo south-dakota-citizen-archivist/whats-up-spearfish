@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-29T06:08:35-07:00",
- "count": 72,
+ "fetched_at": "2026-12-29T13:58:36-07:00",
+ "count": 73,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/29/qa-law-enforcement-must-always-remember-who-it-works-for-says-retiring-sheriff-lauded-as-legend/",
@@ -1083,6 +1083,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "03854f0b2a8e",
+   "date": "2026-12-29",
+   "_first_seen": "2026-12-29"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/29/three-elections-trump-at-rushmore-data-center-drama-searchlights-top-stories-of-2026/",
+   "title": "Three elections, Trump at Rushmore, data center drama: Searchlight’s top stories of 2026",
+   "slug": "south-dakota-searchlight-three-elections-trump-at-rushmore-data-center-drama-top",
+   "published": "2026-12-29",
+   "byline": "South Dakota Searchlight staff",
+   "description": "Political news was prevalent in 2026 as South Dakota experienced a rarity: three statewide elections in one year. Coverage of the June primary, the July runoff for the Republican nomination for governor, and finally the November general election absorbed a lot of South Dakota Searchlight&#8217;s attention this year, and also produced some of its most-viewed [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "2d80228f1883",
    "date": "2026-12-29",
    "_first_seen": "2026-12-29"
   }
