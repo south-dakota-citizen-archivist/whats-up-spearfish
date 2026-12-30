@@ -3,9 +3,26 @@
  "name": "Redwater Kitchen",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-29T13:27:20-07:00",
+ "fetched_at": "2026-12-30T12:53:57-07:00",
  "count": 12,
  "records": [
+  {
+   "url": "https://untappd.com/b/anderson-valley-brewing-company-winter-solstice/14814",
+   "title": "Winter Solstice",
+   "slug": "winter-solstice",
+   "category": "Winter Warmer",
+   "abv": "6.9%",
+   "ibu": "5",
+   "brewery": "Anderson Valley Brewing Company",
+   "rating": "3.64",
+   "image_url": "https://labels.untappd.com/14814",
+   "record_type": "beer",
+   "source_label": "Redwater Kitchen",
+   "kind": "beer",
+   "source": "redwater_kitchen",
+   "id": "fd67f01ede09",
+   "_first_seen": "2026-12-30"
+  },
   {
    "url": "https://untappd.com/b/dakota-point-brewing-long-trek-ipa/3792761",
    "title": "Long Trek IPA",
@@ -107,23 +124,6 @@
    "source": "redwater_kitchen",
    "id": "89dfc1c087bc",
    "_first_seen": "2026-11-11"
-  },
-  {
-   "url": "https://untappd.com/b/sawyer-brewing-co-dark-lager/5954054",
-   "title": "Dark Lager",
-   "slug": "dark-lager",
-   "category": "Lager - Dark",
-   "abv": "5.8%",
-   "ibu": "",
-   "brewery": "Sawyer Brewing Co",
-   "rating": "3.86",
-   "image_url": "https://labels.untappd.com/5954054",
-   "record_type": "beer",
-   "source_label": "Redwater Kitchen",
-   "kind": "beer",
-   "source": "redwater_kitchen",
-   "id": "94955eebb955",
-   "_first_seen": "2026-11-01"
   },
   {
    "url": "https://untappd.com/b/surly-brewing-company-darkness/2100546",

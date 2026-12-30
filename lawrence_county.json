@@ -3,8 +3,8 @@
  "name": "Lawrence County Agenda Center",
  "kind": "document",
  "url": "https://www.lawrence.sd.us/AgendaCenter",
- "fetched_at": "2026-12-29T13:27:06-07:00",
- "count": 11,
+ "fetched_at": "2026-12-30T12:53:41-07:00",
+ "count": 12,
  "records": [
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1358",
@@ -148,6 +148,23 @@
    "id": "324851b96260",
    "date": "2026-12-22",
    "_first_seen": "2026-12-17"
+  },
+  {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1376",
+   "title": "Search and Rescue Proposed Meeting Agenda ~ January 4, 2027",
+   "meeting_date": "January 4, 2027",
+   "published": "2027-01-04",
+   "updated_note": "",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "start_time": "19:00",
+   "join_url": "",
+   "dial_in": {},
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "b71319b9aa6c",
+   "date": "2027-01-04",
+   "_first_seen": "2026-12-30"
   },
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1379",

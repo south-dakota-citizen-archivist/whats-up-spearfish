@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-29T13:27:05-07:00",
+ "fetched_at": "2026-12-30T12:53:40-07:00",
  "count": 17,
  "records": [
   {
@@ -280,8 +280,8 @@
   },
   {
    "url": "https://untappd.com/b/north-coast-brewing-company-old-rasputin/30855",
-   "title": "Old Rasputin",
-   "slug": "old-rasputin",
+   "title": "Old Rasputin (Nitro)",
+   "slug": "old-rasputin-nitro",
    "category": "Stout - Russian Imperial",
    "abv": "9%",
    "ibu": "75",
@@ -292,8 +292,8 @@
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "eaef4f0e66c3",
-   "_first_seen": "2026-12-29"
+   "id": "cd08b5c51629",
+   "_first_seen": "2026-12-30"
   }
  ]
 }

@@ -3,435 +3,9 @@
  "name": "City of Spearfish",
  "kind": "document",
  "url": "https://spearfishsd.portal.civicclerk.com/",
- "fetched_at": "2026-12-29T13:27:43-07:00",
- "count": 83,
+ "fetched_at": "2026-12-30T12:54:18-07:00",
+ "count": 81,
  "records": [
-  {
-   "event_id": 2195,
-   "event_name": "City Council Study Session",
-   "category": "City Council",
-   "start_dt": "2026-09-30T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2195",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/dd69aa4f4c.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2195/media",
-   "chapters": [
-    {
-     "id": 5770,
-     "t": 9,
-     "title": "1. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5771,
-     "t": 32,
-     "title": "2. Review City Council Agenda.",
-     "sub": false
-    },
-    {
-     "id": 5772,
-     "t": 32,
-     "title": "2.A. Review the City Council Agenda for October 5, 2026.",
-     "sub": true
-    },
-    {
-     "id": 5773,
-     "t": 505,
-     "title": "3. Items for Discussion",
-     "sub": false
-    },
-    {
-     "id": 5774,
-     "t": 505,
-     "title": "3.A. Shape Spearfish Unified Development Code Presentation.",
-     "sub": true
-    },
-    {
-     "id": 5775,
-     "t": 2020,
-     "title": "4. Public Comment",
-     "sub": false
-    },
-    {
-     "id": 5776,
-     "t": 2037,
-     "title": "5. Departmental Discussion",
-     "sub": false
-    },
-    {
-     "id": 5777,
-     "t": 2665,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/2195/files/agenda/8892",
-   "title": "City Council Study Session Agenda 9/30/2026",
-   "doc_type": "Agenda",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2195/files/agenda/8892",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "dd5b2deaceff",
-   "published": "2026-09-30T16:15:00-06:00",
-   "date": "2026-09-30",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 2195,
-   "event_name": "City Council Study Session",
-   "category": "City Council",
-   "start_dt": "2026-09-30T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2195",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/dd69aa4f4c.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2195/media",
-   "chapters": [
-    {
-     "id": 5770,
-     "t": 9,
-     "title": "1. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5771,
-     "t": 32,
-     "title": "2. Review City Council Agenda.",
-     "sub": false
-    },
-    {
-     "id": 5772,
-     "t": 32,
-     "title": "2.A. Review the City Council Agenda for October 5, 2026.",
-     "sub": true
-    },
-    {
-     "id": 5773,
-     "t": 505,
-     "title": "3. Items for Discussion",
-     "sub": false
-    },
-    {
-     "id": 5774,
-     "t": 505,
-     "title": "3.A. Shape Spearfish Unified Development Code Presentation.",
-     "sub": true
-    },
-    {
-     "id": 5775,
-     "t": 2020,
-     "title": "4. Public Comment",
-     "sub": false
-    },
-    {
-     "id": 5776,
-     "t": 2037,
-     "title": "5. Departmental Discussion",
-     "sub": false
-    },
-    {
-     "id": 5777,
-     "t": 2665,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/2195/files/agenda-packet/8901",
-   "title": "Updated Packet City Council Study Session 9/30/2026",
-   "doc_type": "Agenda Packet",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2195/files/agenda-packet/8901",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "d55fb78f49ba",
-   "published": "2026-09-30T16:15:00-06:00",
-   "date": "2026-09-30",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 2195,
-   "event_name": "City Council Study Session",
-   "category": "City Council",
-   "start_dt": "2026-09-30T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2195",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/dd69aa4f4c.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2195/media",
-   "chapters": [
-    {
-     "id": 5770,
-     "t": 9,
-     "title": "1. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5771,
-     "t": 32,
-     "title": "2. Review City Council Agenda.",
-     "sub": false
-    },
-    {
-     "id": 5772,
-     "t": 32,
-     "title": "2.A. Review the City Council Agenda for October 5, 2026.",
-     "sub": true
-    },
-    {
-     "id": 5773,
-     "t": 505,
-     "title": "3. Items for Discussion",
-     "sub": false
-    },
-    {
-     "id": 5774,
-     "t": 505,
-     "title": "3.A. Shape Spearfish Unified Development Code Presentation.",
-     "sub": true
-    },
-    {
-     "id": 5775,
-     "t": 2020,
-     "title": "4. Public Comment",
-     "sub": false
-    },
-    {
-     "id": 5776,
-     "t": 2037,
-     "title": "5. Departmental Discussion",
-     "sub": false
-    },
-    {
-     "id": 5777,
-     "t": 2665,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/2195/files/minutes/8908",
-   "title": "City Council Study Session Minutes 9/30/206",
-   "doc_type": "Minutes",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2195/files/minutes/8908",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "bbfba8bad89b",
-   "published": "2026-09-30T16:15:00-06:00",
-   "date": "2026-09-30",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 3362,
-   "event_name": "City Council Special Session",
-   "category": "General",
-   "start_dt": "2026-09-30T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3362",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/df17c40b4a.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/3362/media",
-   "chapters": [
-    {
-     "id": 5763,
-     "t": 435,
-     "title": "1. Call to Order",
-     "sub": false
-    },
-    {
-     "id": 5764,
-     "t": 454,
-     "title": "2. Roll Call",
-     "sub": false
-    },
-    {
-     "id": 5765,
-     "t": 470,
-     "title": "3. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5766,
-     "t": 484,
-     "title": "4. Public Comment -",
-     "sub": false
-    },
-    {
-     "id": 5767,
-     "t": 715,
-     "title": "5. Public Works",
-     "sub": false
-    },
-    {
-     "id": 5768,
-     "t": 716,
-     "title": "5.A. Reject all bids opened on September 2, 2026 for Snow Hauling Services.",
-     "sub": true
-    },
-    {
-     "id": 5769,
-     "t": 889,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/3362/files/agenda/8896",
-   "title": "City Council Special Session Agenda 9/30/2026",
-   "doc_type": "Agenda",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3362/files/agenda/8896",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "0d4af18e4a46",
-   "published": "2026-09-30T16:15:00-06:00",
-   "date": "2026-09-30",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 3362,
-   "event_name": "City Council Special Session",
-   "category": "General",
-   "start_dt": "2026-09-30T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3362",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/df17c40b4a.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/3362/media",
-   "chapters": [
-    {
-     "id": 5763,
-     "t": 435,
-     "title": "1. Call to Order",
-     "sub": false
-    },
-    {
-     "id": 5764,
-     "t": 454,
-     "title": "2. Roll Call",
-     "sub": false
-    },
-    {
-     "id": 5765,
-     "t": 470,
-     "title": "3. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5766,
-     "t": 484,
-     "title": "4. Public Comment -",
-     "sub": false
-    },
-    {
-     "id": 5767,
-     "t": 715,
-     "title": "5. Public Works",
-     "sub": false
-    },
-    {
-     "id": 5768,
-     "t": 716,
-     "title": "5.A. Reject all bids opened on September 2, 2026 for Snow Hauling Services.",
-     "sub": true
-    },
-    {
-     "id": 5769,
-     "t": 889,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/3362/files/agenda-packet/8897",
-   "title": "City Council Special Session Packet 9/30/2026",
-   "doc_type": "Agenda Packet",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3362/files/agenda-packet/8897",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "c39ac4ceccd3",
-   "published": "2026-09-30T16:15:00-06:00",
-   "date": "2026-09-30",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "event_id": 3362,
-   "event_name": "City Council Special Session",
-   "category": "General",
-   "start_dt": "2026-09-30T16:15:00-06:00",
-   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
-   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3362",
-   "has_media": true,
-   "media_url": "https://cpmedia.azureedge.net/spearfishsd/df17c40b4a.mp4",
-   "media_page": "https://spearfishsd.portal.civicclerk.com/event/3362/media",
-   "chapters": [
-    {
-     "id": 5763,
-     "t": 435,
-     "title": "1. Call to Order",
-     "sub": false
-    },
-    {
-     "id": 5764,
-     "t": 454,
-     "title": "2. Roll Call",
-     "sub": false
-    },
-    {
-     "id": 5765,
-     "t": 470,
-     "title": "3. Approve Agenda",
-     "sub": false
-    },
-    {
-     "id": 5766,
-     "t": 484,
-     "title": "4. Public Comment -",
-     "sub": false
-    },
-    {
-     "id": 5767,
-     "t": 715,
-     "title": "5. Public Works",
-     "sub": false
-    },
-    {
-     "id": 5768,
-     "t": 716,
-     "title": "5.A. Reject all bids opened on September 2, 2026 for Snow Hauling Services.",
-     "sub": true
-    },
-    {
-     "id": 5769,
-     "t": 889,
-     "title": "6. Adjournment",
-     "sub": false
-    }
-   ],
-   "join_url": "",
-   "record_type": "document",
-   "source_label": "City of Spearfish",
-   "url": "https://spearfishsd.portal.civicclerk.com/event/3362/files/minutes/8909",
-   "title": "City Council Special Session Minutes 9/30/2026",
-   "doc_type": "Minutes",
-   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3362/files/minutes/8909",
-   "kind": "document",
-   "source": "spearfish_city",
-   "id": "75b6a4f477c9",
-   "published": "2026-09-30T16:15:00-06:00",
-   "date": "2026-09-30",
-   "_first_seen": "2026-11-01"
-  },
   {
    "event_id": 2150,
    "event_name": "City Council Meeting",
@@ -8365,6 +7939,106 @@
    "published": "2026-12-21T17:30:00-07:00",
    "date": "2026-12-21",
    "_first_seen": "2026-12-19"
+  },
+  {
+   "event_id": 2201,
+   "event_name": "City Council Study Session",
+   "category": "City Council",
+   "start_dt": "2026-12-30T16:15:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2201",
+   "has_media": true,
+   "media_url": "",
+   "media_page": "",
+   "chapters": [],
+   "join_url": "https://us02web.zoom.us/j/84850832908 ",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/agenda/12082",
+   "title": "City Council Study Session Agenda 12/30/2026",
+   "doc_type": "Agenda",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/agenda/12082",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "954f5cb0cd39",
+   "published": "2026-12-30T16:15:00-07:00",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-30"
+  },
+  {
+   "event_id": 2201,
+   "event_name": "City Council Study Session",
+   "category": "City Council",
+   "start_dt": "2026-12-30T16:15:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2201",
+   "has_media": true,
+   "media_url": "",
+   "media_page": "",
+   "chapters": [],
+   "join_url": "https://us02web.zoom.us/j/84850832908 ",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/agenda-packet/12089",
+   "title": "City Council Study Session Packet 12/30/2026",
+   "doc_type": "Agenda Packet",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/agenda-packet/12089",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "9794bf2b41b4",
+   "published": "2026-12-30T16:15:00-07:00",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-30"
+  },
+  {
+   "event_id": 4450,
+   "event_name": "City Council Special Year End Meeting",
+   "category": "City Council",
+   "start_dt": "2026-12-30T16:15:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/4450",
+   "has_media": true,
+   "media_url": "",
+   "media_page": "",
+   "chapters": [],
+   "join_url": "https://us02web.zoom.us/j/84850832908",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/agenda/12090",
+   "title": "City Council Special Session Agenda 12/30/2026",
+   "doc_type": "Agenda",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/agenda/12090",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "dfbe10559c8b",
+   "published": "2026-12-30T16:15:00-07:00",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-30"
+  },
+  {
+   "event_id": 4450,
+   "event_name": "City Council Special Year End Meeting",
+   "category": "City Council",
+   "start_dt": "2026-12-30T16:15:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/4450",
+   "has_media": true,
+   "media_url": "",
+   "media_page": "",
+   "chapters": [],
+   "join_url": "https://us02web.zoom.us/j/84850832908",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/agenda-packet/12091",
+   "title": "City Council Special Session Packet 12/30/2026",
+   "doc_type": "Agenda Packet",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/agenda-packet/12091",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "76d601ccae51",
+   "published": "2026-12-30T16:15:00-07:00",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-30"
   }
  ]
 }
