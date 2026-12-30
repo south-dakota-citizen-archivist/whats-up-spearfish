@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2026-12-30T05:20:44-07:00",
- "count": 142,
+ "fetched_at": "2026-12-30T13:27:25-07:00",
+ "count": 143,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/obituaries/article_a3522783-aec2-59a3-a337-94129daefa67.html",
@@ -2135,6 +2135,21 @@
    "id": "f860192b278f",
    "date": "2026-12-28",
    "_first_seen": "2026-12-29"
+  },
+  {
+   "url": "https://rapidcityjournal.com/sports/high-school/article_acc83cab-0928-4ef2-9898-b11d0e9fd128.html",
+   "title": "‘No legal support of any kind’: Judge dismisses discrimination lawsuit against former Central coach, district",
+   "slug": "rapid-city-journal-no-legal-support-of-any-kind-judge-dismisses-discrimination",
+   "published": "2026-12-29",
+   "byline": "MATTHEW NEUS Journal staff",
+   "description": "A lawsuit filed by the mother of a Rapid City Central student against the school’s former girls basketball coach and the Rapid City Area Schools District (RCAS) has been dismissed by United States District Judge Charles Kornmann.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "07bc774eb912",
+   "date": "2026-12-29",
+   "_first_seen": "2026-12-30"
   }
  ]
 }

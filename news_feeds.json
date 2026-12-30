@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-30T05:20:44-07:00",
- "count": 73,
+ "fetched_at": "2026-12-30T13:27:26-07:00",
+ "count": 75,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/11/30/most-sd-voters-switched-parties-july-runoff-still-registered-republicans/",
@@ -1098,6 +1098,36 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "289f9c5b838b",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-30"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/30/south-dakota-set-to-get-1-9-million-in-settlement-with-snapchat/",
+   "title": "South Dakota set to get $1.9 million in settlement with Snapchat",
+   "slug": "south-dakota-searchlight-south-dakota-set-to-get-1-9-million-in-settlement-with",
+   "published": "2026-12-30",
+   "byline": "John Hult",
+   "description": "The state of South Dakota will get at least $1.9 million from the social media company Snapchat as part of a $337 million settlement with the company announced Wednesday. South Dakota was one of 37 U.S. states and territories to reach the settlement, Attorney General Marty Jackley said in a press release. The total amount [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "a37656af13eb",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-30"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/30/campaigns-a-soda-ban-and-conservation-south-dakota-searchlights-most-viewed-commentary-of-2026/",
+   "title": "Campaigns, a soda ban and conservation: South Dakota Searchlight’s most-viewed commentary of 2026",
+   "slug": "south-dakota-searchlight-campaigns-a-soda-ban-and-conservation-south-dakota-most",
+   "published": "2026-12-30",
+   "byline": "South Dakota Searchlight staff",
+   "description": "Political reversals of fortune received a lot of attention from South Dakota Searchlight commentary writers in 2026, including Aberdeen businessman Toby Doeden&#8217;s close first-place finish in the June Republican governor primary followed by his landslide loss to Gov. Larry Rhoden in the general election. U.S. Rep. Dusty Johnson also suffered a reversal in that race, [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "b49dc5ca3b4a",
    "date": "2026-12-30",
    "_first_seen": "2026-12-30"
   }

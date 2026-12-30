@@ -3,7 +3,7 @@
  "name": "Terry Peak Ski Area",
  "kind": "stats",
  "url": "https://terrypeak.com/trails-lifts",
- "fetched_at": "2026-12-30T05:20:45-07:00",
+ "fetched_at": "2026-12-30T13:27:26-07:00",
  "data": {
   "lifts": [
    {
@@ -28,7 +28,7 @@
    },
    {
     "name": "Coeur Wharf Express",
-    "open": false,
+    "open": true,
     "type": "high-speed quad"
    }
   ],
@@ -145,11 +145,9 @@
    },
    {
     "name": "Empress",
-    "open": false,
+    "open": true,
     "difficulty": "intermediate",
-    "conditions": [
-     "snowmaking"
-    ]
+    "conditions": []
    },
    {
     "name": "The Falls",
@@ -223,7 +221,9 @@
     "name": "Little Hope",
     "open": false,
     "difficulty": "advanced",
-    "conditions": []
+    "conditions": [
+     "snowmaking"
+    ]
    }
   ],
   "snow": {
