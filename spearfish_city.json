@@ -3,8 +3,8 @@
  "name": "City of Spearfish",
  "kind": "document",
  "url": "https://spearfishsd.portal.civicclerk.com/",
- "fetched_at": "2026-12-30T12:54:18-07:00",
- "count": 81,
+ "fetched_at": "2026-12-31T13:12:03-07:00",
+ "count": 84,
  "records": [
   {
    "event_id": 2150,
@@ -7948,10 +7948,47 @@
    "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
    "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2201",
    "has_media": true,
-   "media_url": "",
-   "media_page": "",
-   "chapters": [],
-   "join_url": "https://us02web.zoom.us/j/84850832908 ",
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/bf4b7b9595.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2201/media",
+   "chapters": [
+    {
+     "id": 7105,
+     "t": 17,
+     "title": "1. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7106,
+     "t": 44,
+     "title": "2. Review City Council Agenda.",
+     "sub": false
+    },
+    {
+     "id": 7107,
+     "t": 44,
+     "title": "2.A. Review the City Council Agenda for January 4, 2027.",
+     "sub": true
+    },
+    {
+     "id": 7108,
+     "t": 815,
+     "title": "3. Public Comment",
+     "sub": false
+    },
+    {
+     "id": 7109,
+     "t": 833,
+     "title": "4. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7110,
+     "t": 881,
+     "title": "5. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "https://us02web.zoom.us/j/84850832908",
    "record_type": "document",
    "source_label": "City of Spearfish",
    "url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/agenda/12082",
@@ -7973,10 +8010,47 @@
    "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
    "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2201",
    "has_media": true,
-   "media_url": "",
-   "media_page": "",
-   "chapters": [],
-   "join_url": "https://us02web.zoom.us/j/84850832908 ",
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/bf4b7b9595.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2201/media",
+   "chapters": [
+    {
+     "id": 7105,
+     "t": 17,
+     "title": "1. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7106,
+     "t": 44,
+     "title": "2. Review City Council Agenda.",
+     "sub": false
+    },
+    {
+     "id": 7107,
+     "t": 44,
+     "title": "2.A. Review the City Council Agenda for January 4, 2027.",
+     "sub": true
+    },
+    {
+     "id": 7108,
+     "t": 815,
+     "title": "3. Public Comment",
+     "sub": false
+    },
+    {
+     "id": 7109,
+     "t": 833,
+     "title": "4. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7110,
+     "t": 881,
+     "title": "5. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "https://us02web.zoom.us/j/84850832908",
    "record_type": "document",
    "source_label": "City of Spearfish",
    "url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/agenda-packet/12089",
@@ -7998,10 +8072,95 @@
    "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
    "portal_url": "https://spearfishsd.portal.civicclerk.com/event/4450",
    "has_media": true,
-   "media_url": "",
-   "media_page": "",
-   "chapters": [],
-   "join_url": "https://us02web.zoom.us/j/84850832908",
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/b9294aa098.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/4450/media",
+   "chapters": [
+    {
+     "id": 7111,
+     "t": 759,
+     "title": "1. Call to Order",
+     "sub": false
+    },
+    {
+     "id": 7112,
+     "t": 778,
+     "title": "2. Roll Call",
+     "sub": false
+    },
+    {
+     "id": 7113,
+     "t": 790,
+     "title": "3. Pledge of Allegiance",
+     "sub": false
+    },
+    {
+     "id": 7114,
+     "t": 795,
+     "title": "4. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7115,
+     "t": 807,
+     "title": "5. Public Comment -",
+     "sub": false
+    },
+    {
+     "id": 7116,
+     "t": 830,
+     "title": "6. Declaration of Any Potential Conflicts of Interest",
+     "sub": false
+    },
+    {
+     "id": 7117,
+     "t": 837,
+     "title": "7. Finance",
+     "sub": false
+    },
+    {
+     "id": 7118,
+     "t": 839,
+     "title": "7.A. Approve the transfer of $35,000 of general Contingency budget authority to:General Fund - Finance - Wages$10,000General Fund - Library - Wages$10,000Wildland Fire Fund - Fire - Wages$15,000",
+     "sub": true
+    },
+    {
+     "id": 7119,
+     "t": 913,
+     "title": "8. Approve the Bills",
+     "sub": false
+    },
+    {
+     "id": 7120,
+     "t": 915,
+     "title": "8.A. Approve the bill list dated",
+     "sub": true
+    },
+    {
+     "id": 7121,
+     "t": 974,
+     "title": "9. Mayor and Council Discussion",
+     "sub": false
+    },
+    {
+     "id": 7122,
+     "t": 976,
+     "title": "9.A. Reappoint the following to the Spearfish Historic Preservation Commission with terms as noted: Lennis Larson (1/1/2027-12/31/2027), Paul Thomson (1/1/2027-12/31/2027), Jane Matthesen (1/1/2027-12/31/2028), Patricia Dias (1/1/2027-12/31/2029), and Randi Smith (1/1/2027-12/31/2029).",
+     "sub": true
+    },
+    {
+     "id": 7123,
+     "t": 1027,
+     "title": "10. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7124,
+     "t": 1035,
+     "title": "11. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "",
    "record_type": "document",
    "source_label": "City of Spearfish",
    "url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/agenda/12090",
@@ -8023,10 +8182,95 @@
    "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
    "portal_url": "https://spearfishsd.portal.civicclerk.com/event/4450",
    "has_media": true,
-   "media_url": "",
-   "media_page": "",
-   "chapters": [],
-   "join_url": "https://us02web.zoom.us/j/84850832908",
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/b9294aa098.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/4450/media",
+   "chapters": [
+    {
+     "id": 7111,
+     "t": 759,
+     "title": "1. Call to Order",
+     "sub": false
+    },
+    {
+     "id": 7112,
+     "t": 778,
+     "title": "2. Roll Call",
+     "sub": false
+    },
+    {
+     "id": 7113,
+     "t": 790,
+     "title": "3. Pledge of Allegiance",
+     "sub": false
+    },
+    {
+     "id": 7114,
+     "t": 795,
+     "title": "4. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7115,
+     "t": 807,
+     "title": "5. Public Comment -",
+     "sub": false
+    },
+    {
+     "id": 7116,
+     "t": 830,
+     "title": "6. Declaration of Any Potential Conflicts of Interest",
+     "sub": false
+    },
+    {
+     "id": 7117,
+     "t": 837,
+     "title": "7. Finance",
+     "sub": false
+    },
+    {
+     "id": 7118,
+     "t": 839,
+     "title": "7.A. Approve the transfer of $35,000 of general Contingency budget authority to:General Fund - Finance - Wages$10,000General Fund - Library - Wages$10,000Wildland Fire Fund - Fire - Wages$15,000",
+     "sub": true
+    },
+    {
+     "id": 7119,
+     "t": 913,
+     "title": "8. Approve the Bills",
+     "sub": false
+    },
+    {
+     "id": 7120,
+     "t": 915,
+     "title": "8.A. Approve the bill list dated",
+     "sub": true
+    },
+    {
+     "id": 7121,
+     "t": 974,
+     "title": "9. Mayor and Council Discussion",
+     "sub": false
+    },
+    {
+     "id": 7122,
+     "t": 976,
+     "title": "9.A. Reappoint the following to the Spearfish Historic Preservation Commission with terms as noted: Lennis Larson (1/1/2027-12/31/2027), Paul Thomson (1/1/2027-12/31/2027), Jane Matthesen (1/1/2027-12/31/2028), Patricia Dias (1/1/2027-12/31/2029), and Randi Smith (1/1/2027-12/31/2029).",
+     "sub": true
+    },
+    {
+     "id": 7123,
+     "t": 1027,
+     "title": "10. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7124,
+     "t": 1035,
+     "title": "11. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "",
    "record_type": "document",
    "source_label": "City of Spearfish",
    "url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/agenda-packet/12091",
@@ -8039,6 +8283,166 @@
    "published": "2026-12-30T16:15:00-07:00",
    "date": "2026-12-30",
    "_first_seen": "2026-12-30"
+  },
+  {
+   "event_id": 4450,
+   "event_name": "City Council Special Year End Meeting",
+   "category": "City Council",
+   "start_dt": "2026-12-30T16:15:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/4450",
+   "has_media": true,
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/b9294aa098.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/4450/media",
+   "chapters": [
+    {
+     "id": 7111,
+     "t": 759,
+     "title": "1. Call to Order",
+     "sub": false
+    },
+    {
+     "id": 7112,
+     "t": 778,
+     "title": "2. Roll Call",
+     "sub": false
+    },
+    {
+     "id": 7113,
+     "t": 790,
+     "title": "3. Pledge of Allegiance",
+     "sub": false
+    },
+    {
+     "id": 7114,
+     "t": 795,
+     "title": "4. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7115,
+     "t": 807,
+     "title": "5. Public Comment -",
+     "sub": false
+    },
+    {
+     "id": 7116,
+     "t": 830,
+     "title": "6. Declaration of Any Potential Conflicts of Interest",
+     "sub": false
+    },
+    {
+     "id": 7117,
+     "t": 837,
+     "title": "7. Finance",
+     "sub": false
+    },
+    {
+     "id": 7118,
+     "t": 839,
+     "title": "7.A. Approve the transfer of $35,000 of general Contingency budget authority to:General Fund - Finance - Wages$10,000General Fund - Library - Wages$10,000Wildland Fire Fund - Fire - Wages$15,000",
+     "sub": true
+    },
+    {
+     "id": 7119,
+     "t": 913,
+     "title": "8. Approve the Bills",
+     "sub": false
+    },
+    {
+     "id": 7120,
+     "t": 915,
+     "title": "8.A. Approve the bill list dated",
+     "sub": true
+    },
+    {
+     "id": 7121,
+     "t": 974,
+     "title": "9. Mayor and Council Discussion",
+     "sub": false
+    },
+    {
+     "id": 7122,
+     "t": 976,
+     "title": "9.A. Reappoint the following to the Spearfish Historic Preservation Commission with terms as noted: Lennis Larson (1/1/2027-12/31/2027), Paul Thomson (1/1/2027-12/31/2027), Jane Matthesen (1/1/2027-12/31/2028), Patricia Dias (1/1/2027-12/31/2029), and Randi Smith (1/1/2027-12/31/2029).",
+     "sub": true
+    },
+    {
+     "id": 7123,
+     "t": 1027,
+     "title": "10. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7124,
+     "t": 1035,
+     "title": "11. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/minutes/12092",
+   "title": "City Council Special Session Minutes 12/30/2026",
+   "doc_type": "Minutes",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/4450/files/minutes/12092",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "77a193d12742",
+   "published": "2026-12-30T16:15:00-07:00",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-31"
+  },
+  {
+   "event_id": 3379,
+   "event_name": "City Council Meeting",
+   "category": "City Council",
+   "start_dt": "2027-01-04T17:30:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3379",
+   "has_media": true,
+   "media_url": "",
+   "media_page": "",
+   "chapters": [],
+   "join_url": "https://us02web.zoom.us/j/87988270766",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/3379/files/agenda/12093",
+   "title": "City Council Regular Session Agenda 1/4/2027",
+   "doc_type": "Agenda",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3379/files/agenda/12093",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "80452d935681",
+   "published": "2027-01-04T17:30:00-07:00",
+   "date": "2027-01-04",
+   "_first_seen": "2026-12-31"
+  },
+  {
+   "event_id": 3379,
+   "event_name": "City Council Meeting",
+   "category": "City Council",
+   "start_dt": "2027-01-04T17:30:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/3379",
+   "has_media": true,
+   "media_url": "",
+   "media_page": "",
+   "chapters": [],
+   "join_url": "https://us02web.zoom.us/j/87988270766",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/3379/files/agenda-packet/12094",
+   "title": "City Council Regular Session Packet 1/4/2027",
+   "doc_type": "Agenda Packet",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/3379/files/agenda-packet/12094",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "71f87cad815a",
+   "published": "2027-01-04T17:30:00-07:00",
+   "date": "2027-01-04",
+   "_first_seen": "2026-12-31"
   }
  ]
 }

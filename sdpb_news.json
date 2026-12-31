@@ -3,57 +3,9 @@
  "name": "SDPB",
  "kind": "news",
  "url": "https://www.sdpb.org/news",
- "fetched_at": "2026-12-30T12:54:11-07:00",
- "count": 70,
+ "fetched_at": "2026-12-31T13:11:54-07:00",
+ "count": 69,
  "records": [
-  {
-   "url": "https://www.sdpb.org/politics/2026-11-30/rhoden-appoints-new-interim-secretary-for-state-department-of-tribal-relations",
-   "title": "Rhoden appoints new interim secretary for state Department of Tribal Relations",
-   "slug": "sdpb-rhoden-appoints-new-interim-secretary-for-state-department-of-tribal",
-   "published": "2026-11-30",
-   "byline": "By SDPB News Staff",
-   "description": "Gov. Larry Rhoden has appointed Keith Moore as the new leader of the South Dakota Department of Tribal Relations.",
-   "image_url": "https://static.npr.production.npr.brightspot.cloud/6a/b8/2ccf472145e2b22e29dd81367922/keith-moore.jpg",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "43e610ab601d",
-   "date": "2026-11-30",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "url": "https://www.sdpb.org/education/2026-11-30/oldham-ramona-rutland-superintendent-after-second-failed-dissolution-vote-time-to-heal",
-   "title": "Oldham-Ramona-Rutland superintendent after second failed dissolution vote: 'Time to heal'",
-   "slug": "sdpb-oldham-ramona-rutland-superintendent-after-second-failed-dissolution-vote",
-   "published": "2026-11-30",
-   "byline": "By Jackson Dircks",
-   "description": "For now, it appears that the Oldham-Ramona-Rutland school district is here to stay following the results of a dissolution vote. Now, ORR's superintendent says it’s time look to the district’s future.",
-   "image_url": "https://npr-brightspot.s3.amazonaws.com/68/74/992a68124d4b8fb853143259eae5/px1920-33233281-490e-467c-ac53-4e5f24c1cbd4.jpeg",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "fd36f2e888ad",
-   "date": "2026-11-30",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "url": "https://www.sdpb.org/business-economics/2026-11-30/sd-gives-sica%C5%8Bgu-co-murdo-area-development-corp",
-   "title": "SD Gives: Siċaŋġu Co & Murdo Area Development Corp.",
-   "slug": "sdpb-sd-gives-sicanggu-co-murdo-area-development-corp",
-   "published": "2026-11-30",
-   "byline": "By Lori Walsh",
-   "description": "South Dakota nonprofits are all about neighbors taking care of other neighbors. We highlight food sovereignty, buffalo herds, succession planning and elder care.",
-   "image_url": "https://static.npr.production.npr.brightspot.cloud/69/43/87f833804d0f9396d30d1164f54e/200214-sdgives-fbbanner2020v03.png",
-   "record_type": "news",
-   "source_label": "SDPB",
-   "kind": "news",
-   "source": "sdpb_news",
-   "id": "10d7d6d7c530",
-   "date": "2026-11-30",
-   "_first_seen": "2026-11-30"
-  },
   {
    "url": "https://www.sdpb.org/politics/2026-12-01/tensions-flare-as-data-center-vote-nears-in-rapid-city",
    "title": "Tensions flare as data center vote nears in Rapid City",
@@ -1111,6 +1063,22 @@
    "_first_seen": "2026-12-29"
   },
   {
+   "url": "https://www.sdpb.org/education/2026-12-30/federal-education-freedom-tax-credit-program-begins-jan-1",
+   "title": "Federal Education Freedom Tax Credit program begins Jan. 1",
+   "slug": "sdpb-federal-education-freedom-tax-credit-program-begins-jan-1",
+   "published": "2026-12-30",
+   "byline": "By Justin Bergh",
+   "description": "South Dakota is one 36 states, plus the District of Columbia, that have elected to participate in the federal Education Freedom Tax Credit or EFTC program. Created as part of the One Big Beautiful Bill Act signed into law by President Donald Trump on July 4, 2025, the EFTC program goes into effect Jan. 1, 2027.",
+   "image_url": "https://npr-brightspot.s3.amazonaws.com/54/b3/3f9f80784f36997334504a332e1d/classroom-stock-image.png",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "ef08fac4f9c2",
+   "date": "2026-12-30",
+   "_first_seen": "2026-12-31"
+  },
+  {
    "url": "https://www.sdpb.org/business-economics/2026-12-30/irish-connection-growing-as-sd-ireland-trade-board-identifies-key-businesses",
    "title": "Irish connection growing as SD-Ireland Trade board identifies key businesses",
    "slug": "sdpb-irish-connection-growing-as-sd-ireland-trade-board-identifies-key",
@@ -1125,6 +1093,22 @@
    "id": "fb89420450c8",
    "date": "2026-12-30",
    "_first_seen": "2026-12-30"
+  },
+  {
+   "url": "https://www.sdpb.org/business-economics/2026-12-31/wind-energy-tops-south-dakota-power-generation-numbers",
+   "title": "Wind energy tops South Dakota power generation numbers",
+   "slug": "sdpb-wind-energy-tops-south-dakota-power-generation-numbers",
+   "published": "2026-12-31",
+   "byline": "By C.J. Keene",
+   "description": "Renewables like hydro and wind make up over half of the statewide power output, with wind making up the bulk of that total. Estimates from experts show that brings over $600 million to the local economy yearly.",
+   "image_url": "https://static.npr.production.npr.brightspot.cloud/ed/c1/e40d7bbd4a5799269c0bf86ac7a7/ff4879a038-wind-turbine-rappel.jpg",
+   "record_type": "news",
+   "source_label": "SDPB",
+   "kind": "news",
+   "source": "sdpb_news",
+   "id": "616ecb2acc13",
+   "date": "2026-12-31",
+   "_first_seen": "2026-12-31"
   }
  ]
 }

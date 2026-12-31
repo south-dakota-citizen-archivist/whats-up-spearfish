@@ -3,8 +3,8 @@
  "name": "Lawrence County Agenda Center",
  "kind": "document",
  "url": "https://www.lawrence.sd.us/AgendaCenter",
- "fetched_at": "2026-12-30T12:53:41-07:00",
- "count": 12,
+ "fetched_at": "2026-12-31T13:11:25-07:00",
+ "count": 14,
  "records": [
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1358",
@@ -150,6 +150,20 @@
    "_first_seen": "2026-12-17"
   },
   {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1378",
+   "title": "Butte/Lawrence County Fair Board Proposed Meeting Agenda and Information",
+   "meeting_date": "",
+   "published": "2026-12-31T10:35:24-07:00",
+   "updated_note": "",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "3deeb0386ace",
+   "date": "2026-12-31",
+   "_first_seen": "2026-12-31"
+  },
+  {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1376",
    "title": "Search and Rescue Proposed Meeting Agenda ~ January 4, 2027",
    "meeting_date": "January 4, 2027",
@@ -165,6 +179,23 @@
    "id": "b71319b9aa6c",
    "date": "2027-01-04",
    "_first_seen": "2026-12-30"
+  },
+  {
+   "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1373",
+   "title": "January 5, 2027 ~ County Commission and BOA Proposed Meeting Agendas and Information Packet",
+   "meeting_date": "January 5, 2027",
+   "published": "2027-01-05",
+   "updated_note": "",
+   "record_type": "document",
+   "source_label": "Lawrence County",
+   "start_time": "",
+   "join_url": "",
+   "dial_in": {},
+   "kind": "document",
+   "source": "lawrence_county",
+   "id": "b56af9ecf578",
+   "date": "2027-01-05",
+   "_first_seen": "2026-12-31"
   },
   {
    "url": "https://www.lawrence.sd.us/AgendaCenter/PreviousVersions/1379",

@@ -3,7 +3,7 @@
  "name": "SD DANR spill reports",
  "kind": "spill",
  "url": "https://apps.sd.gov/NR42InteractiveMap/",
- "fetched_at": "2026-12-30T12:54:25-07:00",
+ "fetched_at": "2026-12-31T13:12:17-07:00",
  "count": 68,
  "records": [
   {
@@ -8106,7 +8106,7 @@
    "pdfs": [
     {
      "url": "https://danr.sd.gov/spillimages/2025/2025.022.pdf",
-     "size": 592149
+     "size": 2291093
     }
    ],
    "url": "https://danr.sd.gov/spillimages/2025/2025.022.pdf",

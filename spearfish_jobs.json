@@ -3,8 +3,8 @@
  "name": "City of Spearfish Jobs",
  "kind": "job",
  "url": "https://www.spearfish.gov/161/Career-Opportunities",
- "fetched_at": "2026-12-30T12:54:15-07:00",
- "count": 3,
+ "fetched_at": "2026-12-31T13:12:00-07:00",
+ "count": 2,
  "records": [
   {
    "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#330",
@@ -23,24 +23,6 @@
    "id": "81940ff77f57",
    "date": "2025-10-16",
    "_first_seen": "2026-11-03"
-  },
-  {
-   "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#379",
-   "title": "Planning Manager",
-   "slug": "planning-manager",
-   "department": "Community Development",
-   "position_type": "FT Employee",
-   "salary": "$99,777.60 - $121,576.00 a year",
-   "published": "2026-11-18",
-   "closing": "",
-   "description": "Community Development • FT Employee • $99,777.60 - $121,576.00 a year",
-   "record_type": "job",
-   "source_label": "City of Spearfish",
-   "kind": "job",
-   "source": "spearfish_jobs",
-   "id": "f06e5f661ca5",
-   "date": "2026-11-18",
-   "_first_seen": "2026-11-19"
   },
   {
    "url": "https://cityofspearfish.sagehcm.com/jobs/443/1/#382",
