@@ -3,39 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-30T20:07:49-07:00",
- "count": 75,
+ "fetched_at": "2026-12-31T05:45:03-07:00",
+ "count": 74,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/30/most-sd-voters-switched-parties-july-runoff-still-registered-republicans/",
-   "title": "Most South Dakotans who switched parties before the July runoff are still registered as Republicans",
-   "slug": "south-dakota-searchlight-most-south-dakotans-who-switched-parties-before-the-are",
-   "published": "2026-11-30",
-   "byline": "Makenzie Huber",
-   "description": "Mike Black doesn’t consider himself a Republican, but he’s registered as one. Black, of Rutland, was a registered Democrat for more than 20 years. He registered as a Republican in July because he wanted “a voice in who was going to be picked for governor.” The winner of that month’s Republican runoff election went on [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "bb309e172b3c",
-   "date": "2026-11-30",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/south-dakota-defense-industry-hub-b21-ellsworth/",
-   "title": "Explainer: South Dakota becoming a defense industry hub",
-   "slug": "sd-newswatch-explainer-south-dakota-becoming-a-defense-industry-hub",
-   "published": "2026-11-30",
-   "byline": "Emily DeCock",
-   "description": "Statewide partnerships and millions in investments from the state are meant to strengthen the defense industry. So what?",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "ee6c53058ace",
-   "date": "2026-11-30",
-   "_first_seen": "2026-11-30"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/12/01/south-dakotas-second-safe-haven-baby-box-installed-in-sioux-falls/",
    "title": "South Dakota’s second Safe Haven Baby Box installed in Sioux Falls",
@@ -487,21 +457,6 @@
    "_first_seen": "2026-12-10"
   },
   {
-   "url": "https://www.sdnewswatch.org/housing-federal-funds-tribal-communities-martin/",
-   "title": "Federal funds fuel housing projects in SD tribal communities",
-   "slug": "sd-newswatch-federal-funds-fuel-housing-projects-in-sd-tribal-communities",
-   "published": "2026-12-11",
-   "byline": "Bart Pfankuch",
-   "description": "A unique use of federal tax credits is fueling rapid construction of two housing projects that will bring affordable rental homes to Martin and Pine Ridge.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "dcaaf66faea5",
-   "date": "2026-12-11",
-   "_first_seen": "2026-12-11"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/11/38-states-take-sides-in-south-dakota-lawsuit-over-medication-abortion-advertising/",
    "title": "38 states take sides in South Dakota lawsuit over medication abortion advertising",
    "slug": "south-dakota-searchlight-38-states-take-sides-in-south-dakota-lawsuit-over",
@@ -543,6 +498,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "6c441b4a8499",
+   "date": "2026-12-11",
+   "_first_seen": "2026-12-11"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/housing-federal-funds-tribal-communities-martin/",
+   "title": "Federal funds fuel housing projects in SD tribal communities",
+   "slug": "sd-newswatch-federal-funds-fuel-housing-projects-in-sd-tribal-communities",
+   "published": "2026-12-11",
+   "byline": "Bart Pfankuch",
+   "description": "A unique use of federal tax credits is fueling rapid construction of two housing projects that will bring affordable rental homes to Martin and Pine Ridge.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "dcaaf66faea5",
    "date": "2026-12-11",
    "_first_seen": "2026-12-11"
   },
@@ -1130,6 +1100,21 @@
    "id": "b49dc5ca3b4a",
    "date": "2026-12-30",
    "_first_seen": "2026-12-30"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/fact-brief-circulating-money-cash/",
+   "title": "Fact brief: Has 1/3 of all circulating money been printed in the past decade?",
+   "slug": "sd-newswatch-fact-brief-has-1-3-of-all-circulating-money-been-printed-in-the",
+   "published": "2026-12-31",
+   "byline": "Emily DeCock",
+   "description": "The amount of physical cash and money in savings accounts and banks both saw jumps in the U.S. since COVID-19.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "5f973ad2dd8e",
+   "date": "2026-12-31",
+   "_first_seen": "2026-12-31"
   }
  ]
 }
