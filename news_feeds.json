@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-31T05:45:03-07:00",
- "count": 74,
+ "fetched_at": "2026-12-31T13:42:50-07:00",
+ "count": 76,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/12/01/south-dakotas-second-safe-haven-baby-box-installed-in-sioux-falls/",
@@ -1113,6 +1113,36 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "5f973ad2dd8e",
+   "date": "2026-12-31",
+   "_first_seen": "2026-12-31"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/31/south-dakota-retailers-worry-that-licenses-for-nicotine-sellers-may-pave-the-way-for-more-taxes/",
+   "title": "South Dakota retailers worry that licenses for nicotine sellers may pave the way for more taxes",
+   "slug": "south-dakota-searchlight-south-dakota-retailers-worry-that-licenses-for-nicotine",
+   "published": "2026-12-31",
+   "byline": "John Hult",
+   "description": "At the start of the year, retailers who sell tobacco or nicotine products will need licenses in the state of South Dakota for the first time. South Dakota was one of 10 states that didn’t have paid-for nicotine licensing in 2026. State lawmakers approved the bill to create the licensing system in March, and Gov. [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "95f22a054e5d",
+   "date": "2026-12-31",
+   "_first_seen": "2026-12-31"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2026/12/31/noems-statue-rushmore-fireworks-elections-searchlight-reports-top-podcast-episodes-of-2026/",
+   "title": "Noem’s statue, Rushmore fireworks, elections: Searchlight Report’s top podcast episodes of 2026",
+   "slug": "south-dakota-searchlight-noems-statue-rushmore-fireworks-elections-searchlight",
+   "published": "2026-12-31",
+   "byline": "South Dakota Searchlight staff",
+   "description": "South Dakota Searchlight launched its podcast, the Searchlight Report, in January 2026 and has since produced 48 episodes, available on Searchlight&#8217;s website, Spotify, Apple Podcasts and YouTube. Three statewide elections — a primary in June, a runoff in July and a general election in November — were a frequent topic in the podcast&#8217;s first year. [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "ac59681ed268",
    "date": "2026-12-31",
    "_first_seen": "2026-12-31"
   }
