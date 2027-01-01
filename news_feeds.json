@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2027-01-01T06:15:06-07:00",
- "count": 73,
+ "fetched_at": "2027-01-01T14:02:07-07:00",
+ "count": 74,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/12/02/eastern-south-dakota-water-pipeline-project-takes-step-toward-securing-water-rights/",
@@ -1098,6 +1098,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "ddef1ea63f9d",
+   "date": "2027-01-01",
+   "_first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2027/01/01/qa-retiring-three-decade-commissioner-says-counties-are-benefiting-from-a-legislative-win-streak/",
+   "title": "Q&A: Retiring three-decade commissioner says counties are benefiting from a legislative win streak",
+   "slug": "south-dakota-searchlight-q-a-retiring-three-decade-commissioner-says-counties-a",
+   "published": "2027-01-01",
+   "byline": "Makenzie Huber",
+   "description": "South Dakota counties have asked for many things over the last decade or so, said retiring Lincoln County Commissioner Jim Schmidt, and the state has delivered. Those wins include creating a statewide public defender office to remove some of the burden and costs from counties, increasing the maximum wheel tax rate and license plate fees [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "fb3c5cb72404",
    "date": "2027-01-01",
    "_first_seen": "2027-01-01"
   }
