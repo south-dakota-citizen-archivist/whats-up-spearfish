@@ -3,8 +3,8 @@
  "name": "BHNF Alerts",
  "kind": "alert",
  "url": "https://www.fs.usda.gov/r02/blackhills/alerts",
- "fetched_at": "2026-12-31T20:17:51-07:00",
- "count": 21,
+ "fetched_at": "2027-01-01T06:15:06-07:00",
+ "count": 20,
  "records": [
   {
    "record_type": "alert",
@@ -94,21 +94,6 @@
    "source": "bhnf_alerts",
    "id": "da1760c0ec69",
    "date": "2012-04-09",
-   "_first_seen": "2026-11-01"
-  },
-  {
-   "record_type": "alert",
-   "title": "Order 159 - Occupancy & Use Restrictions - Black Elk Wilderness",
-   "url": "https://www.fs.usda.gov/r02/blackhills/alerts/order-159-occupancy-use-restrictions-black-elk-wilderness",
-   "description": "Pursuant to 16U.S.C. § 551 and 36 CFR 261.50(a) and (b), the following acts are prohibited on all National Forest System(NFS) lands and trails within the Black Elk Wilderness of the Black Hills National Forest, located in Pennington County and Custer County, South Dakota, and shown on the attached…",
-   "published": "2021-11-10",
-   "source_label": "BHNF",
-   "alert_type": "information",
-   "forest_order": "159",
-   "kind": "alert",
-   "source": "bhnf_alerts",
-   "id": "99cbcfb69944",
-   "date": "2021-11-10",
    "_first_seen": "2026-11-01"
   },
   {

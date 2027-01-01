@@ -3,69 +3,9 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2026-12-31T20:17:49-07:00",
- "count": 76,
+ "fetched_at": "2027-01-01T06:15:06-07:00",
+ "count": 73,
  "records": [
-  {
-   "url": "https://southdakotasearchlight.com/2026/12/01/south-dakotas-second-safe-haven-baby-box-installed-in-sioux-falls/",
-   "title": "South Dakota’s second Safe Haven Baby Box installed in Sioux Falls",
-   "slug": "south-dakota-searchlight-south-dakotas-second-safe-haven-baby-box-installed-in",
-   "published": "2026-12-01",
-   "byline": "Makenzie Huber",
-   "description": "Avera Health installed South Dakota’s second Safe Haven Baby Box on Tuesday, the health system announced. The climate-controlled and monitored box is near the entrance to an emergency room at Avera McKennan Hospital &#38; University Health Center in central Sioux Falls. A 2025 state law allows South Dakota communities and organizations to install the baby [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "3c7c24b8ac05",
-   "date": "2026-12-01",
-   "_first_seen": "2026-12-02"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/12/01/two-south-dakota-lawmakers-named-to-national-bipartisan-policy-fellowship/",
-   "title": "Two South Dakota lawmakers named to national bipartisan policy fellowship",
-   "slug": "south-dakota-searchlight-two-south-dakota-lawmakers-named-to-national-bipartisan",
-   "published": "2026-12-01",
-   "byline": "Meghan O'Brien",
-   "description": "South Dakota state Sen. Amber Hulse, R-Hot Springs, and state Rep. Kadyn Wittman, D-Sioux Falls, have been selected to join a bipartisan national group of state lawmakers in the Future Caucus Innovation Fellowship. Thirty-eight lawmakers from 24 states will receive information from experts, policy resources, learning trips to organizations, and opportunities to work with fellow [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "cfb0582e341d",
-   "date": "2026-12-01",
-   "_first_seen": "2026-12-01"
-  },
-  {
-   "url": "https://southdakotasearchlight.com/2026/11/30/moving-inmates-from-elsewhere-could-soften-budget-impact-of-new-sioux-falls-prison-report-says/",
-   "title": "Moving inmates from elsewhere could soften budget impact of new Sioux Falls prison, report says",
-   "slug": "south-dakota-searchlight-moving-inmates-from-elsewhere-could-soften-budget-of",
-   "published": "2026-12-01",
-   "byline": "John Hult",
-   "description": "The impact to the state budget from a new men’s prison in Sioux Falls will be less than previously thought, according to the final report from a South Dakota prison task force. Moving inmates from other overcrowded facilities in the state will reduce the annual estimate by around $6 million, the report says. That trims [&#8230;]",
-   "record_type": "news",
-   "source_label": "South Dakota Searchlight",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "83d0f9e7a87b",
-   "date": "2026-12-01",
-   "_first_seen": "2026-11-30"
-  },
-  {
-   "url": "https://www.sdnewswatch.org/fact-brief-average-thanksgiving-gas-prices/",
-   "title": "Fact brief: Were average Thanksgiving gas prices the highest in history?",
-   "slug": "sd-newswatch-fact-brief-were-average-thanksgiving-gas-prices-the-highest-in",
-   "published": "2026-12-01",
-   "byline": "Emily DeCock",
-   "description": "Holiday travel keeps prices top-of-mind for drivers.",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "127ef97a0fa2",
-   "date": "2026-12-01",
-   "_first_seen": "2026-12-01"
-  },
   {
    "url": "https://southdakotasearchlight.com/2026/12/02/eastern-south-dakota-water-pipeline-project-takes-step-toward-securing-water-rights/",
    "title": "Eastern South Dakota water pipeline project takes step toward securing water rights",
@@ -547,21 +487,6 @@
    "_first_seen": "2026-12-13"
   },
   {
-   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-statistics/",
-   "title": "How often does domestic violence happen in South Dakota? No one knows.",
-   "slug": "sd-newswatch-how-often-does-domestic-violence-happen-in-south-dakota-no-one",
-   "published": "2026-12-14",
-   "byline": "Megan Luther",
-   "description": "State struggles with incomplete crime statistics. “If you don't count something, then you don't know the answer to it.\"",
-   "record_type": "news",
-   "source_label": "South Dakota News Watch",
-   "kind": "news",
-   "source": "news_feeds",
-   "id": "c6ec1ea47c41",
-   "date": "2026-12-14",
-   "_first_seen": "2026-12-15"
-  },
-  {
    "url": "https://southdakotasearchlight.com/2026/12/14/opioid-settlement-spending-begins-with-grants-for-treatment-street-medicine-education-and-more/",
    "title": "Opioid settlement spending begins with grants for treatment, street medicine, education and more",
    "slug": "south-dakota-searchlight-opioid-settlement-spending-begins-with-grants-for-and",
@@ -588,6 +513,21 @@
    "kind": "news",
    "source": "news_feeds",
    "id": "cfad8228406f",
+   "date": "2026-12-14",
+   "_first_seen": "2026-12-15"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/south-dakota-domestic-violence-statistics/",
+   "title": "How often does domestic violence happen in South Dakota? No one knows.",
+   "slug": "sd-newswatch-how-often-does-domestic-violence-happen-in-south-dakota-no-one",
+   "published": "2026-12-14",
+   "byline": "Megan Luther",
+   "description": "State struggles with incomplete crime statistics. “If you don't count something, then you don't know the answer to it.\"",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "c6ec1ea47c41",
    "date": "2026-12-14",
    "_first_seen": "2026-12-15"
   },
@@ -1145,6 +1085,21 @@
    "id": "ac59681ed268",
    "date": "2026-12-31",
    "_first_seen": "2026-12-31"
+  },
+  {
+   "url": "https://www.sdnewswatch.org/news-watch-top-stories-of-2026/",
+   "title": "Top News Watch stories of 2026",
+   "slug": "sd-newswatch-top-news-watch-stories-of-2026",
+   "published": "2027-01-01",
+   "byline": "Carson Walker",
+   "description": "A look back at a year in which the most read stories were about politics, though several other South Dakota topics drew reader interest.",
+   "record_type": "news",
+   "source_label": "South Dakota News Watch",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "ddef1ea63f9d",
+   "date": "2027-01-01",
+   "_first_seen": "2027-01-01"
   }
  ]
 }
