@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2026-12-31T13:11:37-07:00",
+ "fetched_at": "2027-01-01T13:28:02-07:00",
  "count": 9,
  "records": [
   {
@@ -15,27 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-31",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": true
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "times": [
@@ -129,6 +108,19 @@
        "luxury": true
       }
      ]
+    },
+    {
+     "date": "2027-01-07",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": true
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Action, Adventure, Fantasy, Sci-Fi",
@@ -151,21 +143,8 @@
    "image_url": "https://nhcinema.com/images/movies/3744/dune_part_3_dune_part_3_-_one_sheet_3_2764x4096__standard.jpg",
    "rating": "PG-13",
    "runtime": 150,
-   "no_passes": true,
+   "no_passes": false,
    "showtimes": [
-    {
-     "date": "2026-12-31",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": true
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "times": [
@@ -259,6 +238,19 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2027-01-07",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:00",
+       "luxury": false
+      }
+     ]
     }
    ],
    "genre": "Drama, Sci-Fi",
@@ -283,19 +275,6 @@
    "runtime": 98,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-31",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "times": [
@@ -379,6 +358,19 @@
     },
     {
      "date": "2027-01-06",
+     "times": [
+      {
+       "time": "15:30",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-07",
      "times": [
       {
        "time": "15:30",
@@ -414,19 +406,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2026-12-31",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2027-01-01",
      "times": [
       {
@@ -519,6 +498,19 @@
        "luxury": false
       }
      ]
+    },
+    {
+     "date": "2027-01-07",
+     "times": [
+      {
+       "time": "15:15",
+       "luxury": false
+      },
+      {
+       "time": "18:15",
+       "luxury": true
+      }
+     ]
     }
    ],
    "genre": "Drama",
@@ -543,19 +535,6 @@
    "runtime": 121,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2026-12-31",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2027-01-01",
      "times": [
@@ -703,6 +682,27 @@
       {
        "time": "15:15",
        "luxury": true
+      },
+      {
+       "time": "18:15",
+       "luxury": false
+      },
+      {
+       "time": "18:30",
+       "luxury": false
+      }
+     ]
+    },
+    {
+     "date": "2027-01-07",
+     "times": [
+      {
+       "time": "15:00",
+       "luxury": false
+      },
+      {
+       "time": "15:30",
+       "luxury": false
       },
       {
        "time": "18:15",

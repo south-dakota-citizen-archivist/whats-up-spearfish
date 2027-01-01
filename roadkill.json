@@ -3,7 +3,7 @@
  "name": "Wildlife carcass pickups",
  "kind": "stats",
  "url": "https://dot.sd.gov/",
- "fetched_at": "2026-12-31T13:12:46-07:00",
+ "fetched_at": "2027-01-01T13:29:29-07:00",
  "data": {
   "layer": "https://services1.arcgis.com/PwrabBhZHUggYYSp/ArcGIS/rest/services/service_45cc7abd52f846ce8ad10dba811a5535/FeatureServer/0",
   "bbox": {
@@ -10265,18 +10265,18 @@
     "parentglobalid": "",
     "photos": [
      {
-      "id": 17656,
-      "name": "Picture1-20261127-215853.jpg",
-      "type": "image/jpeg",
-      "size": 54384,
-      "keywords": "Picture1"
-     },
-     {
       "id": 17657,
       "name": "Picture2-20261127-215859.jpg",
       "type": "image/jpeg",
       "size": 50719,
       "keywords": "Picture2"
+     },
+     {
+      "id": 17656,
+      "name": "Picture1-20261127-215853.jpg",
+      "type": "image/jpeg",
+      "size": 54384,
+      "keywords": "Picture1"
      }
     ]
    },

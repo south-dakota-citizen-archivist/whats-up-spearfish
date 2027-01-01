@@ -3,8 +3,8 @@
  "name": "City of Spearfish",
  "kind": "document",
  "url": "https://spearfishsd.portal.civicclerk.com/",
- "fetched_at": "2026-12-31T13:12:03-07:00",
- "count": 84,
+ "fetched_at": "2027-01-01T13:28:24-07:00",
+ "count": 85,
  "records": [
   {
    "event_id": 2150,
@@ -8063,6 +8063,68 @@
    "published": "2026-12-30T16:15:00-07:00",
    "date": "2026-12-30",
    "_first_seen": "2026-12-30"
+  },
+  {
+   "event_id": 2201,
+   "event_name": "City Council Study Session",
+   "category": "City Council",
+   "start_dt": "2026-12-30T16:15:00-07:00",
+   "location": "City Hall, 625 N 5th St, Spearfish, SD, 57783",
+   "portal_url": "https://spearfishsd.portal.civicclerk.com/event/2201",
+   "has_media": true,
+   "media_url": "https://cpmedia.azureedge.net/spearfishsd/bf4b7b9595.mp4",
+   "media_page": "https://spearfishsd.portal.civicclerk.com/event/2201/media",
+   "chapters": [
+    {
+     "id": 7105,
+     "t": 17,
+     "title": "1. Approve Agenda",
+     "sub": false
+    },
+    {
+     "id": 7106,
+     "t": 44,
+     "title": "2. Review City Council Agenda.",
+     "sub": false
+    },
+    {
+     "id": 7107,
+     "t": 44,
+     "title": "2.A. Review the City Council Agenda for January 4, 2027.",
+     "sub": true
+    },
+    {
+     "id": 7108,
+     "t": 815,
+     "title": "3. Public Comment",
+     "sub": false
+    },
+    {
+     "id": 7109,
+     "t": 833,
+     "title": "4. Departmental Discussion",
+     "sub": false
+    },
+    {
+     "id": 7110,
+     "t": 881,
+     "title": "5. Adjournment",
+     "sub": false
+    }
+   ],
+   "join_url": "https://us02web.zoom.us/j/84850832908",
+   "record_type": "document",
+   "source_label": "City of Spearfish",
+   "url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/minutes/12095",
+   "title": "City Council Study Session Minutes 12/30/2026",
+   "doc_type": "Minutes",
+   "file_url": "https://spearfishsd.portal.civicclerk.com/event/2201/files/minutes/12095",
+   "kind": "document",
+   "source": "spearfish_city",
+   "id": "30613f514834",
+   "published": "2026-12-30T16:15:00-07:00",
+   "date": "2026-12-30",
+   "_first_seen": "2027-01-01"
   },
   {
    "event_id": 4450,

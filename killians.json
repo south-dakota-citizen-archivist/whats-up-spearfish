@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2026-12-31T13:11:25-07:00",
+ "fetched_at": "2027-01-01T13:27:52-07:00",
  "count": 17,
  "records": [
   {
@@ -92,21 +92,21 @@
    "_first_seen": "2026-12-29"
   },
   {
-   "url": "https://untappd.com/b/golden-road-brewing-mango-cart/1919131",
-   "title": "Mango Cart",
-   "slug": "mango-cart",
-   "category": "Wheat Beer - Fruited",
-   "abv": "4%",
-   "ibu": "10",
-   "brewery": "Golden Road Brewing",
-   "rating": "3.81",
-   "image_url": "https://labels.untappd.com/1919131",
+   "url": "https://untappd.com/b/sturgis-brewing-company-purple-grain/4501426",
+   "title": "Purple Grain",
+   "slug": "purple-grain",
+   "category": "Blonde / Golden Ale - Other",
+   "abv": "5.2%",
+   "ibu": "18",
+   "brewery": "Sturgis Brewing Company",
+   "rating": "3.63",
+   "image_url": "https://labels.untappd.com/4501426",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "766a58925b85",
-   "_first_seen": "2026-12-11"
+   "id": "cc6d4c79d6a5",
+   "_first_seen": "2027-01-01"
   },
   {
    "url": "https://untappd.com/b/jefferson-beer-supply-yamnesia/6491180",
@@ -177,21 +177,21 @@
    "_first_seen": "2026-12-27"
   },
   {
-   "url": "https://untappd.com/b/schilling-cider-polar-plunge/6053337",
-   "title": "Polar Plunge",
-   "slug": "polar-plunge",
+   "url": "https://untappd.com/b/austin-eastciders-blackberry-cider/4164569",
+   "title": "Blackberry Cider",
+   "slug": "blackberry-cider",
    "category": "Cider - Other Fruit",
-   "abv": "6.5%",
+   "abv": "5%",
    "ibu": "",
-   "brewery": "Schilling Cider",
-   "rating": "3.92",
-   "image_url": "https://labels.untappd.com/6053337",
+   "brewery": "Austin Eastciders",
+   "rating": "3.74",
+   "image_url": "https://labels.untappd.com/4164569",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "4b01a95cb3ff",
-   "_first_seen": "2026-12-22"
+   "id": "a6f63749f824",
+   "_first_seen": "2027-01-01"
   },
   {
    "url": "https://untappd.com/b/odell-brewing-co-lugene-chocolate-milk-stout/263176",
@@ -235,7 +235,7 @@
    "abv": "4.5%",
    "ibu": "17",
    "brewery": "North Coast Brewing Company",
-   "rating": "3.46",
+   "rating": "3.45",
    "image_url": "https://labels.untappd.com/6477",
    "record_type": "beer",
    "source_label": "Killian's",
