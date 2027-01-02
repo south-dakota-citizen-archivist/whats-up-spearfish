@@ -3,7 +3,7 @@
  "name": "Northern Hills Cinema",
  "kind": "movie",
  "url": "https://nhcinema.com/",
- "fetched_at": "2027-01-01T13:28:02-07:00",
+ "fetched_at": "2027-01-02T11:42:30-07:00",
  "count": 9,
  "records": [
   {
@@ -15,23 +15,6 @@
    "runtime": 165,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2027-01-01",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": true
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2027-01-02",
      "times": [
@@ -146,23 +129,6 @@
    "no_passes": false,
    "showtimes": [
     {
-     "date": "2027-01-01",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:00",
-       "luxury": false
-      },
-      {
-       "time": "21:00",
-       "luxury": false
-      }
-     ]
-    },
-    {
      "date": "2027-01-02",
      "times": [
       {
@@ -275,23 +241,6 @@
    "runtime": 98,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2027-01-01",
-     "times": [
-      {
-       "time": "15:15",
-       "luxury": false
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2027-01-02",
      "times": [
@@ -406,23 +355,6 @@
    "no_passes": true,
    "showtimes": [
     {
-     "date": "2027-01-01",
-     "times": [
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": true
-      }
-     ]
-    },
-    {
      "date": "2027-01-02",
      "times": [
       {
@@ -535,35 +467,6 @@
    "runtime": 121,
    "no_passes": true,
    "showtimes": [
-    {
-     "date": "2027-01-01",
-     "times": [
-      {
-       "time": "15:00",
-       "luxury": false
-      },
-      {
-       "time": "15:30",
-       "luxury": false
-      },
-      {
-       "time": "18:15",
-       "luxury": true
-      },
-      {
-       "time": "18:30",
-       "luxury": false
-      },
-      {
-       "time": "21:15",
-       "luxury": false
-      },
-      {
-       "time": "21:30",
-       "luxury": false
-      }
-     ]
-    },
     {
      "date": "2027-01-02",
      "times": [

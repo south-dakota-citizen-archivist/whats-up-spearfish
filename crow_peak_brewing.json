@@ -3,7 +3,7 @@
  "name": "Crow Peak Brewing",
  "kind": "beer",
  "url": "https://crowpeakbrewing.com/",
- "fetched_at": "2027-01-01T13:27:50-07:00",
+ "fetched_at": "2027-01-02T11:42:18-07:00",
  "count": 16,
  "records": [
   {
@@ -53,18 +53,18 @@
   },
   {
    "url": "https://crowpeakbrewing.com/",
-   "title": "Stayin' Upright - Session IPA",
-   "slug": "stayin-upright-session-ipa",
-   "abv": "3.9%",
-   "ibu": "44",
-   "image_url": "https://crowpeakbrewing.com/wp-content/uploads/2026/11/stayinupright.png",
+   "title": "Quaff The Magic Dragon",
+   "slug": "quaff-the-magic-dragon",
+   "abv": "4.2%",
+   "ibu": "",
+   "image_url": "https://crowpeakbrewing.com/wp-content/uploads/2026/08/quaffthumbnail.png",
    "description": "",
    "record_type": "beer",
    "source_label": "Crow Peak Brewing",
    "kind": "beer",
    "source": "crow_peak_brewing",
-   "id": "40b2873ac67a",
-   "_first_seen": "2026-11-01"
+   "id": "e1c9547d55ee",
+   "_first_seen": "2027-01-02"
   },
   {
    "url": "https://crowpeakbrewing.com/",

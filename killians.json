@@ -3,7 +3,7 @@
  "name": "Killian's",
  "kind": "beer",
  "url": "https://untappd.com",
- "fetched_at": "2027-01-01T13:27:52-07:00",
+ "fetched_at": "2027-01-02T11:42:19-07:00",
  "count": 17,
  "records": [
   {
@@ -109,21 +109,21 @@
    "_first_seen": "2027-01-01"
   },
   {
-   "url": "https://untappd.com/b/jefferson-beer-supply-yamnesia/6491180",
-   "title": "Yamnesia",
-   "slug": "yamnesia",
-   "category": "Pumpkin / Yam Beer",
-   "abv": "6.5%",
-   "ibu": "",
-   "brewery": "Jefferson Beer Supply",
-   "rating": "3.61",
-   "image_url": "https://labels.untappd.com/6491180",
+   "url": "https://untappd.com/b/crow-peak-brewing-company-tony-milos-breakfast-beer/3183429",
+   "title": "Tony Milos Breakfast Beer",
+   "slug": "tony-milos-breakfast-beer",
+   "category": "Scotch Ale / Wee Heavy",
+   "abv": "7.5%",
+   "ibu": "25",
+   "brewery": "Crow Peak Brewing Company",
+   "rating": "4.07",
+   "image_url": "https://labels.untappd.com/3183429",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "0e687e156956",
-   "_first_seen": "2026-12-19"
+   "id": "e7167210d341",
+   "_first_seen": "2027-01-02"
   },
   {
    "url": "https://untappd.com/b/fair-state-brewing-double-party/7033398",
@@ -143,21 +143,21 @@
    "_first_seen": "2026-12-18"
   },
   {
-   "url": "https://untappd.com/b/surly-brewing-company-darkness/2100546",
-   "title": "Darkness",
-   "slug": "darkness",
-   "category": "Stout - Russian Imperial",
-   "abv": "12%",
-   "ibu": "",
-   "brewery": "Surly Brewing Company",
-   "rating": "4.17",
-   "image_url": "https://labels.untappd.com/2100546",
+   "url": "https://untappd.com/b/sawyer-brewing-co-smoldering-scotch/3069887",
+   "title": "Smoldering Scotch",
+   "slug": "smoldering-scotch",
+   "category": "Scotch Ale / Wee Heavy",
+   "abv": "7.1%",
+   "ibu": "16",
+   "brewery": "Sawyer Brewing Co",
+   "rating": "3.84",
+   "image_url": "https://labels.untappd.com/3069887",
    "record_type": "beer",
    "source_label": "Killian's",
    "kind": "beer",
    "source": "killians",
-   "id": "17f7e10a7cfc",
-   "_first_seen": "2026-11-19"
+   "id": "ed1874b70995",
+   "_first_seen": "2027-01-02"
   },
   {
    "url": "https://untappd.com/b/lost-cabin-beer-co-jackalope-hunter/2826391",
