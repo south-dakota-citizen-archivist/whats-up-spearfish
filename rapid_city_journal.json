@@ -3,8 +3,8 @@
  "name": "Rapid City Journal",
  "kind": "news",
  "url": "https://rapidcityjournal.com/",
- "fetched_at": "2027-01-02T04:47:44-07:00",
- "count": 131,
+ "fetched_at": "2027-01-02T12:09:20-07:00",
+ "count": 134,
  "records": [
   {
    "url": "https://rapidcityjournal.com/news/local/crime-courts/article_00cbed52-5c71-43b5-b0dd-da75eb16f280.html",
@@ -1970,6 +1970,51 @@
    "id": "bc29a0abbcfa",
    "date": "2026-12-31",
    "_first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_bb71253a-1672-5847-a60f-5c3542743593.html",
+   "title": "Shirley Torgerson",
+   "slug": "rapid-city-journal-shirley-torgerson",
+   "published": "2027-01-01",
+   "byline": "",
+   "description": "Oct 9, 1957 - Dec 15, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "d8488133b654",
+   "date": "2027-01-01",
+   "_first_seen": "2027-01-02"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/obituaries/article_4d0142b3-6c16-5fcd-bc36-5f7b648cdb38.html",
+   "title": "John Jones",
+   "slug": "rapid-city-journal-john-jones",
+   "published": "2027-01-01",
+   "byline": "",
+   "description": "August 2, 1950 - December 24, 2026",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "5aae22cea565",
+   "date": "2027-01-01",
+   "_first_seen": "2027-01-02"
+  },
+  {
+   "url": "https://rapidcityjournal.com/news/local/article_040e7c1e-6a9f-410d-9d2a-9b343c014321.html",
+   "title": "Sanford Black Hills begins construction on new medical office building, surgery center",
+   "slug": "rapid-city-journal-sanford-black-hills-begins-construction-on-new-medical-office",
+   "published": "2027-01-01",
+   "byline": "Journal staff",
+   "description": "Sanford Health has begun construction on a new medical office building and ambulatory surgery center in Rapid City. This marks the first phase of development on the future Sanford Black Hills Medical Center campus.",
+   "record_type": "news",
+   "source_label": "Rapid City Journal",
+   "kind": "news",
+   "source": "rapid_city_journal",
+   "id": "2dacbafb1db9",
+   "date": "2027-01-01",
+   "_first_seen": "2027-01-02"
   }
  ]
 }

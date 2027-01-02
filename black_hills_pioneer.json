@@ -3,7 +3,7 @@
  "name": "Black Hills Pioneer",
  "kind": "news",
  "url": "https://www.bhpioneer.com/",
- "fetched_at": "2027-01-02T04:47:44-07:00",
+ "fetched_at": "2027-01-02T12:09:20-07:00",
  "count": 208,
  "records": [
   {
@@ -3022,6 +3022,21 @@
    "_first_seen": "2026-12-30"
   },
   {
+   "url": "https://www.bhpioneer.com/local_news/newcastle-measles-cases-rise-to-56/article_4c821590-a8d9-4738-8bba-70c32c6dec14.html",
+   "title": "Newcastle measles cases rise to 56",
+   "slug": "black-hills-pioneer-newcastle-measles-cases-rise-to-56",
+   "published": "2026-12-31",
+   "byline": "Pioneer staff reports",
+   "description": "NEWCASTLE, Wyo. — The Wyoming Department of Health (WDH) has confirmed the number of measles cases in Weston County has risen to 56.",
+   "record_type": "news",
+   "source_label": "Black Hills Pioneer",
+   "kind": "news",
+   "source": "black_hills_pioneer",
+   "id": "2056e43319ec",
+   "date": "2026-12-31",
+   "_first_seen": "2026-12-31"
+  },
+  {
    "url": "https://www.bhpioneer.com/local_news/technical-colleges-bypass-state-law-to-provide-housing-for-students/article_b834370a-faa8-4e57-8e94-ab32a54ac514.html",
    "title": "Technical colleges bypass state law to provide housing for students",
    "slug": "black-hills-pioneer-technical-colleges-bypass-state-law-to-provide-housing-for",
@@ -3108,21 +3123,6 @@
    "kind": "news",
    "source": "black_hills_pioneer",
    "id": "9164d437f2d0",
-   "date": "2026-12-31",
-   "_first_seen": "2026-12-31"
-  },
-  {
-   "url": "https://www.bhpioneer.com/local_news/newcastle-measles-cases-rise-to-56/article_4c821590-a8d9-4738-8bba-70c32c6dec14.html",
-   "title": "Newcastle measles cases rise to 56",
-   "slug": "black-hills-pioneer-newcastle-measles-cases-rise-to-56",
-   "published": "2026-12-31",
-   "byline": "Pioneer staff reports",
-   "description": "NEWCASTLE, Wyo. — The Wyoming Department of Health (WDH) has confirmed the number of measles cases in Weston County has risen to 56.",
-   "record_type": "news",
-   "source_label": "Black Hills Pioneer",
-   "kind": "news",
-   "source": "black_hills_pioneer",
-   "id": "2056e43319ec",
    "date": "2026-12-31",
    "_first_seen": "2026-12-31"
   }

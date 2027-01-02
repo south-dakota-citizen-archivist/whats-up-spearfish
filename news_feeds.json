@@ -3,8 +3,8 @@
  "name": "Regional News",
  "kind": "news",
  "url": "https://www.sdnewswatch.org/",
- "fetched_at": "2027-01-02T04:47:44-07:00",
- "count": 72,
+ "fetched_at": "2027-01-02T12:09:20-07:00",
+ "count": 73,
  "records": [
   {
    "url": "https://southdakotasearchlight.com/2026/12/03/south-dakota-governor-pitches-25-million-more-for-tech-school-scholarships/",
@@ -1085,6 +1085,21 @@
    "id": "fb3c5cb72404",
    "date": "2027-01-01",
    "_first_seen": "2027-01-01"
+  },
+  {
+   "url": "https://southdakotasearchlight.com/2027/01/02/corn-conservation-and-a-congressional-circular-firing-squad/",
+   "title": "Commentary: Corn, conservation and a congressional circular firing squad",
+   "slug": "south-dakota-searchlight-commentary-corn-conservation-and-a-congressional-firing",
+   "published": "2027-01-02",
+   "byline": "Brad Johnson",
+   "description": "A congressional decision to allow year-round sales of E15 gasoline — a blend containing 15% ethanol — may benefit the agricultural economy, but the environmental cost could be enormous.  Here’s what happened the last time Congress gave the ethanol industry a big boost. Between 2006 and 2011, the state had a net loss of 451,000 [&#8230;]",
+   "record_type": "news",
+   "source_label": "South Dakota Searchlight",
+   "kind": "news",
+   "source": "news_feeds",
+   "id": "2c7f77abb1d1",
+   "date": "2027-01-02",
+   "_first_seen": "2027-01-02"
   }
  ]
 }
